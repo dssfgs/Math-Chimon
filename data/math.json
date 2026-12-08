@@ -8,54 +8,17 @@
   "totalGyms": 12,
   "spiritFamily": { "name": "算靈" },
   "stages": [
-    {
-      "stage": 1,
-      "enemyName": "指數芽",
-      "level": 1,
-      "sections": ["指數與根式", "公式與因式分解"],
-      "description": "第一關：指數定律、公式轉換與基本因式分解"
-    },
-    {
-      "stage": 2,
-      "enemyName": "幾何靈",
-      "level": 2,
-      "sections": ["幾何與測量", "坐標幾何"],
-      "description": "第二關：圓形、立體圖形與坐標幾何基礎"
-    },
-    {
-      "stage": 3,
-      "enemyName": "統計龍・數據霸主",
-      "level": 3,
-      "sections": ["統計與概率", "綜合應用"],
-      "description": "最終 BOSS 戰：統計圖表、概率與綜合問題"
-    }
+    {"stage": 1, "enemyName": "指數芽", "level": 1, "sections": ["指數與根式", "公式與因式分解"], "description": "第一關：指數定律、公式轉換與基本因式分解"},
+    {"stage": 2, "enemyName": "幾何靈", "level": 2, "sections": ["幾何與測量", "坐標幾何"], "description": "第二關：圓形、立體圖形與坐標幾何基礎"},
+    {"stage": 3, "enemyName": "統計龍・數據霸主", "level": 3, "sections": ["統計與概率", "綜合應用"], "description": "最終 BOSS 戰：統計圖表、概率與綜合問題"}
   ],
   "pokedex": {
-    "coreThesis": "數學是解決現實問題的工具（掌握基礎概念與運算技巧）",
+    "coreThesis": "數學是解決現實問題的工具",
     "structure": "指數與代數基礎 → 幾何與測量 → 統計概率與應用",
-    "keyTechniques": [
-      "指數定律與根式化簡",
-      "公式轉換與因式分解",
-      "不等式與方程求解",
-      "圓形與立體幾何性質",
-      "統計圖表解讀與概率計算"
-    ]
+    "keyTechniques": ["指數定律", "因式分解", "不等式", "幾何性質", "統計概率"]
   },
   "questions": [
-    {
-      "id": 1,
-      "section": "指數與根式",
-      "stage": 1,
-      "question": "$(27 \\cdot 9^{n+1})^3 =$",
-      "options": {
-        "A": "$3^{6n+12}$",
-        "B": "$3^{6n+15}$",
-        "C": "$3^{9n+12}$",
-        "D": "$3^{9n+15}$"
-      },
-      "answer": "B",
-      "explanation": "27 = 3^3，9 = 3^2，所以 27 · 9^{n+1} = 3^3 · (3^2)^{n+1} = 3^3 · 3^{2n+2} = 3^{2n+5}。再立方得 3^{3(2n+5)} = 3^{6n+15}。"
-    }
+    {"id": 1, "section": "指數", "stage": 1, "question": "$(27 \\cdot 9^{n+1})^3 =$", "options": {"A": "$3^{6n+12}$", "B": "$3^{6n+15}$", "C": "$3^{9n+12}$", "D": "$3^{9n+15}$"}, "answer": "B", "explanation": "27=3^3, 9=3^2 → 3^{2n+5} 再立方得 3^{6n+15}"}
   ],
   "totalQuestions": 24
 }
