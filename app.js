@@ -168,20 +168,31 @@ function escapeHtml(str) {
 
 function formatRichText(str) {
   if (!str) return '';
-  // First escape HTML
-  let safe = escapeHtml(str);
-  // Highlight 【】
-  safe = safe.replace(/【([^】]+)】/g, '<span class="hl-key">$1</span>');
-  // Render inline math $...$ and $$...$$ with KaTeX if available
-  if (typeof katex !== 'undefined') {
-    safe = safe.replace(/\$\$([^$]+)\$\$/g, (m, tex) => {
-      try { return katex.renderToString(tex, { displayMode: true, throwOnError: false }); } catch(e) { return m; }
-    });
-    safe = safe.replace(/\$([^$]+)\$/g, (m, tex) => {
-      try { return katex.renderToString(tex, { displayMode: false, throwOnError: false }); } catch(e) { return m; }
-    });
+  const raw = String(str);
+  const parts = [];
+  const re = /\$\$([\s\S]+?)\$\$|\$([^$]+)\$/g;
+  let last = 0;
+  let match;
+  while ((match = re.exec(raw))) {
+    parts.push(escapeHtml(raw.slice(last, match.index)).replace(/【([^】]+)】/g, '<span class="hl-key">$1</span>'));
+    const tex = (match[1] != null ? match[1] : match[2])
+      .replace(/>/g, '>')
+      .replace(/</g, '<')
+      .replace(/&/g, '&');
+    const display = match[1] != null;
+    if (typeof katex !== 'undefined') {
+      try {
+        parts.push(katex.renderToString(tex, { displayMode: display, throwOnError: false }));
+      } catch (e) {
+        parts.push(escapeHtml(match[0]));
+      }
+    } else {
+      parts.push(escapeHtml(match[0]));
+    }
+    last = match.index + match[0].length;
   }
-  return safe;
+  parts.push(escapeHtml(raw.slice(last)).replace(/【([^】]+)】/g, '<span class="hl-key">$1</span>'));
+  return parts.join('');
 }
 
 function shuffleArray(items) {
@@ -212,10 +223,13 @@ function normalizeGymData(raw) {
       const optsArray = Array.isArray(q.options)
         ? q.options
         : OPTION_LABELS.map((key) => q.options?.[key] ?? '');
+      const letter = String(q.answer || '').trim().toUpperCase();
       const answerIndex =
         typeof q.answerIndex === 'number'
           ? q.answerIndex
-          : Math.max(0, OPTION_LABELS.indexOf(String(q.answer || 'A').toUpperCase()));
+          : OPTION_LABELS.includes(letter)
+            ? OPTION_LABELS.indexOf(letter)
+            : null;
 
       return {
         id: q.id,
@@ -511,6 +525,10 @@ function startTypewriter(text) {
   stopTypewriter();
   typewriterFullText = text;
   el.dialogText.textContent = '';
+  if (text.includes('$') || text.includes('\\')) {
+    finishTypewriter();
+    return;
+  }
   el.typewriterHint.textContent = '點擊對話框即時顯示全文';
 
   let idx = 0;
@@ -552,12 +570,21 @@ function handleOptionSelect(selectedIndex) {
 
   const stage = getCurrentStage();
   const q = getCurrentQuestion();
-  const isCorrect = selectedIndex === q.answerIndex;
+  const isCorrect = q.answerIndex != null && selectedIndex === q.answerIndex;
   battle.answeredCount++;
 
   el.optionBtns.forEach((btn) => {
     btn.disabled = true;
   });
+
+  if (q.answerIndex == null) {
+    el.correctComboNote.textContent = '此題未附官方答案，不計分、不扣血。';
+    el.correctExplanation.innerHTML = formatRichText(q.explanation || '');
+    el.optionsGrid.classList.add('hidden');
+    el.correctFeedbackPanel.classList.remove('hidden');
+    battle.answeredCount--;
+    return;
+  }
 
   if (isCorrect) {
     battle.correctCount++;
@@ -589,7 +616,7 @@ function handleOptionSelect(selectedIndex) {
     } else {
       el.correctComboNote.textContent = battle.combo >= 2 ? `COMBO x${battle.combo}!` : '命中弱點！';
     }
-    el.correctExplanation.textContent = q.explanation;
+    el.correctExplanation.innerHTML = formatRichText(q.explanation || '');
     el.optionsGrid.classList.add('hidden');
     el.correctFeedbackPanel.classList.remove('hidden');
   } else {
@@ -621,7 +648,7 @@ function handleOptionSelect(selectedIndex) {
     el.modalCorrectAnswer.innerHTML = formatRichText(
       `${OPTION_LABELS[q.answerIndex]}. ${q.options[q.answerIndex]}`
     );
-    el.modalExplanationText.textContent = q.explanation;
+    el.modalExplanationText.innerHTML = formatRichText(q.explanation || '');
     el.modalExplanation.classList.remove('hidden');
   }
 }

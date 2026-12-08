@@ -772,6 +772,14 @@ body {
   word-break: break-word;
 }
 
+.dialog-text .katex,
+.move-text .katex,
+.correct-explanation .katex,
+.modal-body .katex,
+.mistake-item .katex {
+  font-size: 1.05em;
+}
+
 /* 答對後的回饋面板 */
 .feedback-panel {
   display: flex;

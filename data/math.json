@@ -1,8 +1,8 @@
 {
   "gymId": "dse-math",
-  "title": "DSE 數學核心精選",
+  "title": "DSE 數學選擇題全集",
   "author": "香港中學文憑試",
-  "source": "HKDSE Mathematics Paper 2 & School Exam",
+  "source": "exam.tex · HKDSE Mathematics Paper 2 及校本試卷",
   "elementType": "數學系",
   "badgeName": "數學徽章",
   "totalGyms": 12,
@@ -55,9 +55,9 @@
   "questions": [
     {
       "id": 1,
-      "section": "指數與根式",
+      "section": "代數與指數",
       "stage": 1,
-      "question": "$(27 \\cdot 9^{n+1})^3 =$",
+      "question": "$(27\\cdot9^{n+1})^3=$",
       "options": {
         "A": "$3^{6n+12}$",
         "B": "$3^{6n+15}$",
@@ -65,277 +65,627 @@
         "D": "$3^{9n+15}$"
       },
       "answer": "B",
-      "explanation": "27 = 3^3，9 = 3^2，所以 27 · 9^{n+1} = 3^3 · (3^2)^{n+1} = 3^3 · 3^{2n+2} = 3^{2n+5}。再立方得 3^{3(2n+5)} = 3^{6n+15}。"
+      "explanation": "來源：DSE-2013 PII Q01。官方選擇題答案是 B。"
     },
     {
       "id": 2,
-      "section": "公式與因式分解",
+      "section": "代數與指數",
       "stage": 1,
-      "question": "若 $\\dfrac{y-1}{c} = \\dfrac{y+1}{d}$，則 $y =$",
+      "question": "若 $\\dfrac{y-1}{c}=\\dfrac {y+1}{d}$ 則 $ y=$",
       "options": {
         "A": "$\\dfrac{c-d}{c+d}$",
         "B": "$\\dfrac{d-c}{c+d}$",
         "C": "$\\dfrac{c+d}{c-d}$",
         "D": "$\\dfrac{c+d}{d-c}$"
       },
-      "answer": "C",
-      "explanation": "交叉相乘：d(y-1) = c(y+1) ⇒ dy - d = cy + c ⇒ dy - cy = c + d ⇒ y(d-c) = c+d ⇒ y = (c+d)/(d-c) = (c+d)/(c-d)（注意符號）。"
+      "answer": "D",
+      "explanation": "來源：DSE-2013 PII Q02。官方選擇題答案是 D。"
     },
     {
       "id": 3,
-      "section": "公式與因式分解",
+      "section": "代數與指數",
       "stage": 1,
-      "question": "$hl - kl + hm - km - hn + kn =$",
+      "question": "$ hl-kl+hm-km-hn+kn=$",
       "options": {
         "A": "$(h+k)(l-m+n)$",
         "B": "$(h+k)(l+m-n)$",
         "C": "$(h-k)(l-m+n)$",
         "D": "$(h-k)(l+m-n)$"
       },
-      "answer": "C",
-      "explanation": "分組：h(l + m - n) - k(l + m - n) = (h - k)(l + m - n)。等等，重新檢查：hl - kl + hm - km - hn + kn = h(l+m-n) - k(l+m-n) = (h-k)(l+m-n)。"
+      "answer": "D",
+      "explanation": "來源：DSE-2013 PII Q03。官方選擇題答案是 D。"
     },
     {
       "id": 4,
-      "section": "指數與根式",
+      "section": "代數與指數",
       "stage": 1,
-      "question": "$0.0504545 =$",
+      "question": "$0.0504545=$",
       "options": {
-        "A": "$0.051$（準確至 2 位有效數字）",
-        "B": "$0.0505$（準確至 3 位小數）",
-        "C": "$0.05045$（準確至 4 位有效數字）",
-        "D": "$0.05046$（準確至 5 位小數）"
+        "A": "$0.051$(準確至 2 位有效數字)",
+        "B": "$0.0505$(準確至 3 位小數)",
+        "C": "$0.05045$(準確至 4 位有效數字)",
+        "D": "$0.05046$(準確至 5 位小數)"
       },
-      "answer": "B",
-      "explanation": "0.0504545 準確至 3 位小數是 0.050（四捨五入），但選項 B 是 0.0505 準確至 3 位小數？需仔細判斷有效數字與小數位。原題正確答案為 B。"
+      "answer": "C",
+      "explanation": "來源：DSE-2013 PII Q04。官方選擇題答案是 C。"
     },
     {
       "id": 5,
-      "section": "公式與因式分解",
+      "section": "代數與指數",
       "stage": 1,
-      "question": "不等式 $x - \\dfrac{x-1}{2} > 5$ 或 $1 < x - 11$ 的解是",
+      "question": "不等式 $ x-\\dfrac{x-1}{2}>5$ 或 $1<x-11$ 的解是",
       "options": {
-        "A": "$x > 9$",
-        "B": "$x > 10$",
-        "C": "$x > 11$",
-        "D": "$x > 12$"
+        "A": "$ x>9$",
+        "B": "$ x>10$",
+        "C": "$ x>11$",
+        "D": "$ x>12$"
       },
-      "answer": "B",
-      "explanation": "第一式：2x - (x-1) > 10 ⇒ x +1 > 10 ⇒ x > 9。第二式：x > 12。或運算取聯集，x > 9 或 x > 12，即 x > 9？等等，重新計算。實際應為 x>10。"
+      "answer": "A",
+      "explanation": "來源：DSE-2013 PII Q05。官方選擇題答案是 A。"
     },
     {
       "id": 6,
-      "section": "公式與因式分解",
+      "section": "代數與指數",
       "stage": 1,
-      "question": "設 $k$ 為常數，解 $(x - k)^2 = 4k^2$。",
+      "question": "設 $ k $ 為常數，解 $(x-k)^2=4k^2$。",
       "options": {
-        "A": "$x = 3k$",
-        "B": "$x = 5k$",
-        "C": "$x = -k$ 或 $x = 3k$",
-        "D": "$x = -3k$ 或 $x = 5k$"
+        "A": "$ x=3k $",
+        "B": "$ x=5k $",
+        "C": "$ x=-k $ 或 $ x=3k $",
+        "D": "$ x=-3k $ 或 $ x=5k $"
       },
       "answer": "C",
-      "explanation": "$(x-k)^2 = (2k)^2 ⇒ x-k = ±2k。x-k=2k ⇒ x=3k；x-k=-2k ⇒ x=-k。故 x=-k 或 x=3k。"
+      "explanation": "來源：DSE-2013 PII Q06。官方選擇題答案是 C。"
     },
     {
       "id": 7,
-      "section": "幾何與測量",
-      "stage": 2,
-      "question": "實地面積為 900 m² 的遊樂場，在地圖上的面積為 36 cm²。則地圖的比例尺是",
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "圖所示為 the graph 的 $ y=-2x^2+ax+b $ The equation 的 its axis 的 symmetry 是 （見附圖）",
       "options": {
-        "A": "1:25",
-        "B": "1:50",
-        "C": "1:500",
-        "D": "1:250000"
+        "A": "$ x=2$",
+        "B": "$ x=3$",
+        "C": "$ x=5$",
+        "D": "$ y=8$"
       },
-      "answer": "C",
-      "explanation": "面積比例 = 36 cm² : 900 m² = 36 : 900×10000 = 36 : 9,000,000 = 1 : 250,000。線性比例是面積比例的平方根，即 1:500。"
+      "answer": "B",
+      "explanation": "來源：DSE-2013 PII Q07。官方選擇題答案是 B。"
     },
     {
       "id": 8,
-      "section": "幾何與測量",
-      "stage": 2,
-      "question": "若 $z$ 與 $x$ 成正比，與 $\\sqrt{y}$ 成反比。當 $y$ 減少 64%，$z$ 增加 25%，則 $x$",
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "若 $ a,b,c $ 是 non-zero 常數s 及 $ x(x+3a)+a\\equiv x^2+2(bx+c)$ 則 $ a:b:c=$",
       "options": {
-        "A": "增加 20%",
-        "B": "增加 80%",
-        "C": "減少 25%",
-        "D": "減少 75%"
+        "A": "$2:3:1$",
+        "B": "$2:3:4$",
+        "C": "$3:2:6$",
+        "D": "$6:4:3$"
       },
       "answer": "A",
-      "explanation": "z = kx / √y。y 減少 64% 即變為 36%，√y 變為 60%。z 增加 25% 即變為 1.25z。故 1.25 = x_new / x_old × 1/0.6 ⇒ x_new / x_old = 1.25 × 0.6 = 0.75，即減少 25%？需重新計算正確答案。"
+      "explanation": "來源：DSE-2013 PII Q08。官方選擇題答案是 A。"
     },
     {
       "id": 9,
-      "section": "統計與概率",
-      "stage": 3,
-      "question": "Susan 以每部 $80080 出售兩部汽車。一部獲利 30%，另一部虧損 30%。交易後，Susan",
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "設 $ f(x)=x^{13}-2x+k $ 其中 $ k $ 為常數. 若 $ f(x)$ 可被整除，除數為 $ x+1$ 求除以 $ x-1$",
       "options": {
-        "A": "虧損 $15840",
-        "B": "獲利 $5544",
-        "C": "獲利 $10296",
-        "D": "沒有損益"
+        "A": "$0$",
+        "B": "$-1$",
+        "C": "$2$",
+        "D": "$-2$"
       },
-      "answer": "A",
-      "explanation": "設成本分別為 C1, C2。賣價都是 80080。1.3 C1 = 80080 ⇒ C1=61600；0.7 C2=80080 ⇒ C2≈114400。總成本 176000，總賣價 160160，虧損 15840。"
+      "answer": "D",
+      "explanation": "來源：DSE-2013 PII Q09。官方選擇題答案是 D。"
     },
     {
       "id": 10,
-      "section": "統計與概率",
-      "stage": 3,
-      "question": "一筆 $50000 以年利率 8% 存一年，每月複利。利息最接近",
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "Susan 售出 兩部車，每部 港幣80 080 每件. She 獲利 $30\\",
       "options": {
-        "A": "$4000",
-        "B": "$4122",
-        "C": "$4143",
-        "D": "$4150"
+        "A": "虧蝕 港幣15 840",
+        "B": "獲利 港幣5 544",
+        "C": "獲利 港幣10 296",
+        "D": "has no gain 及 no loss"
       },
-      "answer": "C",
-      "explanation": "月利率 0.08/12 ≈ 0.006667。本利和 = 50000 × (1+0.006667)^12 ≈ 50000 × 1.08285 ≈ 54142.5，利息約 4143。"
+      "answer": "A",
+      "explanation": "來源：DSE-2013 PII Q10。官方選擇題答案是 A。"
     },
     {
       "id": 11,
-      "section": "指數與根式",
+      "section": "代數與指數",
       "stage": 1,
-      "question": "$4^{n+2} \\cdot 3^{2n+4} =$",
+      "question": "一筆 港幣50 000 存入，利率為 $8\\",
       "options": {
-        "A": "$6^{2n+4}$",
-        "B": "$6^{4n+8}$",
-        "C": "$12^{2n+4}$",
-        "D": "$12^{3n+6}$"
+        "A": "港幣4 000",
+        "B": "港幣4 122",
+        "C": "港幣4 143",
+        "D": "港幣4 150"
       },
-      "answer": "A",
-      "explanation": "4^{n+2} = (2^2)^{n+2} = 2^{2n+4}，3^{2n+4} = 3^{2n+4}。所以 2^{2n+4} · 3^{2n+4} = (2·3)^{2n+4} = 6^{2n+4}。"
+      "answer": "D",
+      "explanation": "來源：DSE-2013 PII Q11。官方選擇題答案是 D。"
     },
     {
       "id": 12,
-      "section": "公式與因式分解",
-      "stage": 1,
-      "question": "$2x^2 + xy - y^2 + 4x + 4y =$",
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "The actual area 的 a playground 是 $900 m^2$ Its area on a map 是 $36 cm^2$ 則 the 地圖的比例尺 是",
       "options": {
-        "A": "$(x+y)(2x+y-4)$",
-        "B": "$(x+y)(2x-y+4)$",
-        "C": "$(x-y)(2x+y-4)$",
-        "D": "$(x-y)(2x-y+4)$"
+        "A": "$1:25$",
+        "B": "$1:50$",
+        "C": "$1:500$",
+        "D": "$1:250 000$"
       },
-      "answer": "B",
-      "explanation": "嘗試分組或因式分解：2x^2 + xy - y^2 + 4x + 4y = (2x - y)(x + y) + 4(x + y) = (x+y)(2x - y + 4)。"
+      "answer": "C",
+      "explanation": "來源：DSE-2013 PII Q12。官方選擇題答案是 C。"
     },
     {
       "id": 13,
-      "section": "幾何與測量",
-      "stage": 2,
-      "question": "地圖比例尺為 1:50 000。若機場實際面積為 10 km²，則地圖上面積為",
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "已知 $ z $ 正變於 $ x $ 及 反變於 $\\sqrt y $ 若 $ y $ 是 decreased by $64\\",
       "options": {
-        "A": "2 cm²",
-        "B": "4 cm²",
-        "C": "20 cm²",
-        "D": "40 cm²"
+        "A": "increases by $20\\",
+        "B": "increases by $80\\",
+        "C": "decreases by $25\\",
+        "D": "decreases by $75\\"
       },
-      "answer": "B",
-      "explanation": "線性比例 1:50000，面積比例 1:50000² = 1:2,500,000,000。10 km² = 10 × 10^{10} cm² = 10^{11} cm²。地圖面積 = 10^{11} / 2.5×10^9 = 40 cm²？重新計算正確值。"
+      "answer": "C",
+      "explanation": "來源：DSE-2013 PII Q13。官方選擇題答案是 C。"
     },
     {
       "id": 14,
-      "section": "統計與概率",
-      "stage": 3,
-      "question": "從編號 1 至 7 的七張卡片中同時隨機抽出兩張，兩數乘積為奇數的概率是",
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "圖所示為 $ x+ay+b=0$ Which statements 是 true? I $ a<0$ II $ b<0$ III $ a<b $（見附圖）",
       "options": {
-        "A": "$\\dfrac{2}{7}$",
-        "B": "$\\dfrac{4}{7}$",
-        "C": "$\\dfrac{12}{49}$",
-        "D": "$\\dfrac{16}{49}$"
+        "A": "I 及 II 只有",
+        "B": "I 及 III 只有",
+        "C": "II 及 III 只有",
+        "D": "I, II 及 III"
       },
-      "answer": "A",
-      "explanation": "奇數卡片：1,3,5,7 共 4 張。抽出兩張都是奇數的方法數 C(4,2)=6，總方法數 C(7,2)=21，概率 6/21=2/7。"
+      "answer": "D",
+      "explanation": "來源：DSE-2013 PII Q14。官方選擇題答案是 D。"
     },
     {
       "id": 15,
-      "section": "指數與根式",
-      "stage": 1,
-      "question": "$(2^n)(8^{3n}) / 64^n =$",
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "圖中, the regular octagon 是 divided into eight identical isosceles triangles 及 four 的 them 是 shaded. The number 的 axes 的 反射對稱 的 the octagon 是 （見附圖）",
       "options": {
-        "A": "$4^n$",
-        "B": "$4^{2n}$",
-        "C": "$4^{-3n}$",
-        "D": "$4^{-4n}$"
+        "A": "$2$",
+        "B": "$4$",
+        "C": "$8$",
+        "D": "$16$"
       },
-      "answer": "A",
-      "explanation": "8=2^3, 64=2^6 或 4^3。2^n · (2^3)^{3n} / (2^6)^n = 2^n · 2^{9n} / 2^{6n} = 2^{n+9n-6n} = 2^{4n} = (2^2)^{2n} = 4^{2n}？等等重新計算：實際常見答案為 4^n。"
+      "answer": "B",
+      "explanation": "來源：DSE-2013 PII Q15。官方選擇題答案是 B。"
     },
     {
       "id": 16,
-      "section": "公式與因式分解",
-      "stage": 1,
-      "question": "若 $m(m-a)=a(1-m)$，則 $a=$",
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "圖中, the diameter 的 the semicircle $ ABC $ 是 $3 cm $ 若 chord $ AC=2 cm $ 求 the area 的 the shaded region corrected to the nearest $0.01 cm^2$（見附圖）",
       "options": {
-        "A": "$m$",
-        "B": "$2m$",
-        "C": "$m^2$",
-        "D": "$\\dfrac{m^2+m}{2}$"
+        "A": "$0.23 cm^2$",
+        "B": "$0.52 cm^2$",
+        "C": "$0.64 cm^2$",
+        "D": "$1.07 cm^2$"
       },
-      "answer": "A",
-      "explanation": "展開：m^2 - ma = a - am ⇒ m^2 = a ⇒ a=m（假設 m≠0）。"
+      "answer": "B",
+      "explanation": "來源：DSE-2013 PII Q16。官方選擇題答案是 B。"
     },
     {
       "id": 17,
-      "section": "統計與概率",
-      "stage": 3,
-      "question": "九個數字 14,6,4,5,7,5,x,y,z 的平均數是 8，眾數是 14。則中位數是",
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "圖中, the solid consists 的 a right circular cone 及 a hemisphere with a common base. The base radius 及 the height 的 the circular cone 是 $3 cm $ 及 $4 cm $ 分別. 求 the total surface area 的 the solid. （見附圖）",
       "options": {
-        "A": "5",
-        "B": "6",
-        "C": "7",
-        "D": "8"
+        "A": "$30\\pi cm^2$",
+        "B": "$33\\pi cm^2$",
+        "C": "$48\\pi cm^2$",
+        "D": "$51\\pi cm^2$"
       },
-      "answer": "C",
-      "explanation": "眾數 14 表示至少兩個 14。平均數 8 可推算 x+y+z 的值，排序後中位數通常為 7。"
+      "answer": "B",
+      "explanation": "來源：DSE-2013 PII Q17。官方選擇題答案是 B。"
     },
     {
       "id": 18,
       "section": "幾何與測量",
       "stage": 2,
-      "question": "正 n 邊形的一個內角是其外角的 4 倍。下列何者正確？ I. n=10 II. 對角線數目為 10 III. 旋轉對稱摺數為 10",
+      "question": "圖中 $ ABCD $ 是 a trapezium with $ AD// BC $ 及 $ AD:BC=2:3$ 設 $ E $ be the midpoint 的 $ BC $$ AC $ 及 $ DE $ intersect at $ F $ 若 the area 的 $\\Delta CEF $ 是 $36 cm^2$ 則 the area 的 the trapezium $ ABCD $ 是. （見附圖）",
       "options": {
-        "A": "I only",
-        "B": "II only",
-        "C": "I and III only",
-        "D": "II and III only"
+        "A": "$216 cm^2$",
+        "B": "$264 cm^2$",
+        "C": "$280 cm^2$",
+        "D": "$320 cm^2$"
       },
       "answer": "C",
-      "explanation": "外角 360°/n，內角 4 倍 ⇒ 4×360/n + 360/n = 180 ⇒ 5×360/n=180 ⇒ n=10。旋轉對稱摺數也是 10。"
+      "explanation": "來源：DSE-2013 PII Q18。官方選擇題答案是 C。"
     },
     {
       "id": 19,
-      "section": "公式與因式分解",
-      "stage": 1,
-      "question": "若 $0^\\circ < x < 90^\\circ$，下列何者必正確？ I. tan x tan(90°-x)=1 II. sin x - sin(90°-x)<0 III. cos x + cos(90°-x)>0",
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "圖中 $ ABCD $ 是 a circle $ AC $ 及 $ BD $ intersect at $ E $ 若 $ AB=AD $$ AD// BC $ 則 $\\angle BAE=$（見附圖）",
       "options": {
-        "A": "I and II only",
-        "B": "I and III only",
-        "C": "II and III only",
-        "D": "I, II and III"
+        "A": "$53^\\circ $",
+        "B": "$57^\\circ $",
+        "C": "$69^\\circ $",
+        "D": "$74^\\circ $"
       },
-      "answer": "B",
-      "explanation": "I 正確（tan(90-x)=cot x）。II 不一定（取決於 x 是否 >45°）。III 正確（sin x + cos x >0）。"
+      "answer": "C",
+      "explanation": "來源：DSE-2013 PII Q19。官方選擇題答案是 C。"
     },
     {
       "id": 20,
-      "section": "統計與概率",
-      "stage": 3,
-      "question": "若五個數的方差是 13，則 3x1+4, 3x2+4, ..., 3x5+4 的方差是",
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "圖中, the bearing 的 $ P $ from $ O $ 是 $ S86^{\\circ}E $ 及 the bearing 的 from $ O $ 是 $ N32^{\\circ}E $ 若 $ P $ 及 $ Q $ 是 equidistant from $ O $ 則 the bearing 的 $ P $ from $ Q $ 是 （見附圖）",
       "options": {
-        "A": "39",
-        "B": "43",
-        "C": "117",
-        "D": "121"
+        "A": "N $24^\\circ $ W",
+        "B": "N $27^\\circ $ W",
+        "C": "S $24^\\circ $ E",
+        "D": "S $27^\\circ $ E"
       },
-      "answer": "C",
-      "explanation": "方差受常數加法不影響，乘法乘以係數平方：13 × 3² = 117。"
+      "answer": "D",
+      "explanation": "來源：DSE-2013 PII Q20。官方選擇題答案是 D。"
     },
     {
       "id": 21,
-      "section": "指數與根式",
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "An 內角 的 a regular $ n $-gon 是 four times an 外角. 何者正確? I $ n=10$ II. The number 的 diagonals 的 the polygon 是 10. III. The number 的 folds 的 旋轉對稱 的 the polygon 是 10",
+      "options": {
+        "A": "I 只有",
+        "B": "II 只有",
+        "C": "I 及 III 只有",
+        "D": "II 及 III 只有"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2013 PII Q21。官方選擇題答案是 C。"
+    },
+    {
+      "id": 22,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "In $\\triangle ABC $$ AB:BC:AC=8:15:17$ 求 $\\cos A:\\cos C $",
+      "options": {
+        "A": "$8:15$",
+        "B": "$8:17$",
+        "C": "$15:8$",
+        "D": "$15:17$"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2013 PII Q22。官方選擇題答案是 A。"
+    },
+    {
+      "id": 23,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "若 $0^\\circ<x<90^\\circ $ 何者必定正確? I $\\tan x\\tan(90^\\circ-x)=1$ II $\\sin x-\\sin(90^\\circ-x)<0$ III $\\cos x+\\cos(90^\\circ-x)>0$",
+      "options": {
+        "A": "I 及 II 只有",
+        "B": "I 及 III 只有",
+        "C": "II 及 III 只有",
+        "D": "I, II 及 III"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2013 PII Q23。官方選擇題答案是 B。"
+    },
+    {
+      "id": 24,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "點的坐標 $ A $ 及 $ B $ 是 $(2,5)$ 及 $(4, -1)$ 分別. 設 $ P $ be a moving point in the rectangular coordinate plane 使得 $ AP = BP $ 求 the equation 的 the locus 的 $ P $",
+      "options": {
+        "A": "$ x-3y+3=0$",
+        "B": "$ x-3y-7=0$",
+        "C": "$ x-3y+13=0$",
+        "D": "$3x+y-11=0$"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2013 PII Q24。官方選擇題答案是 A。"
+    },
+    {
+      "id": 25,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "The equation 的 the circle $ C $ 是 $2x^2+2y^2-4x+8y-5=0$ 點的坐標 $ P $ 及 $ Q $ 是 $(-1, 2)$ 及 ($4,0)$ 分別. 下列何者 是/是 true? I. The radius 的 $ C $ 是 5. II. The midpoint 的 $ PQ $ lies outside $ C $ III. 若 $ G $ 是 the centre 的 $ C $ 則 $\\angle PGQ $ 是 acute angle",
+      "options": {
+        "A": "I 只有",
+        "B": "II 只有",
+        "C": "I 及 III 只有",
+        "D": "II 及 III 只有"
+      },
+      "answer": "D",
+      "explanation": "來源：DSE-2013 PII Q25。官方選擇題答案是 D。"
+    },
+    {
+      "id": 26,
+      "section": "統計與概率",
+      "stage": 3,
+      "question": "Two numbers 是 randomly drawn at the same time from seven cards numbered 1, 2, 3, 4, 5, 6 及 7 分別. 求 the probability that the product 的 the numbers drawn 是 an odd number",
+      "options": {
+        "A": "$\\frac27$",
+        "B": "$\\frac47$",
+        "C": "$\\frac{12}{49}$",
+        "D": "$\\frac{16}{49}$"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2013 PII Q26。官方選擇題答案是 A。"
+    },
+    {
+      "id": 27,
+      "section": "統計與概率",
+      "stage": 3,
+      "question": "若 the mean 及 mode 的 nine numbers $14,6,4,5,7,5,x,y,z $ 是 8 及 14 分別, 則 the median 的 these nine number 是",
+      "options": {
+        "A": "$5$",
+        "B": "$6$",
+        "C": "$7$",
+        "D": "$8$"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2013 PII Q27。官方選擇題答案是 B。"
+    },
+    {
+      "id": 28,
+      "section": "統計與概率",
+      "stage": 3,
+      "question": "The 散點圖 shows the relation between $ x $ 及 $ y $ Which may represent the relation? （見附圖）",
+      "options": {
+        "A": "$ y $ increases 當 $ x $ increases",
+        "B": "$ y $ decreases 當 $ x $ increases",
+        "C": "$ y $ varies 反變於 $ x^2$",
+        "D": "$ y $ 正變於 $ x^{-3}$"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2013 PII Q28。官方選擇題答案是 A。"
+    },
+    {
+      "id": 29,
+      "section": "統計與概率",
+      "stage": 3,
+      "question": "The 幹葉圖 shows hourly wages. Which 箱形圖 may represent them?$【4 | 0 2 2 2 4 4 4 7 5 | 0 0 1 2 2 6 8 9 6 | 3 5 5 7 7 | 0 8 | 2 6 9 | 5】$（題目有圖，圖未能在遊戲中顯示）",
+      "options": {
+        "A": "圖像 A（見試卷）",
+        "B": "圖像 B（見試卷）",
+        "C": "圖像 C（見試卷）",
+        "D": "圖像 D（見試卷）"
+      },
+      "answer": "D",
+      "explanation": "來源：DSE-2013 PII Q29。官方選擇題答案是 D。"
+    },
+    {
+      "id": 30,
+      "section": "統計與概率",
+      "stage": 3,
+      "question": "The 圓形圖 below show the distributions 的 the profits 的 stationery shop $ X $ 及 stationery shop $ Y $ from the sales 的 stationery in a certain month. 下列何者必定正確? （見附圖）",
+      "options": {
+        "A": "In that month, the profit from the sales 的 pencils 的 stationery shop $ X $ 是 the same as that 的 stationery shop $ Y $",
+        "B": "In that month, the total profit from the sales 的 pens 及 notebooks 的 stationery shop $ X $ 是 less than the total profit from the sales 的 rulers 及 pencils 的 the shop",
+        "C": "$ k=14$",
+        "D": "$\\theta=36^\\circ $"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2013 PII Q30。官方選擇題答案是 B。"
+    },
+    {
+      "id": 31,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "The L.C.M. 的 $ a^2+4a+4$$ a^2-4$ 及 $ a^3+8$ 是",
+      "options": {
+        "A": "$ a+2$",
+        "B": "$(a-2)(a+2)^2(a^2-2a+4)$",
+        "C": "$(a-2)(a+2)^2(a^2+2a+4)$",
+        "D": "$(a-2)(a+2)^4(a^2-2a+4)$"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2013 PII Q31。官方選擇題答案是 B。"
+    },
+    {
+      "id": 32,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "下圖所示為 the graph 的 $ y=ab^x $ 其中 $ a $ 及 $ b $ 是 常數s. 下列哪一幅圖像可以表示 the relation between $ x $ 及 $\\log_7 y $?（題目有圖，圖未能在遊戲中顯示）",
+      "options": {
+        "A": "圖像 A（見試卷）",
+        "B": "圖像 B（見試卷）",
+        "C": "圖像 C（見試卷）",
+        "D": "圖像 D（見試卷）"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2013 PII Q32。官方選擇題答案是 B。"
+    },
+    {
+      "id": 33,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "$ A00000E00001_{16}=$",
+      "options": {
+        "A": "$10\\times16^{11}+14\\times16^5+17$",
+        "B": "$11\\times16^{11}+15\\times16^5+17$",
+        "C": "$10\\times16^{12}+14\\times16^6+272$",
+        "D": "$11\\times16^{12}+15\\times16^6+272$"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2013 PII Q33。官方選擇題答案是 A。"
+    },
+    {
+      "id": 34,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "若 $ x-\\log y=x^2-\\log y^2-10=2$ 則 $ y=$",
+      "options": {
+        "A": "$100$",
+        "B": "$2$ 或 $-4$",
+        "C": "$\\frac1{100}$ 或 $10 000$",
+        "D": "$\\frac1{10 000}$ 或 $100$"
+      },
+      "answer": "D",
+      "explanation": "來源：DSE-2013 PII Q34。官方選擇題答案是 D。"
+    },
+    {
+      "id": 35,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "若 $\\alpha \\neq \\beta $ 及 $\\begin{cases} 3\\alpha = \\alpha^2 - 5 3\\beta = \\beta^2 - 5 \\end{cases}$ 則 $\\alpha\\beta =$",
+      "options": {
+        "A": "$3$",
+        "B": "$-3$",
+        "C": "$5$",
+        "D": "$-5$"
+      },
+      "answer": "D",
+      "explanation": "來源：DSE-2013 PII Q35。官方選擇題答案是 D。"
+    },
+    {
+      "id": 36,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "The real part 的 $ i+2i^2+3i^3+4i^4$ 是",
+      "options": {
+        "A": "$2$",
+        "B": "$-2$",
+        "C": "$6$",
+        "D": "$-6$"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2013 PII Q36。官方選擇題答案是 A。"
+    },
+    {
+      "id": 37,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "Consider the following system 的 inequalities: \\[ \\begin{cases} x \\ge 2 y \\ge 0 x + 4y \\le 22 4x - y \\le 20 \\end{cases} \\] 設 $ D $ be the region which represents the above system 的 inequalities. 若 $(x, y)$ 是 a point lying in $ D $ 則 the greatest value 的 $3y - 4x + 15$ 是",
+      "options": {
+        "A": "$3$",
+        "B": "$17$",
+        "C": "$22$",
+        "D": "$30$"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2013 PII Q37。官方選擇題答案是 C。"
+    },
+    {
+      "id": 38,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "The $ n $ th term 的 a sequence 是 $2n-19$ 何者正確? I. 25 是 a term 的 the sequence.. II. The sequence has 10 negative terms. III. The sum 的 the first n terms 的 the sequence 是 $ n^2-18n $",
+      "options": {
+        "A": "I 只有",
+        "B": "II 只有",
+        "C": "I 及 III 只有",
+        "D": "II 及 III 只有"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2013 PII Q38。官方選擇題答案是 C。"
+    },
+    {
+      "id": 39,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "設 $ h $ 及 $ k $ 為常數. 圖所示為 the graph 的 $ y= h+k \\tan 2x^\\circ $ 其中 $0\\leq x \\leq \\alpha $ 下列何者正確? （見附圖） I $ h>0$ II $ k<0$ III $\\tan \\alpha=\\frac{1}{k}$",
+      "options": {
+        "A": "I 及 II 只有",
+        "B": "I 及 III 只有",
+        "C": "II 及 III 只有",
+        "D": "I, II 及 III"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2013 PII Q39。官方選擇題答案是 A。"
+    },
+    {
+      "id": 40,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "若 the height 的 a regular tetrahedron has height $2 cm $ 則 the volume 的 the tetrahedron 是",
+      "options": {
+        "A": "$2 cm^3$",
+        "B": "$\\sqrt3 cm^3$",
+        "C": "$\\sqrt6 cm^3$",
+        "D": "$3\\sqrt3 cm^3$"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2013 PII Q40。官方選擇題答案是 B。"
+    },
+    {
+      "id": 41,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "圖中 $ O $ 是 the centre 的 the circle $ ABC $ 及 $ DE $ 是 tangent to the circle at $ A $ 若 $ AB $ 是 the angle bisector 的 $\\angle CAE $ 則 $\\angle ACO =$（見附圖）",
+      "options": {
+        "A": "$26^\\circ $",
+        "B": "$28^\\circ $",
+        "C": "$31^\\circ $",
+        "D": "$34^\\circ $"
+      },
+      "answer": "D",
+      "explanation": "來源：DSE-2013 PII Q41。官方選擇題答案是 D。"
+    },
+    {
+      "id": 42,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "求 the range 的 $ k $ 使得 the circle $ x^2+y^2+2x-2y-7=0$ 及 the 直線 $3x-4y+k=0$ intersect",
+      "options": {
+        "A": "$-8<k<22$",
+        "B": "$-8\\le k\\le22$",
+        "C": "$ k<-22$ 或 $ k>8$",
+        "D": "$ k\\le-22$ 或 $ k\\ge8$"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2013 PII Q42。官方選擇題答案是 B。"
+    },
+    {
+      "id": 43,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "設 $ O $ be the origin. 若 點的坐標 $ A $ 及 $ B $ 是 $(0,12)$ 及 $ (30, 12)$ 分別, 則 the $ y-$ coordinate 的 the circumcentre 的 $\\Delta OAB $ 是",
+      "options": {
+        "A": "$6$",
+        "B": "$8$",
+        "C": "$12$",
+        "D": "$15$"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2013 PII Q43。官方選擇題答案是 A。"
+    },
+    {
+      "id": 44,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "若 the first three digits 及 the last five digits 的 an eight-digit phone number 是 formed by a permutation 的 $5,6,9$ 及 a permutation 的 $2,3, 4,7,8$ 分別, how many different eight-digit phone numbers can be formed?",
+      "options": {
+        "A": "$15$",
+        "B": "$126$",
+        "C": "$720$",
+        "D": "$40 320$"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2013 PII Q44。官方選擇題答案是 C。"
+    },
+    {
+      "id": 45,
+      "section": "統計與概率",
+      "stage": 3,
+      "question": "若 the variance 的 the five numbers $ x_1, x_2, x_3, x_4$ 及 $ x_5$ 是 13, 則 the variance 的 the five numbers $ 3x_1+4, 3x_2+4, 3x_3+4, 3x_4+4 $ 及 $3x_5 +4$ 是",
+      "options": {
+        "A": "$39$",
+        "B": "$43$",
+        "C": "$117$",
+        "D": "$121$"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2013 PII Q45。官方選擇題答案是 C。"
+    },
+    {
+      "id": 46,
+      "section": "代數與指數",
       "stage": 1,
       "question": "$\\dfrac{(2x^4)^3}{2x^5} =$",
       "options": {
@@ -345,50 +695,5034 @@
         "D": "$4x^{59}$"
       },
       "answer": "C",
-      "explanation": "(2x^4)^3 = 8 x^{12}，除以 2x^5 = 4 x^7。"
+      "explanation": "來源：DSE-2012 PII Q01。官方選擇題答案是 C。"
     },
     {
-      "id": 22,
-      "section": "公式與因式分解",
+      "id": 47,
+      "section": "代數與指數",
       "stage": 1,
       "question": "$(4x+y)^2 - (4x-y)^2 =$",
       "options": {
-        "A": "0",
+        "A": "$0$",
         "B": "$2y^2$",
-        "C": "$8xy$",
-        "D": "$16xy$"
+        "C": "$8xy $",
+        "D": "$16xy $"
       },
       "answer": "D",
-      "explanation": "平方差公式：a^2 - b^2 = (a-b)(a+b)。a=4x+y, b=4x-y ⇒ a-b=2y, a+b=8x ⇒ 16xy。"
+      "explanation": "來源：DSE-2012 PII Q02。官方選擇題答案是 D。"
     },
     {
-      "id": 23,
-      "section": "統計與概率",
-      "stage": 3,
-      "question": "一公司 37.5% 員工是女性。60% 男性與 80% 女性已婚。已婚員工百分比是",
+      "id": 48,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "若 $ p $ 及 $ q $ 是 常數s 使得 $ x^2 + p \\equiv (x+2)(x+q) + 10$ 則 $ p =$",
       "options": {
-        "A": "32.5%",
-        "B": "45%",
-        "C": "55%",
-        "D": "67.5%"
+        "A": "$-4$",
+        "B": "$-2$",
+        "C": "$6$",
+        "D": "$10$"
       },
-      "answer": "D",
-      "explanation": "男性 62.5%，已婚男性 0.6×62.5=37.5%；女性 37.5%，已婚 0.8×37.5=30%；合計 67.5%。"
+      "answer": "C",
+      "explanation": "來源：DSE-2012 PII Q03。官方選擇題答案是 C。"
     },
     {
-      "id": 24,
+      "id": 49,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "若 $ k $ 為常數 使得 $ x^3 + 4x^2 + kx - 12$ 可被整除，除數為 $ x+3$ 則 $ k =$",
+      "options": {
+        "A": "$-25$",
+        "B": "$-1$",
+        "C": "$1$",
+        "D": "$17$"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2012 PII Q04。官方選擇題答案是 B。"
+    },
+    {
+      "id": 50,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "若 $ m + 2n + 6 = 2m - n = 7$ 則 $ n =$",
+      "options": {
+        "A": "$-4$",
+        "B": "$-1$",
+        "C": "$3$",
+        "D": "$11$"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2012 PII Q05。官方選擇題答案是 B。"
+    },
+    {
+      "id": 51,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "圖所示為 the graph 的 $ y = a(x+b)^2$ 其中 $ a $ 及 $ b $ 是 常數s. 下列何者正確? （見附圖）",
+      "options": {
+        "A": "$ a > 0$ 及 $ b > 0$",
+        "B": "$ a > 0$ 及 $ b < 0$",
+        "C": "$ a < 0$ 及 $ b > 0$",
+        "D": "$ a < 0$ 及 $ b < 0$"
+      },
+      "answer": "D",
+      "explanation": "來源：DSE-2012 PII Q06。官方選擇題答案是 D。"
+    },
+    {
+      "id": 52,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "不等式 $15 + 4x < 3$ 或 $9 - 2x > 1$ 的解是",
+      "options": {
+        "A": "$ x < -3$",
+        "B": "$ x > -3$",
+        "C": "$ x < 4$",
+        "D": "$ x > 4$"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2012 PII Q07。官方選擇題答案是 C。"
+    },
+    {
+      "id": 53,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "In a company, $37.5\\",
+      "options": {
+        "A": "$32.5\\",
+        "B": "$45\\",
+        "C": "$55\\",
+        "D": "$67.5\\"
+      },
+      "answer": "D",
+      "explanation": "來源：DSE-2012 PII Q08。官方選擇題答案是 D。"
+    },
+    {
+      "id": 54,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "若 $ x $ 及 $ y $ 是 non-zero numbers 使得 $\\dfrac{6x+5y}{3y-2x} = 7$ 則 $ x : y =$",
+      "options": {
+        "A": "$4 : 5$",
+        "B": "$4 : 13$",
+        "C": "$5 : 4$",
+        "D": "$13 : 4$"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2012 PII Q09。官方選擇題答案是 A。"
+    },
+    {
+      "id": 55,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "已知 $ y $ partly 正變於 $ x^2$ 及 partly varies 反變於 $ x $ 當 $ x = 1$$ y = -4$ 及 當 $ x = 2$$ y = 5$ 當 $ x = -2$$ y =$",
+      "options": {
+        "A": "$-11$",
+        "B": "$-5$",
+        "C": "$5$",
+        "D": "$11$"
+      },
+      "answer": "D",
+      "explanation": "來源：DSE-2012 PII Q10。官方選擇題答案是 D。"
+    },
+    {
+      "id": 56,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "Mary performs a typing task for $7$ hours. Her average typing speeds for the first $3$ hours 及 the last $4$ hours 是 $63$ words per minute 及 $56$ words per minute 分別. 求 her average typing speed for the $7$ hours",
+      "options": {
+        "A": "$17$ words per minute",
+        "B": "$35$ words per minute",
+        "C": "$59$ words per minute",
+        "D": "$60$ words per minute"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2012 PII Q11。官方選擇題答案是 C。"
+    },
+    {
+      "id": 57,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "圖中, the 1st pattern consists 的 $1$ dot. For any positive integer $ n $ the $(n+1)$ th pattern 是 formed by adding $ n $ dots to the $ n $ th pattern. 求 the number 的 dots in the 8th pattern. （見附圖）",
+      "options": {
+        "A": "$22$",
+        "B": "$29$",
+        "C": "$36$",
+        "D": "$37$"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2012 PII Q12。官方選擇題答案是 B。"
+    },
+    {
+      "id": 58,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "$0.0322515 =$",
+      "options": {
+        "A": "$0.032$(準確至 $3$ 位有效數字)",
+        "B": "$0.0322$(準確至 $4$ 位小數)",
+        "C": "$0.03225$(準確至 $5$ 位有效數字)",
+        "D": "$0.032252$(準確至 $6$ 位小數)"
+      },
+      "answer": "D",
+      "explanation": "來源：DSE-2012 PII Q13。官方選擇題答案是 D。"
+    },
+    {
+      "id": 59,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "The length 的 a piece 的 thin string 是 measured as $25 m $ 準確至最接近 $ m $ 若 the string 是 cut into $ n $ pieces 使得 the length 的 每件 piece 是 measured as $5 cm $ 準確至最接近 $ cm $ 求 the greatest possible value 的 $ n $",
+      "options": {
+        "A": "$445$",
+        "B": "$566$",
+        "C": "$567$",
+        "D": "$650$"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2012 PII Q14。官方選擇題答案是 B。"
+    },
+    {
+      "id": 60,
       "section": "幾何與測量",
       "stage": 2,
-      "question": "點 A(2,5) 與 B(4,-1)，P 滿足 AP=BP。P 的軌跡方程是",
+      "question": "圖中, the area 的 quadrilateral $ ABCD $ 是 （見附圖）",
       "options": {
-        "A": "$x-3y+3=0$",
-        "B": "$x-3y-7=0$",
-        "C": "$x-3y+13=0$",
-        "D": "$3x+y-11=0$"
+        "A": "$144 cm^2$",
+        "B": "$160 cm^2$",
+        "C": "$178 cm^2$",
+        "D": "$288 cm^2$"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2012 PII Q15。官方選擇題答案是 A。"
+    },
+    {
+      "id": 61,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "圖中 $ OAB $ 及 $ OCD $ 是 sectors with centre $ O $ 若 arc $ AB = 12\\pi cm $ arc $ CD = 16\\pi cm $ 及 $ OA = 30 cm $ 則 $ AC =$（見附圖）",
+      "options": {
+        "A": "$5 cm $",
+        "B": "$10 cm $",
+        "C": "$20 cm $",
+        "D": "$40 cm $"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2012 PII Q16。官方選擇題答案是 B。"
+    },
+    {
+      "id": 62,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "圖中 $ ABCD $ 是 a parallelogram $ E $ 及 $ F $ 是 points lying on $ AB $ 及 $ CD $ 分別 $ AD $ produced 及 $ EF $ produced meet at $ G $ 已知 $ DF : FC = 3 : 4$ 及 $ AD : DG = 1 : 1$ 若 the area 的 $\\triangle DFG $ 是 $3 cm^2$ 則 the area 的 the parallelogram $ ABCD $ 是 （見附圖）",
+      "options": {
+        "A": "$12 cm^2$",
+        "B": "$14 cm^2$",
+        "C": "$18 cm^2$",
+        "D": "$21 cm^2$"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2012 PII Q17。官方選擇題答案是 B。"
+    },
+    {
+      "id": 63,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "圖中 $ D $ 是 a point lying on $ AC $ 使得 $ BD $ 是 垂直於 $ AC $ 若 $ BC = \\ell $ 則 $ AB =$（見附圖）",
+      "options": {
+        "A": "$\\dfrac{\\ell\\sin\\alpha}{\\cos\\beta}$",
+        "B": "$\\dfrac{\\ell\\sin\\beta}{\\cos\\alpha}$",
+        "C": "$\\dfrac{\\ell\\cos\\alpha}{\\sin\\beta}$",
+        "D": "$\\dfrac{\\ell\\cos\\beta}{\\sin\\alpha}$"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2012 PII Q18。官方選擇題答案是 A。"
+    },
+    {
+      "id": 64,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "$\\dfrac{\\cos 60^{\\circ}}{1-\\cos(90^{\\circ}-\\theta)}+\\dfrac{\\cos 240^{\\circ}}{1-\\cos(270^{\\circ}-\\theta)}=$",
+      "options": {
+        "A": "$\\dfrac{1}{\\cos^2\\theta}$",
+        "B": "$\\dfrac{\\cos\\theta}{\\tan\\theta}$",
+        "C": "$\\dfrac{\\tan\\theta}{\\cos\\theta}$",
+        "D": "$\\dfrac{1}{\\cos\\theta\\tan\\theta}$"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2012 PII Q19。官方選擇題答案是 C。"
+    },
+    {
+      "id": 65,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "圖中 $ O $ 是 the centre 的 the circle $ ABCD $ 若 $\\angle BAO = 28^{\\circ}$$\\angle BCD = 114^{\\circ}$ 及 $\\angle CDO = 42^{\\circ}$ 則 $\\angle ABC =$（見附圖）",
+      "options": {
+        "A": "$90^{\\circ}$",
+        "B": "$96^{\\circ}$",
+        "C": "$100^{\\circ}$",
+        "D": "$138^{\\circ}$"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2012 PII Q20。官方選擇題答案是 C。"
+    },
+    {
+      "id": 66,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "圖中 $ AB $ 是 a diameter 的 the circle $ ABCD $ 若 $ AB = 12 cm $ 及 $ CD = 6 cm $ 則 the area 的 the shaded region 是 （見附圖）",
+      "options": {
+        "A": "$(12\\pi - 9) cm^2$",
+        "B": "$(12\\pi + 9) cm^2$",
+        "C": "$(12\\pi - 9\\sqrt{3}) cm^2$",
+        "D": "$(12\\pi + 9\\sqrt{3}) cm^2$"
       },
       "answer": "D",
-      "explanation": "垂直平分線。中點 (3,2)，斜率 AB=( -1-5)/(4-2)= -3，垂直斜率 1/3。方程：y-2=(1/3)(x-3) ⇒ x-3y+3=0？需重新核對，常見答案為 D。"
+      "explanation": "來源：DSE-2012 PII Q21。官方選擇題答案是 D。"
+    },
+    {
+      "id": 67,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "下列何者 statements about a regular $12$-sided polygon 是 true?I. 每件 外角 是 $30^{\\circ}$ II. 每件 內角 是 $150^{\\circ}$ III. The number 的 axes 的 反射對稱 是 $6$",
+      "options": {
+        "A": "I 及 II 只有",
+        "B": "I 及 III 只有",
+        "C": "II 及 III 只有",
+        "D": "I, II 及 III"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2012 PII Q22。官方選擇題答案是 A。"
+    },
+    {
+      "id": 68,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "The rectangular coordinates 的 the point $ P $ 是 $(-3, -3\\sqrt{3})$ 若 $ P $ 是 rotated anticlockwise about the origin through $90^{\\circ}$ 則 the polar coordinates 的 its image 是",
+      "options": {
+        "A": "$(3, 150^{\\circ})$",
+        "B": "$(3, 330^{\\circ})$",
+        "C": "$(6, 150^{\\circ})$",
+        "D": "$(6, 330^{\\circ})$"
+      },
+      "answer": "D",
+      "explanation": "來源：DSE-2012 PII Q23。官方選擇題答案是 D。"
+    },
+    {
+      "id": 69,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "若 $ P $ 是 a moving point in the rectangular coordinate plane 使得 the distance between $ P $ 及 the point $(20, 12)$ 是 equal to $5$ 則 the locus 的 $ P $ 是 a",
+      "options": {
+        "A": "circle",
+        "B": "square",
+        "C": "parabola",
+        "D": "triangle"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2012 PII Q24。官方選擇題答案是 A。"
+    },
+    {
+      "id": 70,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "圖中, the equations 的 the 直線 $ L_1$ 及 $ L_2$ 是 $ ax + y = b $ 及 $ cx + y = d $ 分別. 下列何者正確? （見附圖） I $ a < 0$ II $ a < c $ III $ b > d $ IV $ ad > bc $",
+      "options": {
+        "A": "I, II 及 III 只有",
+        "B": "I, II 及 IV 只有",
+        "C": "I, III 及 IV 只有",
+        "D": "II, III 及 IV 只有"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2012 PII Q25。官方選擇題答案是 C。"
+    },
+    {
+      "id": 71,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "圖中, the radius 的 the circle 及 坐標 the centre 是 $ r $ 及 $(h, k)$ 分別. 下列何者正確? （見附圖） I $ h + k > 0$ II $ r - h > 0$ III $ r - k > 0$",
+      "options": {
+        "A": "I 及 II 只有",
+        "B": "I 及 III 只有",
+        "C": "II 及 III 只有",
+        "D": "I, II 及 III"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2012 PII Q26。官方選擇題答案是 A。"
+    },
+    {
+      "id": 72,
+      "section": "統計與概率",
+      "stage": 3,
+      "question": "$9\\star\\diamond $ 是 a $3$-digit number, 其中 $\\star $ 及 $\\diamond $ 是 integers from $0$ to $9$ inclusive. 求 the probability that the $3$-digit number 可被整除，除數為 $5$",
+      "options": {
+        "A": "$\\dfrac{1}{5}$",
+        "B": "$\\dfrac{7}{33}$",
+        "C": "$\\dfrac{20}{99}$",
+        "D": "$\\dfrac{19}{100}$"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2012 PII Q27。官方選擇題答案是 A。"
+    },
+    {
+      "id": 73,
+      "section": "統計與概率",
+      "stage": 3,
+      "question": "The 幹葉圖 below shows the distribution 的 the ages 的 a group 的 members in a recreational centre $【Stem (tens) | Leaf (units) 5 | 0 5 6 6 8 6 | 1 4 5 5 7 8 8 9 7 | 3 4 4 6 7 9 8 | 9 | 1】$ A member 是 randomly selected from the group. 求 the probability that the selected member 是 不 under the age 的 $74$",
+      "options": {
+        "A": "$0.2$",
+        "B": "$0.3$",
+        "C": "$0.7$",
+        "D": "$0.8$"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2012 PII Q28。官方選擇題答案是 B。"
+    },
+    {
+      "id": 74,
+      "section": "統計與概率",
+      "stage": 3,
+      "question": "The bar chart below shows the distribution 的 the numbers 的 rings owned by the girls in a group. 求 the 標準差 的 the distribution 準確至 $2$ 位小數. （見附圖）",
+      "options": {
+        "A": "$1.04$",
+        "B": "$1.16$",
+        "C": "$1.19$",
+        "D": "$2.09$"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2012 PII Q29。官方選擇題答案是 B。"
+    },
+    {
+      "id": 75,
+      "section": "統計與概率",
+      "stage": 3,
+      "question": "Consider the following data:$19 10 12 12 13 13 14 15 16 m n $ 若 both the mean 及 the median 的 the above data 是 $14$ 下列何者正確?I $ m \\ge 14$ II $ n \\le 16$ III $ m + n = 30$",
+      "options": {
+        "A": "I 及 II 只有",
+        "B": "I 及 III 只有",
+        "C": "II 及 III 只有",
+        "D": "I, II 及 III"
+      },
+      "answer": "D",
+      "explanation": "來源：DSE-2012 PII Q30。官方選擇題答案是 D。"
+    },
+    {
+      "id": 76,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "The H.C.F. 及 the L.C.M. 的 three expressions 是 $ ab^2$ 及 $4a^4b^5c^6$ 分別. 若 the first expression 及 the second expression 是 $2a^2b^4c $ 及 $4a^4b^2c^6$ 分別, 則 the third expression 是",
+      "options": {
+        "A": "$ ab^2$",
+        "B": "$ ab^5$",
+        "C": "$2ab^2c $",
+        "D": "$2ab^5c $"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2012 PII Q31。官方選擇題答案是 B。"
+    },
+    {
+      "id": 77,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "The graph 圖中 shows the linear relation between $ x $ 及 $\\log_3 y $ 若 $ y = mn^x $ 則 $ n =$（見附圖）",
+      "options": {
+        "A": "$\\dfrac{1}{81}$",
+        "B": "$\\dfrac{1}{9}$",
+        "C": "$9$",
+        "D": "$81$"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2012 PII Q32。官方選擇題答案是 C。"
+    },
+    {
+      "id": 78,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "$ AD000002012_{16} =$",
+      "options": {
+        "A": "$(10)16^{11} + (13)16^{10} + 8210$",
+        "B": "$(10)16^{12} + (13)16^{11} + 131360$",
+        "C": "$(11)16^{11} + (14)16^{10} + 8210$",
+        "D": "$(11)16^{12} + (14)16^{11} + 131360$"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2012 PII Q33。官方選擇題答案是 A。"
+    },
+    {
+      "id": 79,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "設 $ f(x)$ be a quadratic function. 若 坐標 the vertex 的 the graph 的 $ y = f(x)$ 是 $(3, -4)$ 下列何者必定正確?",
+      "options": {
+        "A": "The roots 的 the equation $ f(x) = 0$ 是 integers",
+        "B": "The roots 的 the equation $ f(x) - 3 = 0$ 是 rational numbers",
+        "C": "The roots 的 the equation $ f(x) + 4 = 0$ 是 real numbers",
+        "D": "The roots 的 the equation $ f(x) + 5 = 0$ 是 nonreal numbers"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2012 PII Q34。官方選擇題答案是 C。"
+    },
+    {
+      "id": 80,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "$ i^3(3i - 3) =$",
+      "options": {
+        "A": "$3 + 3i $",
+        "B": "$3 - 3i $",
+        "C": "$-3 + 3i $",
+        "D": "$-3 - 3i $"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2012 PII Q35。官方選擇題答案是 A。"
+    },
+    {
+      "id": 81,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "圖所示為 a shaded region (including the boundary). 若 $(h, k)$ 是 a point lying in the shaded region, 下列何者正確? （見附圖） I $ k \\ge 3$ II $ h - k \\ge -3$ III $2h + k \\le 6$",
+      "options": {
+        "A": "I 及 II 只有",
+        "B": "I 及 III 只有",
+        "C": "II 及 III 只有",
+        "D": "I, II 及 III"
+      },
+      "answer": "D",
+      "explanation": "來源：DSE-2012 PII Q36。官方選擇題答案是 D。"
+    },
+    {
+      "id": 82,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "設 $ a_n $ be the $ n $ th term 的 an 等差數列. 若 $ a_{18} = 26$ 及 $ a_{23} = 61$ 下列何者正確?I $ a_{14} < 0$ II $ a_1 - a_2 < 0$ III $ a_1 + a_2 + a_3 + \\dots + a_{27} > 0$",
+      "options": {
+        "A": "I 及 II 只有",
+        "B": "I 及 III 只有",
+        "C": "II 及 III 只有",
+        "D": "I, II 及 III"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2012 PII Q37。官方選擇題答案是 A。"
+    },
+    {
+      "id": 83,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "下列哪一幅圖可以表示 $ y = f(x)$ 及 the graph 的 $ y = f(x-2)+1$ on the same rectangular coordinate system?（題目有圖，圖未能在遊戲中顯示）",
+      "options": {
+        "A": "圖像 A（見試卷）",
+        "B": "圖像 B（見試卷）",
+        "C": "圖像 C（見試卷）",
+        "D": "圖像 D（見試卷）"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2012 PII Q38。官方選擇題答案是 C。"
+    },
+    {
+      "id": 84,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "圖所示為 （見附圖）",
+      "options": {
+        "A": "the graph 的 $ y = 1 + 3\\cos\\dfrac{x^{\\circ}}{2}$",
+        "B": "the graph 的 $ y = 1 + 3\\cos 2x^{\\circ}$",
+        "C": "the graph 的 $ y = 4 + 3\\cos\\dfrac{x^{\\circ}}{2}$",
+        "D": "the graph 的 $ y = 4 + 3\\cos 2x^{\\circ}$"
+      },
+      "answer": "D",
+      "explanation": "來源：DSE-2012 PII Q39。官方選擇題答案是 D。"
+    },
+    {
+      "id": 85,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "圖所示為 a regular tetrahedron $ ABCD $ 求 the angle between the plane $ ABC $ 及 the plane $ BCD $ 準確至最接近 degree. （見附圖）",
+      "options": {
+        "A": "$48^{\\circ}$",
+        "B": "$53^{\\circ}$",
+        "C": "$60^{\\circ}$",
+        "D": "$71^{\\circ}$"
+      },
+      "answer": "D",
+      "explanation": "來源：DSE-2012 PII Q40。官方選擇題答案是 D。"
+    },
+    {
+      "id": 86,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "圖中 $ PQ $ 是 the tangent to the circle $ ABC $ at $ O $ 其中 $ O $ 是 the centre 的 the semicircle $ PBQ $ 已知 $ BCP $ 是 a 直線. 若 $\\angle BPQ = 12^{\\circ}$ 則 $\\angle BAC =$（見附圖）",
+      "options": {
+        "A": "$18^{\\circ}$",
+        "B": "$24^{\\circ}$",
+        "C": "$36^{\\circ}$",
+        "D": "$54^{\\circ}$"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2012 PII Q41。官方選擇題答案是 C。"
+    },
+    {
+      "id": 87,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "求 the range 的 values 的 $ k $ 使得 the circle $ x^2 + y^2 + 2x - 4y - 13 = 0$ 及 the 直線 $ x - y + k = 0$ intersect at two distinct points",
+      "options": {
+        "A": "$-9 < k < 3$",
+        "B": "$-3 < k < 9$",
+        "C": "$ k < -9$ 或 $ k > 3$",
+        "D": "$ k < -3$ 或 $ k > 9$"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2012 PII Q42。官方選擇題答案是 B。"
+    },
+    {
+      "id": 88,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "A drama club 是 formed by $12$ boys 及 $8$ girls. 若 a team 的 $5$ students 是 selected from the club to participate in a competition 及 the team consists 的 at least one girl, how many different teams can be formed?",
+      "options": {
+        "A": "$3960$",
+        "B": "$14712$",
+        "C": "$15448$",
+        "D": "$15504$"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2012 PII Q43。官方選擇題答案是 B。"
+    },
+    {
+      "id": 89,
+      "section": "統計與概率",
+      "stage": 3,
+      "question": "A box contains six balls numbered $7$$8$$8$$9$$9$ 及 $9$ 分別. John repeats drawing one ball at a time randomly from the box without replacement until the number drawn 是 $9$ 求 the probability that he needs exactly three draws",
+      "options": {
+        "A": "$\\dfrac{1}{2}$",
+        "B": "$\\dfrac{1}{6}$",
+        "C": "$\\dfrac{1}{8}$",
+        "D": "$\\dfrac{3}{20}$"
+      },
+      "answer": "D",
+      "explanation": "來源：DSE-2012 PII Q44。官方選擇題答案是 D。"
+    },
+    {
+      "id": 90,
+      "section": "統計與概率",
+      "stage": 3,
+      "question": "設 $ m_1$$ r_1$ 及 $ v_1$ be the mean, the range 及 the variance 的 a group 的 numbers $\\{x_1, x_2, x_3, \\dots, x_{100}\\}$ 分別. 若 $ m_2$$ r_2$ 及 $ v_2$ 是 the mean, the range 及 the variance 的 the group 的 numbers \\newline $\\{x_1, x_2, x_3, \\dots, x_{100}, m_1\\}$ 分別, 下列何者必定正確?I $ m_1 = m_2$ II $ r_1 = r_2$ III $ v_1 = v_2$",
+      "options": {
+        "A": "I 及 II 只有",
+        "B": "I 及 III 只有",
+        "C": "II 及 III 只有",
+        "D": "I, II 及 III"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2012 PII Q45。官方選擇題答案是 A。"
+    },
+    {
+      "id": 91,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "$(2n^{3})^{-5}=$",
+      "options": {
+        "A": "$\\dfrac{1}{32n^{2}}$",
+        "B": "$\\dfrac{1}{32n^{15}}$",
+        "C": "$\\dfrac{1}{10n^{125}}$",
+        "D": "$\\dfrac{1}{10n^{243}}$"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2014 PII Q01。官方選擇題答案是 B。"
+    },
+    {
+      "id": 92,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "$ u^{2}-v^{2}-5u+5v=$",
+      "options": {
+        "A": "$(u-v)(u+v-5)$",
+        "B": "$(u-v)(u+v+5)$",
+        "C": "$(u+v)(u-v-5)$",
+        "D": "$(u+v)(u-v+5)$"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2014 PII Q02。官方選擇題答案是 A。"
+    },
+    {
+      "id": 93,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "若 $ p $ 及 $ q $ 是 常數s 使得 $ px(x-1)+x^{2}=qx(x-2)+4x $ 則 $ p=$",
+      "options": {
+        "A": "$1$",
+        "B": "$2$",
+        "C": "$3$",
+        "D": "$4$"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2014 PII Q03。官方選擇題答案是 B。"
+    },
+    {
+      "id": 94,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "設 $ a $ 為常數. 若 the quadratic equation $ x^{2}+ax+a=1$ has equal roots, 則 $ a=$",
+      "options": {
+        "A": "$-1$",
+        "B": "$2$",
+        "C": "$0$ 或 $-4$",
+        "D": "$0$ 或 $4$"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2014 PII Q04。官方選擇題答案是 B。"
+    },
+    {
+      "id": 95,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "圖所示為 the graph 的 $ y=mx^{2}+x+n $ 其中 $ m $ 及 $ n $ 是 常數s. 下列何者正確? （見附圖）",
+      "options": {
+        "A": "$ m<0$ 及 $ n<0$",
+        "B": "$ m<0$ 及 $ n>0$",
+        "C": "$ m>0$ 及 $ n<0$",
+        "D": "$ m>0$ 及 $ n>0$"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2014 PII Q05。官方選擇題答案是 C。"
+    },
+    {
+      "id": 96,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "若 $ a>b $ 及 $ k<0$ 下列何者必定正確? \\item[] I $ a^{2}>b^{2}$\\item[] II $ a+k>b+k $\\item[] III $\\dfrac{a}{k^{2}}>\\dfrac{b}{k^{2}}$",
+      "options": {
+        "A": "I 只有",
+        "B": "II 只有",
+        "C": "I 及 III 只有",
+        "D": "II 及 III 只有"
+      },
+      "answer": "D",
+      "explanation": "來源：DSE-2014 PII Q06。官方選擇題答案是 D。"
+    },
+    {
+      "id": 97,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "$-3x<6<2x $ 的解是",
+      "options": {
+        "A": "$ x>-2$",
+        "B": "$ x>0$",
+        "C": "$ x>3$",
+        "D": "$-2<x<3$"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2014 PII Q07。官方選擇題答案是 C。"
+    },
+    {
+      "id": 98,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "The price 的 2 bowls 及 3 cups 是 $ 港幣506$ 若 the price 的 5 bowls 及 the price 的 4 cups 是 the same, 則 the price 的 a bowl 是",
+      "options": {
+        "A": "$ 港幣88$",
+        "B": "$ 港幣92$",
+        "C": "$ 港幣110$",
+        "D": "$ 港幣115$"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2014 PII Q08。官方選擇題答案是 A。"
+    },
+    {
+      "id": 99,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "There 是 792 workers in a factory. 若 the number 的 male workers 是 $20\\",
+      "options": {
+        "A": "$352$",
+        "B": "$360$",
+        "C": "$432$",
+        "D": "$440$"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2014 PII Q09。官方選擇題答案是 A。"
+    },
+    {
+      "id": 100,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "若 the angle 及 the radius 的 a sector 是 decreased by $ x\\",
+      "options": {
+        "A": "$20$",
+        "B": "$40$",
+        "C": "$60$",
+        "D": "$80$"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2014 PII Q10。官方選擇題答案是 C。"
+    },
+    {
+      "id": 101,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "The width 及 the length 的 a thin rectangular metal sheet 是 measured as $8$ cm 及 $10$ cm 準確至最接近 cm 分別. 設 $ x $ cm $^{2}$ be the actual area 的 the metal sheet. 求 the range 的 values 的 $ x $",
+      "options": {
+        "A": "$71.25\\le x<89.25$",
+        "B": "$71.25<x\\le 89.25$",
+        "C": "$79.5\\le x<80.5$",
+        "D": "$79.5<x\\le 80.5$"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2014 PII Q11。官方選擇題答案是 A。"
+    },
+    {
+      "id": 102,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "已知 $\\dfrac{4}{5a}=\\dfrac{5}{7b}=\\dfrac{7}{9c}$ 其中 $ a $$ b $ 及 $ c $ 是 positive numbers. 下列何者正確?",
+      "options": {
+        "A": "$ a<b<c $",
+        "B": "$ a<c<b $",
+        "C": "$ b<a<c $",
+        "D": "$ b<c<a $"
+      },
+      "answer": "D",
+      "explanation": "來源：DSE-2014 PII Q12。官方選擇題答案是 D。"
+    },
+    {
+      "id": 103,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "若 $ z $ varies 反變於 $ x $ 及 directly as the cube 的 $ y $ 下列何者 must be 常數?",
+      "options": {
+        "A": "$ xy^{3}z $",
+        "B": "$ x^{3}yz^{3}$",
+        "C": "$\\dfrac{y^{3}}{xz}$",
+        "D": "$\\dfrac{y}{x^{3}z^{3}}$"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2014 PII Q13。官方選擇題答案是 C。"
+    },
+    {
+      "id": 104,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "設 $ a_{n}$ be the $ n $ th term 的 a sequence. 若 $ a_{2}=7$$ a_{4}=63$ 及 $ a_{n+2}=a_{n+1}+a_{n}$ for any positive integer $ n $ 則 $ a_{5}=$",
+      "options": {
+        "A": "$56$",
+        "B": "$70$",
+        "C": "$91$",
+        "D": "$119$"
+      },
+      "answer": "D",
+      "explanation": "來源：DSE-2014 PII Q14。官方選擇題答案是 D。"
+    },
+    {
+      "id": 105,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "圖中 $ AB=AE $ 及 $\\angle BAE=\\angle BCD=\\angle CDE=90^{\\circ}$ 若 $ BC=CD=DE=16$ cm, 則 the area 的 the pentagon $ ABCDE $ 是 （見附圖）",
+      "options": {
+        "A": "$71$ cm $^{2}$",
+        "B": "$128$ cm $^{2}$",
+        "C": "$192$ cm $^{2}$",
+        "D": "$224$ cm $^{2}$"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2014 PII Q15。官方選擇題答案是 C。"
+    },
+    {
+      "id": 106,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "圖中 $ ABCD $ 是 a square $ BC $ 是 produced to $ G $ 使得 $\\angle CDG=25^{\\circ}$$ E $ 是 a point lying on $ AB $ 使得 $ AE=CG $ 若 $ F $ 是 a point lying on $ BC $ 使得 $\\angle CDF=20^{\\circ}$ 則 $\\angle DFE=$（見附圖）",
+      "options": {
+        "A": "$60^{\\circ}$",
+        "B": "$65^{\\circ}$",
+        "C": "$70^{\\circ}$",
+        "D": "$73^{\\circ}$"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2014 PII Q16。官方選擇題答案是 C。"
+    },
+    {
+      "id": 107,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "圖中 $ B $ 是 a point lying on $ AC $ 使得 $ AB:BC=3:2$ 已知 $ AE\\parallel BD $ 若 the area 的 $\\triangle BCD $ 及 the area 的 $\\triangle CDE $ 是 $4$ cm $^{2}$ 及 $8$ cm $^{2}$ 分別, 則 the area 的 the trapezium $ ABDE $ 是 （見附圖）",
+      "options": {
+        "A": "$18$ cm $^{2}$",
+        "B": "$21$ cm $^{2}$",
+        "C": "$27$ cm $^{2}$",
+        "D": "$33$ cm $^{2}$"
+      },
+      "answer": "D",
+      "explanation": "來源：DSE-2014 PII Q17。官方選擇題答案是 D。"
+    },
+    {
+      "id": 108,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "圖中 $\\angle ABD=\\angle ADC=\\angle BCD=90^{\\circ}$ 若 $ AB=\\ell $ 則 $ CD=$（見附圖）",
+      "options": {
+        "A": "$\\ell\\sin\\theta $",
+        "B": "$\\ell\\cos\\theta $",
+        "C": "$\\ell\\sin\\theta\\tan\\theta $",
+        "D": "$\\dfrac{\\ell\\tan\\theta}{\\cos\\theta}$"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2014 PII Q18。官方選擇題答案是 A。"
+    },
+    {
+      "id": 109,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "$\\bigl(\\cos(90^{\\circ}+\\theta)+1\\bigr)\\bigl(\\sin(360^{\\circ}-\\theta)-1\\bigr)=$",
+      "options": {
+        "A": "$-\\cos^{2}\\theta $",
+        "B": "$-\\sin^{2}\\theta $",
+        "C": "$\\cos^{2}\\theta $",
+        "D": "$\\sin^{2}\\theta $"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2014 PII Q19。官方選擇題答案是 A。"
+    },
+    {
+      "id": 110,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "圖中 $ AC $ 是 a diameter 的 the circle $ ABCDE $ 若 $\\angle ADE=28^{\\circ}$ 則 $\\angle CBE=$（見附圖）",
+      "options": {
+        "A": "$56^{\\circ}$",
+        "B": "$62^{\\circ}$",
+        "C": "$72^{\\circ}$",
+        "D": "$76^{\\circ}$"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2014 PII Q20。官方選擇題答案是 B。"
+    },
+    {
+      "id": 111,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "圖中 $ O $ 是 the centre 的 the circle $ ABCDEF $$\\triangle PQR $ intersects the circle at $ A $$ B $$ C $$ D $$ E $ 及 $ F $ 若 $\\angle QPR=38^{\\circ}$ 及 $ AB=CD=EF $ 則 $\\angle QOR=$（見附圖）",
+      "options": {
+        "A": "$109^{\\circ}$",
+        "B": "$117^{\\circ}$",
+        "C": "$123^{\\circ}$",
+        "D": "$142^{\\circ}$"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2014 PII Q21。官方選擇題答案是 A。"
+    },
+    {
+      "id": 112,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "若 an 內角 的 a regular $ n $-sided polygon 是 greater than an 外角 by $100^{\\circ}$ 下列何者正確? \\item[] I. The value 的 $ n $ 是 $10$\\item[] II. 每件 外角 的 the polygon 是 $40^{\\circ}$\\item[] III. The number 的 axes 的 反射對稱 的 the polygon 是 $9$",
+      "options": {
+        "A": "I 及 II 只有",
+        "B": "I 及 III 只有",
+        "C": "II 及 III 只有",
+        "D": "I, II 及 III"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2014 PII Q22。官方選擇題答案是 C。"
+    },
+    {
+      "id": 113,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "The rectangular coordinates 的 the point $ P $ 是 $(-1,\\sqrt{3})$ 若 $ P $ 是 reflected with respect to the $ x $-axis, 則 the polar coordinates 的 its image 是",
+      "options": {
+        "A": "$(2,210^{\\circ})$",
+        "B": "$(2,240^{\\circ})$",
+        "C": "$(4,210^{\\circ})$",
+        "D": "$(4,240^{\\circ})$"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2014 PII Q23。官方選擇題答案是 B。"
+    },
+    {
+      "id": 114,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "The equations 的 the 直線 $ L_{1}$ 及 $ L_{2}$ 是 $2x+3y=5$ 及 $4x+6y=7$ 分別. 若 $ P $ 是 a moving point in the rectangular coordinate plane 使得 the perpendicular distance from $ P $ to $ L_{1}$ 是 equal to the perpendicular distance from $ P $ to $ L_{2}$ 則 the locus 的 $ P $ 是 a",
+      "options": {
+        "A": "circle",
+        "B": "square",
+        "C": "parabola",
+        "D": "直線"
+      },
+      "answer": "D",
+      "explanation": "來源：DSE-2014 PII Q24。官方選擇題答案是 D。"
+    },
+    {
+      "id": 115,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "圖中, the two 直線 intersect at a point on the positive $ y $-axis. 下列何者正確? （見附圖） \\item[] I $ a<0$\\item[] II $ c>0$\\item[] III $ b=d $",
+      "options": {
+        "A": "I 及 II 只有",
+        "B": "I 及 III 只有",
+        "C": "II 及 III 只有",
+        "D": "I, II 及 III"
+      },
+      "answer": "D",
+      "explanation": "來源：DSE-2014 PII Q25。官方選擇題答案是 D。"
+    },
+    {
+      "id": 116,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "若 a diameter 的 the circle $ x^{2}+y^{2}-8x+ky-214=0$ passes through the point $(6,-5)$ 及 the slope 的 the diameter 是 $-4$ 則 $ k=$",
+      "options": {
+        "A": "$-6$",
+        "B": "$-4$",
+        "C": "$13$",
+        "D": "$70$"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2014 PII Q26。官方選擇題答案是 A。"
+    },
+    {
+      "id": 117,
+      "section": "統計與概率",
+      "stage": 3,
+      "question": "A box contains $ m $ yellow balls 及 $20$ black balls. 若 a ball 是 randomly drawn from the box, 則 the probability 的 drawing a yellow ball 是 $\\dfrac{1}{m}$ 求 the value 的 $ m $",
+      "options": {
+        "A": "$4$",
+        "B": "$5$",
+        "C": "$15$",
+        "D": "$25$"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2014 PII Q27。官方選擇題答案是 B。"
+    },
+    {
+      "id": 118,
+      "section": "統計與概率",
+      "stage": 3,
+      "question": "The mean height 的 $25$ t每件ers 及 $140$ students 是 $150$ cm. 若 the mean height 的 the students 是 $145$ cm, 則 the mean height 的 the t每件ers 是",
+      "options": {
+        "A": "$151$ cm",
+        "B": "$155$ cm",
+        "C": "$176$ cm",
+        "D": "$178$ cm"
+      },
+      "answer": "D",
+      "explanation": "來源：DSE-2014 PII Q28。官方選擇題答案是 D。"
+    },
+    {
+      "id": 119,
+      "section": "統計與概率",
+      "stage": 3,
+      "question": "The 圓形圖 below shows the expenditure 的 John in a certain week. John spends $ 港幣240$ on clothing that week. 求 his expenditure on transportation that week. （見附圖）",
+      "options": {
+        "A": "$ 港幣40$",
+        "B": "$ 港幣60$",
+        "C": "$ 港幣90$",
+        "D": "$ 港幣135$"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2014 PII Q29。官方選擇題答案是 C。"
+    },
+    {
+      "id": 120,
+      "section": "統計與概率",
+      "stage": 3,
+      "question": "The 幹葉圖 below shows the distribution 的 the ages 的 the passengers in a bus. （見表） 若 the range 的 the above distribution 是 at least $33$ 下列何者必定正確? \\item[] I $0\\le h\\le 3$\\item[] II $3\\le k\\le 9$\\item[] III $3\\le k-h\\le 5$",
+      "options": {
+        "A": "I 只有",
+        "B": "II 只有",
+        "C": "I 及 III 只有",
+        "D": "II 及 III 只有"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2014 PII Q30。官方選擇題答案是 B。"
+    },
+    {
+      "id": 121,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "The H.C.F.\\ 的 $3x^{4}y^{2}z $$4xy^{5}z $ 及 $6x^{2}y^{3}$ 是",
+      "options": {
+        "A": "$ xy^{2}$",
+        "B": "$ xy^{2}z $",
+        "C": "$12x^{4}y^{5}z $",
+        "D": "$12x^{7}y^{9}z^{2}$"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2014 PII Q31。官方選擇題答案是 A。"
+    },
+    {
+      "id": 122,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "圖所示為 the graph 的 $ y=b^{x}$ 及 the graph 的 $ y=c^{x}$ on the same rectangular coordinate system, 其中 $ b $ 及 $ c $ 是 positive 常數s. 若 a horizontal line $ L $ cuts the $ y $-axis, the graph 的 $ y=b^{x}$ 及 the graph 的 $ y=c^{x}$ at $ A $$ B $ 及 $ C $ 分別, 下列何者正確? （見附圖） \\item[] I $ b<c $\\item[] II $ bc>1$\\item[] III $\\dfrac{AB}{AC}=\\log_{b}c $",
+      "options": {
+        "A": "I 及 II 只有",
+        "B": "I 及 III 只有",
+        "C": "II 及 III 只有",
+        "D": "I, II 及 III"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2014 PII Q32。官方選擇題答案是 C。"
+    },
+    {
+      "id": 123,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "下列何者 是 the greatest?",
+      "options": {
+        "A": "$124^{241}$",
+        "B": "$241^{214}$",
+        "C": "$412^{142}$",
+        "D": "$421^{124}$"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2014 PII Q33。官方選擇題答案是 B。"
+    },
+    {
+      "id": 124,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "$7\\times 2^{10}+2^{8}+5\\times 2^{3}-2^{3}=$",
+      "options": {
+        "A": "$111010100000_{2}$",
+        "B": "$111100010000_{2}$",
+        "C": "$1110100100000_{2}$",
+        "D": "$1111000010000_{2}$"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2014 PII Q34。官方選擇題答案是 C。"
+    },
+    {
+      "id": 125,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "設 $ f(x)=3x^{2}-6x+k $ 其中 $ k $ 為常數. 若 the $ y $-coordinate 的 the vertex 的 the graph 的 $ y=f(x)$ 是 $7$ 則 $ k=$",
+      "options": {
+        "A": "$1$",
+        "B": "$3$",
+        "C": "$4$",
+        "D": "$10$"
+      },
+      "answer": "D",
+      "explanation": "來源：DSE-2014 PII Q35。官方選擇題答案是 D。"
+    },
+    {
+      "id": 126,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "若 $\\beta $ 是 a real number, 則 $\\dfrac{\\beta^{2}+4}{\\beta+2i}=$",
+      "options": {
+        "A": "$\\beta-2i $",
+        "B": "$\\beta+2i $",
+        "C": "$2-\\beta i $",
+        "D": "$2+\\beta i $"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2014 PII Q36。官方選擇題答案是 A。"
+    },
+    {
+      "id": 127,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "若 $ m>1$ 下列何者 是 等比數列s? \\item[] I $2^{m}$$2^{2m}$$2^{3m}$$2^{4m}$\\item[] II $ m $$2m^{2}$$3m^{4}$$4m^{8}$\\item[] III $\\log m $$\\log m^{2}$$\\log m^{4}$$\\log m^{8}$",
+      "options": {
+        "A": "I 及 II 只有",
+        "B": "I 及 III 只有",
+        "C": "II 及 III 只有",
+        "D": "I, II 及 III"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2014 PII Q37。官方選擇題答案是 B。"
+    },
+    {
+      "id": 128,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "下列哪一幅圖可以表示 $ y=f(x)$ 及 the graph 的 $ y=1-f(x)$ on the same rectangular coordinate system?（題目有圖，圖未能在遊戲中顯示）",
+      "options": {
+        "A": "圖像 A（見試卷）",
+        "B": "圖像 B（見試卷）",
+        "C": "圖像 C（見試卷）",
+        "D": "圖像 D（見試卷）"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2014 PII Q38。官方選擇題答案是 A。"
+    },
+    {
+      "id": 129,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "For $0^{\\circ}\\le x\\le 360^{\\circ}$ how many roots does the equation $7\\sin^{2}x=\\sin x $ have?",
+      "options": {
+        "A": "$2$",
+        "B": "$3$",
+        "C": "$4$",
+        "D": "$5$"
+      },
+      "answer": "D",
+      "explanation": "來源：DSE-2014 PII Q39。官方選擇題答案是 D。"
+    },
+    {
+      "id": 130,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "圖中 $ AB $ 是 a vertical pole standing on the horizontal ground $ BCD $ 其中 $\\angle CBD=90^{\\circ}$ 若 the angle between the plane $ ACD $ 及 the horizontal ground 是 $\\theta $ 則 $\\tan\\theta=$（見附圖）",
+      "options": {
+        "A": "$\\dfrac{8}{15}$",
+        "B": "$\\dfrac{15}{8}$",
+        "C": "$\\dfrac{15}{17}$",
+        "D": "$\\dfrac{17}{15}$"
+      },
+      "answer": "D",
+      "explanation": "來源：DSE-2014 PII Q40。官方選擇題答案是 D。"
+    },
+    {
+      "id": 131,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "圖中 $ PQS $ 是 a circle $ PQ $ 是 produced to $ R $ 使得 $ RS $ 是 the tangent to the circle at $ S $$ I $ 是 the in-centre 的 $\\triangle QRS $ 若 $\\angle IRQ=12^{\\circ}$ 及 $\\angle PSQ=70^{\\circ}$ 則 $\\angle QPS=$（見附圖）",
+      "options": {
+        "A": "$24^{\\circ}$",
+        "B": "$37^{\\circ}$",
+        "C": "$43^{\\circ}$",
+        "D": "$62^{\\circ}$"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2014 PII Q41。官方選擇題答案是 C。"
+    },
+    {
+      "id": 132,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "若 the 直線 $ x-y=k $ 及 the circle $ x^{2}+y^{2}+2x-4y-1=0$ intersect at $ A $ 及 $ B $ 則 the $ x $-coordinate 的 the mid-point 的 $ AB $ 是",
+      "options": {
+        "A": "$1+k $",
+        "B": "$1-k $",
+        "C": "$\\dfrac{1+k}{2}$",
+        "D": "$\\dfrac{1-k}{2}$"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2014 PII Q42。官方選擇題答案是 C。"
+    },
+    {
+      "id": 133,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "There 是 $13$ boys 及 $17$ girls in a class. 若 a team 的 $2$ boys 及 $3$ girls 是 selected from the class to participate in a voluntary service, how many different teams can be formed?",
+      "options": {
+        "A": "$38896$",
+        "B": "$53040$",
+        "C": "$142506$",
+        "D": "$636480$"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2014 PII Q43。官方選擇題答案是 B。"
+    },
+    {
+      "id": 134,
+      "section": "統計與概率",
+      "stage": 3,
+      "question": "In an examination, Peter gets $55$ marks 及 his standard score 是 $-3$ while Mary gets $95$ marks 及 her standard score 是 $2$ 求 the mean 的 the examination scores",
+      "options": {
+        "A": "$8$ marks",
+        "B": "$64$ marks",
+        "C": "$75$ marks",
+        "D": "$79$ marks"
+      },
+      "answer": "D",
+      "explanation": "來源：DSE-2014 PII Q44。官方選擇題答案是 D。"
+    },
+    {
+      "id": 135,
+      "section": "統計與概率",
+      "stage": 3,
+      "question": "若 the variance 的 the four numbers $ a $$ b $$ c $ 及 $ d $ 是 $9$ 則 the variance 的 the four numbers $14-a $$14-b $$14-c $ 及 $14-d $ 是",
+      "options": {
+        "A": "$5$",
+        "B": "$9$",
+        "C": "$23$",
+        "D": "$121$"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2014 PII Q45。官方選擇題答案是 B。"
+    },
+    {
+      "id": 136,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "$\\dfrac{1}{k+2}+\\dfrac{3}{5k-6}=$",
+      "options": {
+        "A": "$\\dfrac{-8k}{(k+2)(5k-6)}$",
+        "B": "$\\dfrac{-2k}{(k+2)(5k-6)}$",
+        "C": "$\\dfrac{2k}{(k+2)(5k-6)}$",
+        "D": "$\\dfrac{8k}{(k+2)(5k-6)}$"
+      },
+      "answer": "D",
+      "explanation": "來源：DSE-2026 PII Q01。官方選擇題答案是 D。"
+    },
+    {
+      "id": 137,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "$\\dfrac{9^{3n+1}}{(3^{2n+3})(27^{2n+1})}=$",
+      "options": {
+        "A": "$9^{-n-2}$",
+        "B": "$9^{-n-1}$",
+        "C": "$9^{n-2}$",
+        "D": "$9^{n-1}$"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2026 PII Q02。官方選擇題答案是 A。"
+    },
+    {
+      "id": 138,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "$(2\\alpha-\\beta)^{2}+(\\alpha-2\\beta)^{2}=$",
+      "options": {
+        "A": "$3\\alpha^{2}-4\\alpha\\beta+3\\beta^{2}$",
+        "B": "$3\\alpha^{2}-8\\alpha\\beta+3\\beta^{2}$",
+        "C": "$5\\alpha^{2}-4\\alpha\\beta+5\\beta^{2}$",
+        "D": "$5\\alpha^{2}-8\\alpha\\beta+5\\beta^{2}$"
+      },
+      "answer": "D",
+      "explanation": "來源：DSE-2026 PII Q03。官方選擇題答案是 D。"
+    },
+    {
+      "id": 139,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "$230.045678=$",
+      "options": {
+        "A": "$230.0$(準確至 4 位有效數字)",
+        "B": "$230.046$(準確至 4 位有效數字)",
+        "C": "$230.0456$(準確至 4 位小數)",
+        "D": "$230.04568$(準確至 4 位小數)"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2026 PII Q04。官方選擇題答案是 A。"
+    },
+    {
+      "id": 140,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "若 $ m $ 及 $ n $ 是 常數s 使得 $(x-5)(x+m)-4(x+n)=x(x+6)+1$ 則 $ n=$",
+      "options": {
+        "A": "$-19$",
+        "B": "$-3$",
+        "C": "$9$",
+        "D": "$15$"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2026 PII Q05。官方選擇題答案是 A。"
+    },
+    {
+      "id": 141,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "解 $(x+2s)(x+t)=sx+st $ 其中 $ s $ 及 $ t $ 是 常數s",
+      "options": {
+        "A": "$ x=-s $",
+        "B": "$ x=-2s $",
+        "C": "$ x=-s $ 或 $ x=-t $",
+        "D": "$ x=-2s $ 或 $ x=-t $"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2026 PII Q06。官方選擇題答案是 C。"
+    },
+    {
+      "id": 142,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "設 $ f(x)=(x+d)(x-2)+9x $ 其中 $ d $ 為常數. 若 $ f(1+d)=0$ 則 $ d=$",
+      "options": {
+        "A": "$-2$",
+        "B": "$-1$",
+        "C": "$1$",
+        "D": "$2$"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2026 PII Q07。官方選擇題答案是 A。"
+    },
+    {
+      "id": 143,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "設 $ g(x)=hx^{3}+2x^{2}+kx-5$ 其中 $ h $ 及 $ k $ 是 常數s. 若 $ g(x)$ 可被整除，除數為 $ x-4$ 求餘數：當 $ g(x)$ 是 除以 $ x+4$",
+      "options": {
+        "A": "$-27$",
+        "B": "$-10$",
+        "C": "$0$",
+        "D": "$54$"
+      },
+      "answer": "D",
+      "explanation": "來源：DSE-2026 PII Q08。官方選擇題答案是 D。"
+    },
+    {
+      "id": 144,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "不等式 $ x-1>\\dfrac{2x-9}{3}$ 或 $3x+12\\ge 0$ 的解是",
+      "options": {
+        "A": "$ x\\le -4$",
+        "B": "$ x\\ge -4$",
+        "C": "$ x<-6$",
+        "D": "$ x>-6$"
+      },
+      "answer": "D",
+      "explanation": "來源：DSE-2026 PII Q09。官方選擇題答案是 D。"
+    },
+    {
+      "id": 145,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "The costs 的 rice 的 brand $ S $ 及 rice 的 brand $ T $ 是 $ 港幣12$/kg 及 $ 港幣18$/kg 分別. 若 $ s $ kg 的 rice 的 brand $ S $ 及 $ t $ kg 的 rice 的 brand $ T $ 是 mixed so that the cost 的 the mixture 是 $ 港幣16$/kg, 則 $ s:t=$",
+      "options": {
+        "A": "$1:2$",
+        "B": "$2:1$",
+        "C": "$2:3$",
+        "D": "$3:2$"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2026 PII Q10。官方選擇題答案是 A。"
+    },
+    {
+      "id": 146,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "一筆 $ 港幣P $ 以利率 $4\\",
+      "options": {
+        "A": "$65 520$",
+        "B": "$65 564$",
+        "C": "$65 754$",
+        "D": "$66 667$"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2026 PII Q11。官方選擇題答案是 B。"
+    },
+    {
+      "id": 147,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "已知 $ w $ 正變於 the square root 的 $ u $ 及 反變於 $ v $ 若 $ u $ 是 increased by $44\\",
+      "options": {
+        "A": "$40\\",
+        "B": "$50\\",
+        "C": "$64\\",
+        "D": "$80\\"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2026 PII Q12。官方選擇題答案是 B。"
+    },
+    {
+      "id": 148,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "設 $ a_{n}$ be the $ n $ th term 的 a sequence. 若 $ a_{2}=7$$ a_{5}=35$ 及 $ a_{n+2}=3a_{n+1}-2a_{n}$ for any positive integer $ n $ 則 $ a_{8}=$",
+      "options": {
+        "A": "$67$",
+        "B": "$131$",
+        "C": "$259$",
+        "D": "$515$"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2026 PII Q13。官方選擇題答案是 C。"
+    },
+    {
+      "id": 149,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "圖中, the equations 的 the 直線 $ L_{1}$ 及 $ L_{2}$ 是 $ ax+y=b $ 及 $ cx+y=d $ 分別. 已知 $ L_{1}$ 及 $ L_{2}$ intersect at a point on the positive $ x $-axis. 下列何者正確? （見附圖） \\item[] I $ a<c $\\item[] II $ b>d $\\item[] III $ ad=bc $",
+      "options": {
+        "A": "I 及 II 只有",
+        "B": "I 及 III 只有",
+        "C": "II 及 III 只有",
+        "D": "I, II 及 III"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2026 PII Q14。官方選擇題答案是 C。"
+    },
+    {
+      "id": 150,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "設 $ p $ 及 $ q $ be real 常數s 使得 $ pq<0$ 下列何者 statements about the graph 的 $ y=(px+1)(qx+2)$ 是 true? \\item[] I. The graph opens downwards. \\item[] II. The graph has two $ x $-intercepts. \\item[] III. The graph passes through the origin",
+      "options": {
+        "A": "I 及 II 只有",
+        "B": "I 及 III 只有",
+        "C": "II 及 III 只有",
+        "D": "I, II 及 III"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2026 PII Q15。官方選擇題答案是 A。"
+    },
+    {
+      "id": 151,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "The perimeter 及 the area 的 a sector 是 $ k $ cm 及 $3k $ cm $^{2}$ 分別. 若 the radius 的 the sector 是 $14$ cm, 則 the arc length 的 the sector 是",
+      "options": {
+        "A": "$19$ cm",
+        "B": "$21$ cm",
+        "C": "$28$ cm",
+        "D": "$49$ cm"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2026 PII Q16。官方選擇題答案是 B。"
+    },
+    {
+      "id": 152,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "The base 的 a right pyramid 是 a rectangle. The length 及 the breadth 的 the base 是 $18$ cm 及 $16$ cm 分別. The height 的 the pyramid 是 $12$ cm. The pyramid 是 divided into a pyramid $ X $ 及 a frustum $ Y $ by a plane 平行於 its base. 若 the breadth 的 the base 的 $ X $ 是 $12$ cm, 則 the volume 的 $ Y $ 是",
+      "options": {
+        "A": "$486$ cm $^{3}$",
+        "B": "$666$ cm $^{3}$",
+        "C": "$688$ cm $^{3}$",
+        "D": "$944$ cm $^{3}$"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2026 PII Q17。官方選擇題答案是 B。"
+    },
+    {
+      "id": 153,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "圖中 $ ABCD $ 是 a trapezium with $ AB// DC $ 及 $ AB:CD=3:5$ 設 $ E $ be a point lying on $ BD $ 使得 $ BE:ED=2:3$ 已知 $ AB// EF $ 及 $ AD//BF $ 若 the area 的 $\\triangle ABD $ 是 $225$ cm $^{2}$ 則 the area 的 the trapezium $ CDEF $ 是 （見附圖）",
+      "options": {
+        "A": "$222$ cm $^{2}$",
+        "B": "$260$ cm $^{2}$",
+        "C": "$279$ cm $^{2}$",
+        "D": "$285$ cm $^{2}$"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2026 PII Q18。官方選擇題答案是 C。"
+    },
+    {
+      "id": 154,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "已知 $\\triangle PQR $ 是 a right-angled triangle with $\\angle QPR=90^{\\circ}$ Denote the area 的 $\\triangle PQR $ by $ S $ 若 $ QR=p $$ PR=q $ 及 $\\angle PQR=\\theta $ 下列何者必定正確?",
+      "options": {
+        "A": "$ S=\\dfrac{1}{2}pq $",
+        "B": "$ S=\\dfrac{1}{2}pq\\sin\\theta $",
+        "C": "$ S=\\dfrac{1}{2}pq\\cos\\theta $",
+        "D": "$ S=\\dfrac{1}{2}pq\\tan\\theta $"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2026 PII Q19。官方選擇題答案是 C。"
+    },
+    {
+      "id": 155,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "圖中 $ ABCD $ 是 a rectangle. 設 $ E $ be a point lying on $ BC $$ AB $ produced 及 $ DE $ produced meet at the point $ F $ 若 $ AB=3$ cm $ BE=12$ cm 及 $ CE=4$ cm, 則 $ EF=$（見附圖）",
+      "options": {
+        "A": "$13$ cm",
+        "B": "$15$ cm",
+        "C": "$16$ cm",
+        "D": "$20$ cm"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2026 PII Q20。官方選擇題答案是 B。"
+    },
+    {
+      "id": 156,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "已知 $ WXYZ $ 是 a quadrilateral, 其中 $\\angle WXY=\\angle YWZ $ 及 $\\angle WYX=\\angle WZY $ 若 $ WX=9$ cm $ WY=40$ cm 及 $ XY=41$ cm, 求 the perimeter 的 the quadrilateral $ WXYZ $",
+      "options": {
+        "A": "$100$ cm",
+        "B": "$180$ cm",
+        "C": "$410$ cm",
+        "D": "$490$ cm"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2026 PII Q21。官方選擇題答案是 C。"
+    },
+    {
+      "id": 157,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "According to the figure, 下列何者必定正確? （見附圖）",
+      "options": {
+        "A": "$ p=r $",
+        "B": "$ q=90^{\\circ}$",
+        "C": "$ p+r=q $",
+        "D": "$ p+q+r=180^{\\circ}$"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2026 PII Q22。官方選擇題答案是 C。"
+    },
+    {
+      "id": 158,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "已知 $ ABCDEF $ 是 a regular $6$-sided polygon. 若 $ AC $ 及 $ BF $ intersect at the point $ G $ 下列何者正確? \\item[] I $ BG// CE $\\item[] II $\\triangle ABG\\sim\\triangle BDC $\\item[] III $\\triangle AGF\\cong\\triangle BGC $",
+      "options": {
+        "A": "I 及 II 只有",
+        "B": "I 及 III 只有",
+        "C": "II 及 III 只有",
+        "D": "I, II 及 III"
+      },
+      "answer": "D",
+      "explanation": "來源：DSE-2026 PII Q23。官方選擇題答案是 D。"
+    },
+    {
+      "id": 159,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "The point $(3,1)$ 是 translated leftwards by $5$ units to the point $ U $$ U $ 是 則 rotated anticlockwise about the origin through $270^{\\circ}$ to the point $ V $ 求 the $ y $-coordinate 的 $ V $",
+      "options": {
+        "A": "$-2$",
+        "B": "$-1$",
+        "C": "$1$",
+        "D": "$2$"
+      },
+      "answer": "D",
+      "explanation": "來源：DSE-2026 PII Q24。官方選擇題答案是 D。"
+    },
+    {
+      "id": 160,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "圖中 $ O $ 是 the centre 的 the circle $ PQRS $$ PR $ 及 $ OQ $ intersect at the point $ T $ 若 $\\angle POT=82^{\\circ}$ 及 $\\angle PTQ=104^{\\circ}$ 則 $\\angle QSR=$（見附圖）",
+      "options": {
+        "A": "$22^{\\circ}$",
+        "B": "$27^{\\circ}$",
+        "C": "$30^{\\circ}$",
+        "D": "$49^{\\circ}$"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2026 PII Q25。官方選擇題答案是 B。"
+    },
+    {
+      "id": 161,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "The equations 的 the 直線 $ L_{1}$ 及 $ L_{2}$ 是 $3x+5y=6$ 及 $6x-10y=13$ 分別. 設 $ P $ be a moving point in the rectangular coordinate plane 使得 the perpendicular distance from $ P $ to $ L_{1}$ 是 equal to the perpendicular distance from $ P $ to $ L_{2}$ The locus 的 $ P $ 是",
+      "options": {
+        "A": "a point",
+        "B": "a circle",
+        "C": "a square",
+        "D": "a pair 的 直線"
+      },
+      "answer": "D",
+      "explanation": "來源：DSE-2026 PII Q26。官方選擇題答案是 D。"
+    },
+    {
+      "id": 162,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "The $ x $-coordinate 的 the centre 的 the circle $ C $ 是 $5$ 若 $ C $ passes through the points $(5,0)$ 及 $(11,4)$ 則 the circumference 的 $ C $ 是",
+      "options": {
+        "A": "$13\\pi $",
+        "B": "$14\\pi $",
+        "C": "$22\\pi $",
+        "D": "$42\\pi $"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2026 PII Q27。官方選擇題答案是 A。"
+    },
+    {
+      "id": 163,
+      "section": "統計與概率",
+      "stage": 3,
+      "question": "A bag contains five cards numbered $2$$2$$3$$4$ 及 $6$ 分別. Two cards 是 randomly drawn from the bag at the same time. 求 the probability that the sum 的 the numbers drawn 是 greater than $7$",
+      "options": {
+        "A": "$\\dfrac{1}{2}$",
+        "B": "$\\dfrac{1}{5}$",
+        "C": "$\\dfrac{2}{5}$",
+        "D": "$\\dfrac{3}{10}$"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2026 PII Q28。官方選擇題答案是 C。"
+    },
+    {
+      "id": 164,
+      "section": "統計與概率",
+      "stage": 3,
+      "question": "下列何者 can be obtained from any 箱形圖? \\item[] I. Mean \\item[] II. Lower quartile \\item[] III. Inter-quartile range",
+      "options": {
+        "A": "I 只有",
+        "B": "II 只有",
+        "C": "I 及 III 只有",
+        "D": "II 及 III 只有"
+      },
+      "answer": "D",
+      "explanation": "來源：DSE-2026 PII Q29。官方選擇題答案是 D。"
+    },
+    {
+      "id": 165,
+      "section": "統計與概率",
+      "stage": 3,
+      "question": "Consider the following integers:$4 7 7 7 8 11 11 13 x y $ 設 $ u $$ v $ 及 $ w $ be the variance, the median 及 the mode 的 the above integers 分別. 若 both the mean 及 the range 的 the above integers 是 $9$ 下列何者必定正確? \\item[] I $ u<7$\\item[] II $ v>7$\\item[] III $ w=7$",
+      "options": {
+        "A": "I 只有",
+        "B": "II 只有",
+        "C": "I 及 III 只有",
+        "D": "II 及 III 只有"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2026 PII Q30。官方選擇題答案是 B。"
+    },
+    {
+      "id": 166,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "$1010100000001110_{2}=$",
+      "options": {
+        "A": "$21\\times 2^{11}+14$",
+        "B": "$21\\times 2^{11}+28$",
+        "C": "$21\\times 2^{12}+14$",
+        "D": "$21\\times 2^{12}+28$"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2026 PII Q31。官方選擇題答案是 A。"
+    },
+    {
+      "id": 167,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "The H.C.F.\\ 及 the L.C.M.\\ 的 three expressions 是 $ xy^{2}z^{3}$ 及 $ x^{2}y^{4}z^{6}$ 分別. 若 the first expression 及 the second expression 是 $ xy^{3}z^{6}$ 及 $ xy^{2}z^{4}$ 分別, 則 the third expression 是",
+      "options": {
+        "A": "$ xy^{2}z^{3}$",
+        "B": "$ xy^{4}z^{4}$",
+        "C": "$ x^{2}y^{2}z^{4}$",
+        "D": "$ x^{2}y^{4}z^{3}$"
+      },
+      "answer": "D",
+      "explanation": "來源：DSE-2026 PII Q32。官方選擇題答案是 D。"
+    },
+    {
+      "id": 168,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "The sum 的 the first $ n $ terms 的 a sequence 是 $3^{n}-1$ 下列何者正確? \\item[] I. The 2nd term 的 the sequence 是 $8$\\item[] II. The sequence 是 a 等比數列. \\item[] III. All the terms 的 the sequence 是 even numbers",
+      "options": {
+        "A": "I 及 II 只有",
+        "B": "I 及 III 只有",
+        "C": "II 及 III 只有",
+        "D": "I, II 及 III"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2026 PII Q33。官方選擇題答案是 C。"
+    },
+    {
+      "id": 169,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "若 $\\beta $ 及 $\\dfrac{i^{4}+2i^{3}+3i^{2}+4i}{\\beta i-1}$ 是 real numbers, 則 $\\beta=$",
+      "options": {
+        "A": "$-2$",
+        "B": "$-1$",
+        "C": "$1$",
+        "D": "$2$"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2026 PII Q34。官方選擇題答案是 C。"
+    },
+    {
+      "id": 170,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "下列何者 statements about the graph 的 $ y=2-\\log_{3}(x+4)$ 是/是 true? \\item[] I $ y $ increases 當 $ x $ increases. \\item[] II. The $ x $-intercept 的 the graph 是 $5$\\item[] III. The $ y $-intercept 的 the graph 是 $2$",
+      "options": {
+        "A": "I 只有",
+        "B": "II 只有",
+        "C": "I 及 III 只有",
+        "D": "II 及 III 只有"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2026 PII Q35。官方選擇題答案是 B。"
+    },
+    {
+      "id": 171,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "已知 $\\log y $ 是 a linear function 的 $ x $ The intercepts on the vertical axis 及 on the horizontal axis 的 the graph 的 the linear function 是 $2$ 及 $1$ 分別. 若 $ y=ab^{x}$ 求 $ a $",
+      "options": {
+        "A": "$0.01$",
+        "B": "$0.1$",
+        "C": "$10$",
+        "D": "$100$"
+      },
+      "answer": "D",
+      "explanation": "來源：DSE-2026 PII Q36。官方選擇題答案是 D。"
+    },
+    {
+      "id": 172,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "Consider the following system 的 inequalities: \\[ \\begin{cases} y\\le 7 3x-4y\\le 2 6x+13y\\ge 25 \\end{cases} \\] 設 $ R $ be the region which represents the above system 的 inequalities. 若 $(x,y)$ 是 a point lying in $ R $ 則 the least value 的 $5x+4y+28$ 是",
+      "options": {
+        "A": "$1$",
+        "B": "$19$",
+        "C": "$42$",
+        "D": "$106$"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2026 PII Q37。官方選擇題答案是 A。"
+    },
+    {
+      "id": 173,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "圖中 $ ABCD $ 是 a circle $ AC $ 及 $ BD $ intersect at the point $ E $$ BD $ 是 produced to the point $ T $ 使得 $ TC $ 是 tangent to the circle. 已知 $ AB// TC $ 若 $\\angle AED=85^{\\circ}$ 及 $\\angle CTE=23^{\\circ}$ 則 $\\angle ADE=$（見附圖）",
+      "options": {
+        "A": "$39^{\\circ}$",
+        "B": "$56^{\\circ}$",
+        "C": "$62^{\\circ}$",
+        "D": "$72^{\\circ}$"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2026 PII Q38。官方選擇題答案是 B。"
+    },
+    {
+      "id": 174,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "圖所示為 the quadrilateral $ STUV $ 其中 $ ST=8$ cm 及 $ SV=5$ cm. 若 $\\angle UTV=30^{\\circ}$ 及 $\\angle TSU=\\angle TVU=90^{\\circ}$ 求 $\\angle SUV $ 準確至最接近 degree. （見附圖）",
+      "options": {
+        "A": "$22^{\\circ}$",
+        "B": "$28^{\\circ}$",
+        "C": "$30^{\\circ}$",
+        "D": "$38^{\\circ}$"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2026 PII Q39。官方選擇題答案是 A。"
+    },
+    {
+      "id": 175,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "圖所示為 the right prism $ ABCDEF $ 其中 $ AB:AC:AE=1:1:2$ 設 $\\theta $ be the angle between the plane $ ABC $ 及 the plane $ BCE $ 若 $\\angle BAC=90^{\\circ}$ 求 $\\sin\\theta $（見附圖）",
+      "options": {
+        "A": "$\\dfrac{1}{3}$",
+        "B": "$\\dfrac{2}{3}$",
+        "C": "$\\dfrac{\\sqrt{2}}{4}$",
+        "D": "$\\dfrac{2\\sqrt{2}}{3}$"
+      },
+      "answer": "D",
+      "explanation": "來源：DSE-2026 PII Q40。官方選擇題答案是 D。"
+    },
+    {
+      "id": 176,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "For $90^{\\circ}\\le\\theta\\le 360^{\\circ}$ how many roots does the equation $6\\sin^{4}\\theta-5\\sin^{2}\\theta+1=0$ have?",
+      "options": {
+        "A": "$2$",
+        "B": "$4$",
+        "C": "$6$",
+        "D": "$8$"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2026 PII Q41。官方選擇題答案是 C。"
+    },
+    {
+      "id": 177,
+      "section": "統計與概率",
+      "stage": 3,
+      "question": "In a class, there 是 $3$ boys 及 $7$ girls. 若 $5$ students 是 randomly selected from the class to form a committee, 求 the probability that at most $2$ boys 是 selected",
+      "options": {
+        "A": "$\\dfrac{5}{6}$",
+        "B": "$\\dfrac{11}{12}$",
+        "C": "$\\dfrac{119}{120}$",
+        "D": "$\\dfrac{251}{252}$"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2026 PII Q42。官方選擇題答案是 B。"
+    },
+    {
+      "id": 178,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "There 是 $5$ full-time employees 及 $3$ part-time employees in a company. From the company $7$ employees 是 selected to form a queue. 若 no part-time employees 是 next to 每件 other, how many different queues can be formed?",
+      "options": {
+        "A": "$5 040$",
+        "B": "$14 400$",
+        "C": "$18 000$",
+        "D": "$32 400$"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2026 PII Q43。官方選擇題答案是 C。"
+    },
+    {
+      "id": 179,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "The table below shows the scores (in marks) 及 the corresponding standard scores 的 four students in a test. {\\setlength{\\arrayrulewidth}{0.8pt}\\renewcommand{\\arraystretch}{1.45} （見表）} 求 $\\beta-\\alpha $",
+      "options": {
+        "A": "$31$",
+        "B": "$36$",
+        "C": "$54$",
+        "D": "$98$"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2026 PII Q44。官方選擇題答案是 B。"
+    },
+    {
+      "id": 180,
+      "section": "統計與概率",
+      "stage": 3,
+      "question": "若 the 標準差 的 the five numbers $ p $$ q $$ r $$ s $ 及 $ t $ 是 $5$ 則 the variance 的 the five numbers $\\dfrac{p+2}{5}$$\\dfrac{q+2}{5}$$\\dfrac{r+2}{5}$$\\dfrac{s+2}{5}$ 及 $\\dfrac{t+2}{5}$ 是",
+      "options": {
+        "A": "$1$",
+        "B": "$5$",
+        "C": "$9$",
+        "D": "$25$"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2026 PII Q45。官方選擇題答案是 A。"
+    },
+    {
+      "id": 181,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "$\\dfrac{(27x)^{5}}{(3x^{-2})^{4}}=$",
+      "options": {
+        "A": "$3^{2}x^{3}$",
+        "B": "$3^{4}x^{3}$",
+        "C": "$3^{11}x^{13}$",
+        "D": "$3^{14}x^{13}$"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2025 PII Q01。官方選擇題答案是 C。"
+    },
+    {
+      "id": 182,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "$36-(3m+4n)^{2}=$",
+      "options": {
+        "A": "$(6+3m+4n)(6-3m+4n)$",
+        "B": "$(6+3m+4n)(6-3m-4n)$",
+        "C": "$(6+3m-4n)(6-3m+4n)$",
+        "D": "$(6+3m-4n)(6-3m-4n)$"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2025 PII Q02。官方選擇題答案是 B。"
+    },
+    {
+      "id": 183,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "若 $ a $ 及 $ b $ 是 常數s 使得 $(x+8)(x+a)+b \\equiv x^{2}+5a(x+3)$ 則 $ b=$",
+      "options": {
+        "A": "$-14$",
+        "B": "$-2$",
+        "C": "$2$",
+        "D": "$14$"
+      },
+      "answer": "D",
+      "explanation": "來源：DSE-2025 PII Q03。官方選擇題答案是 D。"
+    },
+    {
+      "id": 184,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "若 $(3c+1)(d-4)=2d(5c-1)$ 則 $ c=$",
+      "options": {
+        "A": "$\\dfrac{3d-4}{7d+12}$",
+        "B": "$\\dfrac{3d+4}{7d-12}$",
+        "C": "$\\dfrac{7d-12}{3d+4}$",
+        "D": "$\\dfrac{7d+12}{3d-4}$"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2025 PII Q04。官方選擇題答案是 A。"
+    },
+    {
+      "id": 185,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "設 $ k $ 為常數，解 the equation $ x^{2}+4x=k^{2}-2k-3$。",
+      "options": {
+        "A": "$ x=k-3$ 或 $ x=-k-1$",
+        "B": "$ x=k-3$ 或 $ x=-k+1$",
+        "C": "$ x=k+3$ 或 $ x=-k-1$",
+        "D": "$ x=k+3$ 或 $ x=-k+1$"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2025 PII Q05。官方選擇題答案是 A。"
+    },
+    {
+      "id": 186,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "若 $ x=5.67$(準確至 2 位小數), 求 the range 的 values 的 $ x $",
+      "options": {
+        "A": "$5.66<x\\le 5.68$",
+        "B": "$5.66\\le x<5.68$",
+        "C": "$5.665<x\\le 5.675$",
+        "D": "$5.665\\le x<5.675$"
+      },
+      "answer": "D",
+      "explanation": "來源：DSE-2025 PII Q06。官方選擇題答案是 D。"
+    },
+    {
+      "id": 187,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "$4y+1<5y-3\\le 8y-9$ 的解是",
+      "options": {
+        "A": "$ y>-4$",
+        "B": "$ y\\ge -2$",
+        "C": "$ y\\ge 2$",
+        "D": "$ y>4$"
+      },
+      "answer": "D",
+      "explanation": "來源：DSE-2025 PII Q07。官方選擇題答案是 D。"
+    },
+    {
+      "id": 188,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "設 $ f(x)=x^{2}+7x+k $ 其中 $ k $ 為常數. 若 $ f(4)+f(-4)=38$ 求 $ k $",
+      "options": {
+        "A": "$-6$",
+        "B": "$-3$",
+        "C": "$3$",
+        "D": "$6$"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2025 PII Q08。官方選擇題答案是 C。"
+    },
+    {
+      "id": 189,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "設 $ p(x)=nx^{3}-3nx+36$ 其中 $ n $ 為常數. 若 $ x+3$ 是 a factor 的 $ p(x)$ 則 $ p(3)=$",
+      "options": {
+        "A": "$-2$",
+        "B": "$0$",
+        "C": "$2$",
+        "D": "$72$"
+      },
+      "answer": "D",
+      "explanation": "來源：DSE-2025 PII Q09。官方選擇題答案是 D。"
+    },
+    {
+      "id": 190,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "一筆 $ 港幣40 000$ 以利率 $3\\",
+      "options": {
+        "A": "$ 港幣46 000$",
+        "B": "$ 港幣46 371$",
+        "C": "$ 港幣46 422$",
+        "D": "$ 港幣46 465$"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2025 PII Q10。官方選擇題答案是 C。"
+    },
+    {
+      "id": 191,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "若 $\\alpha $$\\beta $ 及 $\\gamma $ 是 non-zero 常數s 使得 $(\\alpha+2\\beta):(\\beta+2\\gamma):(\\gamma+2\\alpha)=4:9:5$ 則 $\\alpha:\\beta=$",
+      "options": {
+        "A": "$2:5$",
+        "B": "$5:2$",
+        "C": "$128:149$",
+        "D": "$149:128$"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2025 PII Q11。官方選擇題答案是 A。"
+    },
+    {
+      "id": 192,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "已知 $ z $ 正變於 the cube 的 $ x $ 及 反變於 the square 的 $ y $ 當 $ x=3$ 及 $ y=6$$ z=3$ 當 $ x=5$ 及 $ y=2$$ z=$",
+      "options": {
+        "A": "$5$",
+        "B": "$25$",
+        "C": "$125$",
+        "D": "$243$"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2025 PII Q12。官方選擇題答案是 C。"
+    },
+    {
+      "id": 193,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "設 $ a_{n}$ be the $ n $ th term 的 a sequence. 若 $ a_{2}=3$$ a_{5}=41$ 及 $ a_{n+2}=2a_{n+1}+a_{n}$ for any positive integer $ n $ 則 $ a_{6}=$",
+      "options": {
+        "A": "$99$",
+        "B": "$101$",
+        "C": "$239$",
+        "D": "$243$"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2025 PII Q13。官方選擇題答案是 A。"
+    },
+    {
+      "id": 194,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "圖中, the equation 的 the 直線 $ L $ 是 $ px+qy=7$ 下列何者 是/是 true? I $ p>7$ II $ q>7$ III $ q>p $（見附圖）",
+      "options": {
+        "A": "I 只有",
+        "B": "II 只有",
+        "C": "I 及 III 只有",
+        "D": "II 及 III 只有"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2025 PII Q14。官方選擇題答案是 A。"
+    },
+    {
+      "id": 195,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "The perimeter 的 the sector $ OMN $ 是 $12\\pi $ cm, 其中 $ O $ 是 the centre 的 the sector $ OMN $ 若 the radius 的 the sector $ OMN $ 是 $3\\pi $ cm, 下列何者正確? I. The area 的 the sector $ OMN $ 是 $9\\pi^{2}$ cm $^{2}$ II. The perimeter 的 $\\triangle OMN $ 是 less than $35$ cm. III. The angle 的 the sector $ OMN $ 是 greater than $100^{\\circ}$",
+      "options": {
+        "A": "I 及 II 只有",
+        "B": "I 及 III 只有",
+        "C": "II 及 III 只有",
+        "D": "I, II 及 III"
+      },
+      "answer": "D",
+      "explanation": "來源：DSE-2025 PII Q15。官方選擇題答案是 D。"
+    },
+    {
+      "id": 196,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "The height 及 the total surface area 的 a solid right circular cylinder 是 $35$ cm 及 $492\\pi $ cm $^{2}$ 分別. 若 the radius 的 a solid sphere 是 equal to the base radius 的 the circular cylinder, 則 the volume 的 the sphere 是",
+      "options": {
+        "A": "$144\\pi $ cm $^{3}$",
+        "B": "$288\\pi $ cm $^{3}$",
+        "C": "$576\\pi $ cm $^{3}$",
+        "D": "$864\\pi $ cm $^{3}$"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2025 PII Q16。官方選擇題答案是 B。"
+    },
+    {
+      "id": 197,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "圖中 $ ABCD $ 是 a parallelogram. 設 $ E $$ F $ 及 $ G $ be points lying on $ AB $$ AD $ 及 $ CD $ 分別 使得 $ BE=3AE $$2DF=3AF $ 及 $ DG=2CG $ 已知 $ BC $ produced 及 $ EG $ produced meet at the point $ H $ 若 the area 的 $\\triangle CGH $ 是 $16$ cm $^{2}$ 則 the area 的 the quadrilateral $ DFEG $ 是 （見附圖）",
+      "options": {
+        "A": "$46$ cm $^{2}$",
+        "B": "$49$ cm $^{2}$",
+        "C": "$105$ cm $^{2}$",
+        "D": "$115$ cm $^{2}$"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2025 PII Q17。官方選擇題答案是 B。"
+    },
+    {
+      "id": 198,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "圖所示為 the triangle $ WXY $ 設 $ Z $ be a point lying on $ WY $ 使得 $ WY:XY=XY:YZ $ 若 $ WX=65$ cm $ WZ=25$ cm 及 $ XZ=60$ cm, 則 $ XY=$（見附圖）",
+      "options": {
+        "A": "$131$ cm",
+        "B": "$144$ cm",
+        "C": "$156$ cm",
+        "D": "$169$ cm"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2025 PII Q18。官方選擇題答案是 C。"
+    },
+    {
+      "id": 199,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "圖中 $ ABCD $ 是 a square. 設 $ E $ be a point 使得 $ CDEF $ 是 a rhombus, 其中 $ F $ 是 a point lying on $ AC $ produced $ DF $ 是 produced to the point $ G $ 使得 $ AF\\mathbin{/ /}BG $ 下列何者正確? （見附圖） I $ DF=FG $ II $\\triangle BFG\\sim\\triangle DEF $ III $\\angle ABG+\\angle BFD=180^{\\circ}$",
+      "options": {
+        "A": "I 及 II 只有",
+        "B": "I 及 III 只有",
+        "C": "II 及 III 只有",
+        "D": "I, II 及 III"
+      },
+      "answer": "D",
+      "explanation": "來源：DSE-2025 PII Q19。官方選擇題答案是 D。"
+    },
+    {
+      "id": 200,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "已知 $ PQRS $ 是 a trapezium with $ PQ\\mathbin{/ /}SR $ 若 $ PS=41$ cm $ RS=53$ cm $\\angle PSR=120^{\\circ}$ 及 $\\angle QRS=150^{\\circ}$ 則 $ PQ=$",
+      "options": {
+        "A": "$82$ cm",
+        "B": "$100$ cm",
+        "C": "$106$ cm",
+        "D": "$135$ cm"
+      },
+      "answer": "D",
+      "explanation": "來源：DSE-2025 PII Q20。官方選擇題答案是 D。"
+    },
+    {
+      "id": 201,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "圖中 $ ABCD $ 是 a rectangle. 已知 $ AE=20$ cm 及 $\\angle AED=90^{\\circ}$ 若 the area 的 $\\triangle ADE $ 是 $150$ cm $^{2}$ 則 the perpendicular distance from $ E $ to $ CD $ 是 （見附圖）",
+      "options": {
+        "A": "$8$ cm",
+        "B": "$9$ cm",
+        "C": "$12$ cm",
+        "D": "$15$ cm"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2025 PII Q21。官方選擇題答案是 B。"
+    },
+    {
+      "id": 202,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "圖中 $ RSTUV $ 是 a circle. 已知 $ RT\\mathbin{/ /}VU $ 及 $ RT $ 是 the angle bisector 的 $\\angle SRU $ 若 $\\angle RTS=\\angle URV=33^{\\circ}$ 則 $\\angle RUT=$（見附圖）",
+      "options": {
+        "A": "$36^{\\circ}$",
+        "B": "$49^{\\circ}$",
+        "C": "$65^{\\circ}$",
+        "D": "$71^{\\circ}$"
+      },
+      "answer": "D",
+      "explanation": "來源：DSE-2025 PII Q22。官方選擇題答案是 D。"
+    },
+    {
+      "id": 203,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "圖所示為 the quadrilateral $ ABCD $ 若 $\\angle ABC+\\angle ADC=\\angle ACD=\\angle BAC=90^{\\circ}$ 下列何者必定正確? （見附圖）",
+      "options": {
+        "A": "$\\tan\\angle ACB=\\dfrac{AB}{AD}$",
+        "B": "$\\tan\\angle ACB=\\dfrac{AB}{CD}$",
+        "C": "$\\tan\\angle ADC=\\dfrac{BC}{AD}$",
+        "D": "$\\tan\\angle ADC=\\dfrac{BC}{CD}$"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2025 PII Q23。官方選擇題答案是 C。"
+    },
+    {
+      "id": 204,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "The polar coordinates 的 the points $ X $$ Y $ 及 $ Z $ 是 $(1,20^{\\circ})$$(2,80^{\\circ})$ 及 $(r,\\theta)$ 分別, 其中 $20^{\\circ}<\\theta<80^{\\circ}$ 若 $\\triangle XYZ $ 是 an equilateral triangle, 求 $ r $",
+      "options": {
+        "A": "$\\sqrt{3}$",
+        "B": "$\\sqrt{5}$",
+        "C": "$\\sqrt{7}$",
+        "D": "$\\sqrt{10}$"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2025 PII Q24。官方選擇題答案是 C。"
+    },
+    {
+      "id": 205,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "Denote the origin by $ O $ 坐標 the point $ A $ 是 $(a,2a)$ 其中 $ a>0$ 設 $ P $ be a moving point in the rectangular coordinate plane 使得 $ AP=OA $ The locus 的 $ P $ 是 a",
+      "options": {
+        "A": "point",
+        "B": "circle",
+        "C": "rhombus",
+        "D": "直線"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2025 PII Q25。官方選擇題答案是 B。"
+    },
+    {
+      "id": 206,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "The 直線 $ L_{1}$ 及 $ L_{2}$ 是 垂直於 每件 other. The equations 的 $ L_{1}$ 及 $ L_{2}$ 是 $3x+4y-20=0$ 及 $ mx+ny-20=0$ 分別, 其中 $ m $ 及 $ n $ 是 常數s. Suppose that $ L_{1}$ 及 $ L_{2}$ cut the $ x $-axis at the points $ A $ 及 $ B $ 分別. 設 $ C $ be the point 的 intersection 的 $ L_{1}$ 及 $ L_{2}$ 已知 $ C $ lies above the $ x $-axis. 若 the area 的 $\\triangle ABC $ 是 $6$ 求 $ n $",
+      "options": {
+        "A": "$-12$",
+        "B": "$-9$",
+        "C": "$9$",
+        "D": "$12$"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2025 PII Q26。官方選擇題答案是 B。"
+    },
+    {
+      "id": 207,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "坐標 the centre 的 the circle $ C $ 是 $(7,-5)$ 若 $ C $ cuts the $ x $-axis at the points $ P $ 及 $ Q $ 使得 $ PQ=24$ 則 the equation 的 $ C $ 是",
+      "options": {
+        "A": "$ x^{2}+y^{2}-14x+10y-95=0$",
+        "B": "$ x^{2}+y^{2}+14x-10y-95=0$",
+        "C": "$ x^{2}+y^{2}-14x+10y-119=0$",
+        "D": "$ x^{2}+y^{2}+14x-10y-119=0$"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2025 PII Q27。官方選擇題答案是 A。"
+    },
+    {
+      "id": 208,
+      "section": "統計與概率",
+      "stage": 3,
+      "question": "A box contains six cards numbered $2$$2$$2$$3$$4$ 及 $5$ 分別. In a game, a number 是 randomly drawn from the box 及 a certain number 的 tokens will be got according to the following table: （見表） 求 the expected number 的 tokens got in the game",
+      "options": {
+        "A": "$3$",
+        "B": "$4$",
+        "C": "$20$",
+        "D": "$25$"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2025 PII Q28。官方選擇題答案是 C。"
+    },
+    {
+      "id": 209,
+      "section": "統計與概率",
+      "stage": 3,
+      "question": "The bar chart below shows the distribution 的 the numbers 的 books read by some t每件ers in a certain month. 求 the inter-quartile range 的 the distribution. （見附圖）",
+      "options": {
+        "A": "$1$",
+        "B": "$2$",
+        "C": "$3$",
+        "D": "$4$"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2025 PII Q29。官方選擇題答案是 A。"
+    },
+    {
+      "id": 210,
+      "section": "統計與概率",
+      "stage": 3,
+      "question": "Consider the following data: \\[ \\alpha \\beta -4 -3 1 1 1 4 \\] Denote the mode 及 the median 的 the above data by $ s $ 及 $ t $ 分別. 若 the mean 及 the range 的 the above data 是 $0$ 及 $10$ 分別, 下列何者正確? I $ s=1$ II $ t=-1$ III $\\alpha+\\beta=0$",
+      "options": {
+        "A": "I 及 II 只有",
+        "B": "I 及 III 只有",
+        "C": "II 及 III 只有",
+        "D": "I, II 及 III"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2025 PII Q30。官方選擇題答案是 B。"
+    },
+    {
+      "id": 211,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "$3E000000000000_{16}=$",
+      "options": {
+        "A": "$2^{16}+2^{15}+2^{14}+2^{13}+2^{12}$",
+        "B": "$2^{17}+2^{16}+2^{15}+2^{14}+2^{13}$",
+        "C": "$2^{52}+2^{51}+2^{50}+2^{49}+2^{48}$",
+        "D": "$2^{53}+2^{52}+2^{51}+2^{50}+2^{49}$"
+      },
+      "answer": "D",
+      "explanation": "來源：DSE-2025 PII Q31。官方選擇題答案是 D。"
+    },
+    {
+      "id": 212,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "The L.C.M.\\ 的 $ p^{2}-4q^{2}$$ p^{3}-8q^{3}$ 及 $(p+2q)(p^{2}-4q^{2})$ 是",
+      "options": {
+        "A": "$ p-2q $",
+        "B": "$ p^{2}-4q^{2}$",
+        "C": "$(p+2q)^{2}(p^{3}-8q^{3})$",
+        "D": "$(p+2q)(p^{2}-4q^{2})(p^{3}-8q^{3})$"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2025 PII Q32。官方選擇題答案是 C。"
+    },
+    {
+      "id": 213,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "已知 $\\log_{5} y $ 是 a linear function 的 $\\log_{25} x $ The intercepts on the vertical axis 及 on the horizontal axis 的 the graph 的 the linear function 是 $12$ 及 $2$ 分別. 若 $ y=mx^{n}$ 則 $ n=$",
+      "options": {
+        "A": "$-12$",
+        "B": "$-4$",
+        "C": "$-3$",
+        "D": "$-1$"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2025 PII Q33。官方選擇題答案是 C。"
+    },
+    {
+      "id": 214,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "On the same rectangular coordinate system, the graph 的 $ y=\\log_{a} x $ cuts the graph 的 $ y=a^{x}$ 及 the $ x $-axis at the points $ P $ 及 $ Q $ 分別, 其中 $ a $ 是 a positive 常數. Denote the origin by $ O $ 下列何者正確? I $ a<1$ II $ OQ>a $ III $\\angle POQ=45^{\\circ}$",
+      "options": {
+        "A": "I 及 II 只有",
+        "B": "I 及 III 只有",
+        "C": "II 及 III 只有",
+        "D": "I, II 及 III"
+      },
+      "answer": "D",
+      "explanation": "來源：DSE-2025 PII Q34。官方選擇題答案是 D。"
+    },
+    {
+      "id": 215,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "$ i^{9}+i^{10}+i^{11}+\\cdots+i^{999}=$",
+      "options": {
+        "A": "$-1$",
+        "B": "$0$",
+        "C": "$1$",
+        "D": "$ i $"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2025 PII Q35。官方選擇題答案是 A。"
+    },
+    {
+      "id": 216,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "Consider the following system 的 inequalities: \\[ \\begin{cases} x\\le 11 4x+5y-19\\ge 0 7x-6y+11\\le 0 \\end{cases} \\] 設 $ D $ be the region which represents the above system 的 inequalities. 若 $(x,y)$ 是 a point lying in $ D $ 則 the greatest value 的 $8x-6y+11$ 是",
+      "options": {
+        "A": "$1$",
+        "B": "$11$",
+        "C": "$15$",
+        "D": "$129$"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2025 PII Q36。官方選擇題答案是 B。"
+    },
+    {
+      "id": 217,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "設 $ p $$ q $ 及 $ r $ be non-zero real numbers. 若 $ p $$ q $$ r $ 是 an 等差數列, 下列何者必定正確? I $3^{p}$$3^{q}$$3^{r}$ 是 a 等比數列. II $\\dfrac{5}{p}$$\\dfrac{5}{q}$$\\dfrac{5}{r}$ 是 a 等比數列. III $ p-q $$ q-r $$ r-p $ 是 an 等差數列",
+      "options": {
+        "A": "I 只有",
+        "B": "II 只有",
+        "C": "I 及 III 只有",
+        "D": "II 及 III 只有"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2025 PII Q37。官方選擇題答案是 A。"
+    },
+    {
+      "id": 218,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "圖中 $ AC $ 是 a diameter 的 the circle $ ABCD $ Denote the point 的 intersection 的 $ AC $ 及 $ BD $ by $ E $ 已知 $ TD $ 是 the tangent to the circle at $ D $ 若 $\\angle BEC=96^{\\circ}$ 及 $\\angle CDT=41^{\\circ}$ 則 $\\angle CDE=$（見附圖）",
+      "options": {
+        "A": "$47^{\\circ}$",
+        "B": "$48^{\\circ}$",
+        "C": "$52^{\\circ}$",
+        "D": "$55^{\\circ}$"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2025 PII Q38。官方選擇題答案是 A。"
+    },
+    {
+      "id": 219,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "For $90^{\\circ}<\\theta<270^{\\circ}$ how many roots does the equation $\\tan^{3}\\theta=2\\tan\\theta $ have?",
+      "options": {
+        "A": "$2$",
+        "B": "$3$",
+        "C": "$4$",
+        "D": "$5$"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2025 PII Q39。官方選擇題答案是 B。"
+    },
+    {
+      "id": 220,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "$ PQRS $ 是 a regular tetrahedron. 求 the angle between $ PQ $ 及 $\\triangle QRS $ 準確至最接近 degree",
+      "options": {
+        "A": "$35^{\\circ}$",
+        "B": "$55^{\\circ}$",
+        "C": "$60^{\\circ}$",
+        "D": "$71^{\\circ}$"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2025 PII Q40。官方選擇題答案是 B。"
+    },
+    {
+      "id": 221,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "Denote the origin by $ O $ 坐標 the point $ U $ 是 $(20,0)$ 設 $ V $ be a point lying on the positive $ y $-axis 使得 the $ x $-coordinate 的 the in-centre 的 $\\triangle OUV $ 是 $6$ 求 the area 的 $\\triangle OUV $",
+      "options": {
+        "A": "$70$",
+        "B": "$87$",
+        "C": "$210$",
+        "D": "$250$"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2025 PII Q41。官方選擇題答案是 C。"
+    },
+    {
+      "id": 222,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "A committee 是 formed by $2$ managers $4$ officers 及 $12$ clerks. 若 $7$ members 是 selected from the committee to form a working group consisting 的 at least $1$ manager, how many different working groups can be formed?",
+      "options": {
+        "A": "$16 016$",
+        "B": "$20 384$",
+        "C": "$22 880$",
+        "D": "$31 824$"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2025 PII Q42。官方選擇題答案是 B。"
+    },
+    {
+      "id": 223,
+      "section": "統計與概率",
+      "stage": 3,
+      "question": "There 是 $9$ cans 的 apple juice 及 $4$ cans 的 grape juice in a bag. 若 $6$ cans 是 randomly chosen from the bag at the same time, 求 the probability that at most $3$ cans 的 grape juice 是 chosen",
+      "options": {
+        "A": "$\\dfrac{9}{13}$",
+        "B": "$\\dfrac{133}{143}$",
+        "C": "$\\dfrac{140}{143}$",
+        "D": "$\\dfrac{714}{715}$"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2025 PII Q43。官方選擇題答案是 C。"
+    },
+    {
+      "id": 224,
+      "section": "統計與概率",
+      "stage": 3,
+      "question": "The standard scores 的 a boy 及 a girl in a Mathematics test 是 $-2$ 及 $ z $ 分別. The 標準差 的 the scores 的 the Mathematics test 是 $2$ marks. 若 the difference 的 the test score 的 the boy 及 the test score 的 the girl 是 $6$ marks, 求 $ z $",
+      "options": {
+        "A": "$-5$ 或 $1$",
+        "B": "$-5$ 或 $3$",
+        "C": "$-3$ 或 $1$",
+        "D": "$-3$ 或 $3$"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2025 PII Q44。官方選擇題答案是 A。"
+    },
+    {
+      "id": 225,
+      "section": "統計與概率",
+      "stage": 3,
+      "question": "已知 $ a $$ b $$ c $ 及 $ d $ 是 four distinct real numbers. 設 $ m_{1}$$ r_{1}$ 及 $ v_{1}$ be the mean, the range 及 the variance 的 the group 的 numbers $\\{a,b,c,d\\}$ 分別 while $ m_{2}$$ r_{2}$ 及 $ v_{2}$ be the mean, the range 及 the variance 的 the group 的 numbers $\\{2a,2b,2c,2d\\}$ 分別. Denote the mean, the range 及 the variance 的 the group 的 numbers $\\{a+3,b+3,c+3,d+3\\}$ by $ m_{3}$$ r_{3}$ 及 $ v_{3}$ 分別. 下列何者正確? I $ m_{1}+m_{3}>m_{2}$ II $ r_{1}+r_{3}=r_{2}$ III $ v_{1}+v_{3}<v_{2}$",
+      "options": {
+        "A": "I 及 II 只有",
+        "B": "I 及 III 只有",
+        "C": "II 及 III 只有",
+        "D": "I, II 及 III"
+      },
+      "answer": "D",
+      "explanation": "來源：DSE-2025 PII Q45。官方選擇題答案是 D。"
+    },
+    {
+      "id": 226,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "$\\dfrac{8^{2n+1}}{4^{3n+1}} =$",
+      "options": {
+        "A": "$1$",
+        "B": "$2$",
+        "C": "$2^{n}$",
+        "D": "$2^{-n}$"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2018 PII Q01。官方選擇題答案是 B。"
+    },
+    {
+      "id": 227,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "若 $\\dfrac{\\alpha}{1-x} = \\dfrac{\\beta}{x}$ 則 $ x=$",
+      "options": {
+        "A": "$\\dfrac{\\alpha}{\\alpha-\\beta}$",
+        "B": "$\\dfrac{\\alpha}{\\alpha+\\beta}$",
+        "C": "$\\dfrac{\\beta}{\\alpha-\\beta}$",
+        "D": "$\\dfrac{\\beta}{\\alpha+\\beta}$"
+      },
+      "answer": "D",
+      "explanation": "來源：DSE-2018 PII Q02。官方選擇題答案是 D。"
+    },
+    {
+      "id": 228,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "$ h^{2}-6h-4k^{2}-12k=$",
+      "options": {
+        "A": "$(h-2k)(h-2k+6)$",
+        "B": "$(h-2k)(h+2k+6)$",
+        "C": "$(h+2k)(h-2k-6)$",
+        "D": "$(h+2k)(h+2k-6)$"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2018 PII Q03。官方選擇題答案是 C。"
+    },
+    {
+      "id": 229,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "$\\dfrac{1}{3x+7}-\\dfrac{1}{3x-7}=$",
+      "options": {
+        "A": "$\\dfrac{14}{49-9x^{2}}$",
+        "B": "$\\dfrac{14}{9x^{2}-49}$",
+        "C": "$\\dfrac{6x}{49-9x^{2}}$",
+        "D": "$\\dfrac{6x}{9x^{2}-49}$"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2018 PII Q04。官方選擇題答案是 A。"
+    },
+    {
+      "id": 230,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "下列何者 statements about the graph 的 $ y=16-(x-6)^{2}$ 是 true?",
+      "options": {
+        "A": "The graph cuts the $ x $-axis",
+        "B": "The graph opens upwards",
+        "C": "The $ y $-intercept 的 the graph 是 $16$",
+        "D": "The graph passes through the origin"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2018 PII Q05。官方選擇題答案是 A。"
+    },
+    {
+      "id": 231,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "圖中, the equations 的 the 直線 $ L_{1}$ 及 $ L_{2}$ 是 $3x+ay=b $ 及 $ cx+y=d $ 分別. 下列何者 是/是 true? （見附圖） I $ ac<3$ II $ ad<b $ III $ bc<3d $",
+      "options": {
+        "A": "II 只有",
+        "B": "III 只有",
+        "C": "I 及 II 只有",
+        "D": "I 及 III 只有"
+      },
+      "answer": "D",
+      "explanation": "來源：DSE-2018 PII Q06。官方選擇題答案是 D。"
+    },
+    {
+      "id": 232,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "若 $ f(x)=3x^{2}-2x+1$ 則 $ f(2m-1)=$",
+      "options": {
+        "A": "$6m^{2}-4m+2$",
+        "B": "$6m^{2}-4m+6$",
+        "C": "$12m^{2}-16m+2$",
+        "D": "$12m^{2}-16m+6$"
+      },
+      "answer": "D",
+      "explanation": "來源：DSE-2018 PII Q07。官方選擇題答案是 D。"
+    },
+    {
+      "id": 233,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "設 $ g(x)=x^{8}+ax^{7}+b $ 其中 $ a $ 及 $ b $ 是 常數s. 若 $ g(x)$ 可被整除，除數為 $ x-1$ 求餘數：當 $ g(x)$ 是 除以 $ x+1$",
+      "options": {
+        "A": "$0$",
+        "B": "$2a $",
+        "C": "$-2a $",
+        "D": "$-2a+2$"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2018 PII Q08。官方選擇題答案是 C。"
+    },
+    {
+      "id": 234,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "一筆 $ 港幣100000$ 以利率 $2\\",
+      "options": {
+        "A": "$ 港幣6000$",
+        "B": "$ 港幣6121$",
+        "C": "$ 港幣6176$",
+        "D": "$ 港幣6178$"
+      },
+      "answer": "D",
+      "explanation": "來源：DSE-2018 PII Q09。官方選擇題答案是 D。"
+    },
+    {
+      "id": 235,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "設 $ a $$ b $ 及 $ c $ be non-zero numbers. 若 $3a=4b $ 及 $ a:c=2:5$ 則 $\\dfrac{a+3b}{b+3c}=$",
+      "options": {
+        "A": "$\\dfrac{5}{3}$",
+        "B": "$\\dfrac{13}{33}$",
+        "C": "$\\dfrac{30}{53}$",
+        "D": "$\\dfrac{75}{38}$"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2018 PII Q10。官方選擇題答案是 B。"
+    },
+    {
+      "id": 236,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "若 $ w $ 正變於 the square root 的 $ u $ 及 反變於 the square 的 $ v $ 下列何者 must be 常數?",
+      "options": {
+        "A": "$ u^{4}vw^{2}$",
+        "B": "$ uv^{4}w^{2}$",
+        "C": "$\\dfrac{vw^{2}}{u^{4}}$",
+        "D": "$\\dfrac{v^{4}w^{2}}{u}$"
+      },
+      "answer": "D",
+      "explanation": "來源：DSE-2018 PII Q11。官方選擇題答案是 D。"
+    },
+    {
+      "id": 237,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "設 $ a_{n}$ be the $ n $ th term 的 a sequence. 若 $ a_{3}=21$$ a_{6}=89$ 及 $ a_{n+2}=a_{n}+a_{n+1}$ for any positive integer $ n $ 則 $ a_{1}=$",
+      "options": {
+        "A": "$8$",
+        "B": "$13$",
+        "C": "$34$",
+        "D": "$55$"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2018 PII Q12。官方選擇題答案是 A。"
+    },
+    {
+      "id": 238,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "不等式 $\\dfrac{1-2x}{3}\\ge x-3$ 或 $4x+9<1$ 的解是",
+      "options": {
+        "A": "$ x<-2$",
+        "B": "$ x>-2$",
+        "C": "$ x\\le 2$",
+        "D": "$ x\\ge 2$"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2018 PII Q13。官方選擇題答案是 C。"
+    },
+    {
+      "id": 239,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "圖中 $ ABCDEFGH $ 是 an octagon, 其中 all the measurements 是 準確至最接近 cm. 設 $ x $ cm $^{2}$ be the actual area 的 the octagon. 求 the range 的 values 的 $ x $（見附圖）",
+      "options": {
+        "A": "$13<x<23$",
+        "B": "$13<x<27$",
+        "C": "$17<x<23$",
+        "D": "$17<x<27$"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2018 PII Q14。官方選擇題答案是 B。"
+    },
+    {
+      "id": 240,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "圖中, the volume 的 the solid right triangular prism 是 （見附圖）",
+      "options": {
+        "A": "$544$ cm $^{3}$",
+        "B": "$600$ cm $^{3}$",
+        "C": "$660$ cm $^{3}$",
+        "D": "$720$ cm $^{3}$"
+      },
+      "answer": "D",
+      "explanation": "來源：DSE-2018 PII Q15。官方選擇題答案是 D。"
+    },
+    {
+      "id": 241,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "圖中 $ ABCD $ 是 a parallelogram $ E $ 是 a point lying on $ BC $ 使得 $ BE:EC=5:3$$ AE $ 及 $ BD $ intersect at the point $ F $ 若 the area 的 $\\triangle ABF $ 是 $120$ cm $^{2}$ 則 the area 的 the quadrilateral $ CDFE $ 是 （見附圖）",
+      "options": {
+        "A": "$237$ cm $^{2}$",
+        "B": "$307$ cm $^{2}$",
+        "C": "$312$ cm $^{2}$",
+        "D": "$429$ cm $^{2}$"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2018 PII Q16。官方選擇題答案是 A。"
+    },
+    {
+      "id": 242,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "圖中 $ O $ 是 the centre 的 the sector $ OABCD $$ AD $ 及 $ OC $ 是 垂直於 每件 other 及 intersect at the point $ E $$ F $ 是 a point lying on $ AD $ 使得 $ BF $ 是 垂直於 $ AD $ 若 $ AF=9$ cm $ DF=39$ cm 及 $ OE=18$ cm , 則 the area 的 the sector $ OBC $ 是 （見附圖）",
+      "options": {
+        "A": "$48\\pi $ cm $^{2}$",
+        "B": "$75\\pi $ cm $^{2}$",
+        "C": "$96\\pi $ cm $^{2}$",
+        "D": "$150\\pi $ cm $^{2}$"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2018 PII Q17。官方選擇題答案是 B。"
+    },
+    {
+      "id": 243,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "圖中 $ ABCD $ 是 a rhombus $ E $ 及 $ F $ 是 points lying on $ AB $ 及 $ AD $ 分別 使得 $ AE=AF $ 及 $\\angle ECF=42^{\\circ}$ 若 $\\angle BAD=110^{\\circ}$ 則 $\\angle BEC=$（見附圖）",
+      "options": {
+        "A": "$70^{\\circ}$",
+        "B": "$76^{\\circ}$",
+        "C": "$80^{\\circ}$",
+        "D": "$84^{\\circ}$"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2018 PII Q18。官方選擇題答案是 B。"
+    },
+    {
+      "id": 244,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "圖中 $ ABCDE $ 是 a regular pentagon $ AD $ 及 $ CE $ intersect at the point $ F $ 下列何者正確? （見附圖） I $ CD=CF $ II $\\angle ABF=\\angle CBF $ III $\\angle AFB+\\angle EAF=90^{\\circ}$",
+      "options": {
+        "A": "I 及 II 只有",
+        "B": "I 及 III 只有",
+        "C": "II 及 III 只有",
+        "D": "I, II 及 III"
+      },
+      "answer": "D",
+      "explanation": "來源：DSE-2018 PII Q19。官方選擇題答案是 D。"
+    },
+    {
+      "id": 245,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "圖中 $ ABCD $ 是 a square $ E $ 是 a point lying on $ AB $ produced 使得 $ BE=4$ cm $ BC $ 及 $ DE $ intersect at the point $ F $ 若 $ EF=5$ cm , 則 $ DF=$（見附圖）",
+      "options": {
+        "A": "$12$ cm",
+        "B": "$15$ cm",
+        "C": "$16$ cm",
+        "D": "$20$ cm"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2018 PII Q20。官方選擇題答案是 B。"
+    },
+    {
+      "id": 246,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "圖中 $ ABCD $ 是 a trapezium with $\\angle ABC=\\angle BAD=90^{\\circ}$$ E $ 及 $ F $ 是 points lying on $ AB $ 使得 $ E $ 及 $ F $ divide $ AB $ into three equal parts. 下列何者必定正確? （見附圖） I $ AF\\sin\\alpha=BE\\sin\\beta $ II $ CE\\cos\\alpha=DF\\cos\\beta $ III $ AD\\tan\\alpha=BC\\tan\\beta $",
+      "options": {
+        "A": "I 及 II 只有",
+        "B": "I 及 III 只有",
+        "C": "II 及 III 只有",
+        "D": "I, II 及 III"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2018 PII Q21。官方選擇題答案是 C。"
+    },
+    {
+      "id": 247,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "圖中 $ ABCD $ 是 a circle $ AD $ produced 及 $ BC $ produced meet at the point $ E $ 已知 $ BD=DE $$\\angle BAC=66^{\\circ}$ 及 $\\angle ABD=30^{\\circ}$ 求 $\\angle CED $（見附圖）",
+      "options": {
+        "A": "$20^{\\circ}$",
+        "B": "$28^{\\circ}$",
+        "C": "$36^{\\circ}$",
+        "D": "$42^{\\circ}$"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2018 PII Q22。官方選擇題答案是 B。"
+    },
+    {
+      "id": 248,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "The figure below consists 的 eight identical squares. The number 的 folds 的 旋轉對稱 的 the figure 是 （見附圖）",
+      "options": {
+        "A": "$2$",
+        "B": "$4$",
+        "C": "$6$",
+        "D": "$8$"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2018 PII Q23。官方選擇題答案是 B。"
+    },
+    {
+      "id": 249,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "The polar coordinates 的 the points $ C $$ D $ 及 $ E $ 是 $(16,127^{\\circ})$$(12,217^{\\circ})$ 及 $(5,307^{\\circ})$ 分別. 求 the perimeter 的 $\\triangle CDE $",
+      "options": {
+        "A": "$54$",
+        "B": "$78$",
+        "C": "$126$",
+        "D": "$130$"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2018 PII Q24。官方選擇題答案是 A。"
+    },
+    {
+      "id": 250,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "The equations 的 the 直線 $ L_{1}$ 及 $ L_{2}$ 是 $3x-y+7=0$ 及 $12x-4y-11=0$ 分別. 設 $ P $ be a moving point in the rectangular coordinate plane 使得 the perpendicular distance from $ P $ to $ L_{1}$ 是 equal to the perpendicular distance from $ P $ to $ L_{2}$ 求 the equation 的 the locus 的 $ P $",
+      "options": {
+        "A": "$8x-24y-17=0$",
+        "B": "$8x-24y+17=0$",
+        "C": "$24x-8y-17=0$",
+        "D": "$24x-8y+17=0$"
+      },
+      "answer": "D",
+      "explanation": "來源：DSE-2018 PII Q25。官方選擇題答案是 D。"
+    },
+    {
+      "id": 251,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "The equation 的 the 直線 $ L_{1}$ 是 $4x+3y-36=0$ The 直線 $ L_{2}$ 是 垂直於 $ L_{1}$ 及 intersects $ L_{1}$ at a point lying on the $ y $-axis. 求 the area 的 the region bounded by $ L_{1}$$ L_{2}$ 及 the $ x $-axis",
+      "options": {
+        "A": "$96$",
+        "B": "$108$",
+        "C": "$150$",
+        "D": "$192$"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2018 PII Q26。官方選擇題答案是 C。"
+    },
+    {
+      "id": 252,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "The equation 的 the circle $ C $ 是 $5x^{2}+5y^{2}-30x+10y+6=0$ 下列何者正確?",
+      "options": {
+        "A": "The origin lies inside $ C $",
+        "B": "$ C $ lies in the second quadrant",
+        "C": "The circumference 的 $ C $ 是 less than $20$",
+        "D": "坐標 the centre 的 $ C $ 是 $(15,-5)$"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2018 PII Q27。官方選擇題答案是 C。"
+    },
+    {
+      "id": 253,
+      "section": "統計與概率",
+      "stage": 3,
+      "question": "Two numbers 是 randomly drawn at the same time from seven cards numbered $1$$1$$1$$2$$2$$3$ 及 $4$ 分別. 求 the probability that the sum 的 the numbers drawn 是 $5$",
+      "options": {
+        "A": "$\\dfrac{5}{21}$",
+        "B": "$\\dfrac{5}{42}$",
+        "C": "$\\dfrac{5}{49}$",
+        "D": "$\\dfrac{10}{49}$"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2018 PII Q28。官方選擇題答案是 A。"
+    },
+    {
+      "id": 254,
+      "section": "統計與概率",
+      "stage": 3,
+      "question": "The mean 的 the numbers 的 pages 的 $10$ magazines 是 $132$ 若 the mean 的 the numbers 的 pages 的 $6$ 的 these $10$ magazines 是 $108$ 則 the mean 的 the numbers 的 pages 的 the remaining $4$ magazines 是",
+      "options": {
+        "A": "$148$",
+        "B": "$156$",
+        "C": "$168$",
+        "D": "$176$"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2018 PII Q29。官方選擇題答案是 C。"
+    },
+    {
+      "id": 255,
+      "section": "統計與概率",
+      "stage": 3,
+      "question": "The 幹葉圖 below shows the distribution 的 the numbers 的 books read by $20$ students in a year. （見表） 若 the inter-quartile range 的 the above distribution 是 at most $25$ 下列何者必定正確? I $5\\le a\\le 9$ II $0\\le b\\le 4$ III $1\\le a-b\\le 6$",
+      "options": {
+        "A": "I 及 II 只有",
+        "B": "I 及 III 只有",
+        "C": "II 及 III 只有",
+        "D": "I, II 及 III"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2018 PII Q30。官方選擇題答案是 A。"
+    },
+    {
+      "id": 256,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "設 $ f(x)$ be a quadratic function. The figure below may represent the graph 的 $ y=f(x)$ 及 （見附圖）",
+      "options": {
+        "A": "the graph 的 $ y=-3f(x)$",
+        "B": "the graph 的 $ y=f(-3x)$",
+        "C": "the graph 的 $ y=-f(x+4)$",
+        "D": "the graph 的 $ y=f(-x+11)$"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2018 PII Q31。官方選擇題答案是 C。"
+    },
+    {
+      "id": 257,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "圖所示為 the graph 的 $ y=\\log_{a}x $ 及 the graph 的 $ y=\\log_{b}x $ on the same rectangular coordinate system, 其中 $ a $ 及 $ b $ 是 positive 常數s. 若 a vertical line cuts the graph 的 $ y=\\log_{a}x $ the graph 的 $ y=\\log_{b}x $ 及 the $ x $-axis at the points $ A $$ B $ 及 $ C $ 分別, 下列何者 是/是 true? （見附圖） I $ a>1$ II $ a>b $ III $\\dfrac{AB}{BC}=\\log_{a}\\dfrac{b}{a}$",
+      "options": {
+        "A": "I 只有",
+        "B": "II 只有",
+        "C": "I 及 III 只有",
+        "D": "II 及 III 只有"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2018 PII Q32。官方選擇題答案是 C。"
+    },
+    {
+      "id": 258,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "圖中, the 直線 $ L $ shows the relation between $\\log_{4}x $ 及 $\\log_{4}y $ 已知 $ L $ passes through the points $(1,2)$ 及 $(9,6)$ 若 $ y=kx^{a}$ 則 $ k=$（見附圖）",
+      "options": {
+        "A": "$\\dfrac{1}{2}$",
+        "B": "$\\dfrac{3}{2}$",
+        "C": "$2$",
+        "D": "$8$"
+      },
+      "answer": "D",
+      "explanation": "來源：DSE-2018 PII Q33。官方選擇題答案是 D。"
+    },
+    {
+      "id": 259,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "Consider the following system 的 inequalities: \\[ \\begin{cases} x-21\\le 0 x-y-35\\le 0 x+5y-91\\le 0 3x+2y\\ge 0 \\end{cases} \\] 設 $ D $ be the region which represents the above system 的 inequalities. 若 $(x,y)$ 是 a point lying in $ D $ 則 the least value 的 $5x+6y+234$ 是",
+      "options": {
+        "A": "$45$",
+        "B": "$150$",
+        "C": "$178$",
+        "D": "$423$"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2018 PII Q34。官方選擇題答案是 C。"
+    },
+    {
+      "id": 260,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "若 the sum 的 the first $ n $ terms 的 a sequence 是 $6n^{2}-n $ 下列何者 是/是 true? I $22$ 是 a term 的 the sequence. II. The $1$ st term 的 the sequence 是 $5$ III. The sequence 是 a 等比數列",
+      "options": {
+        "A": "I 只有",
+        "B": "II 只有",
+        "C": "I 及 III 只有",
+        "D": "II 及 III 只有"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2018 PII Q35。官方選擇題答案是 B。"
+    },
+    {
+      "id": 261,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "若 $ m\\neq n $ 及 $2m^{2}+5m=2n^{2}+5n=14$ 則 $(m+2)(n+2)=$",
+      "options": {
+        "A": "$-8$",
+        "B": "$2$",
+        "C": "$6$",
+        "D": "$16$"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2018 PII Q36。官方選擇題答案是 A。"
+    },
+    {
+      "id": 262,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "The real part 的 $\\dfrac{2i^{12}+3i^{13}+4i^{14}+5i^{15}+6i^{16}}{1-i}$ 是",
+      "options": {
+        "A": "$-3$",
+        "B": "$-1$",
+        "C": "$1$",
+        "D": "$3$"
+      },
+      "answer": "D",
+      "explanation": "來源：DSE-2018 PII Q37。官方選擇題答案是 D。"
+    },
+    {
+      "id": 263,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "For $0^{\\circ}\\le x<360^{\\circ}$ how many roots does the equation $6\\cos^{2}x=\\cos x+5$ have?",
+      "options": {
+        "A": "$2$",
+        "B": "$3$",
+        "C": "$4$",
+        "D": "$5$"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2018 PII Q38。官方選擇題答案是 B。"
+    },
+    {
+      "id": 264,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "圖中 $ TA $ 是 the tangent to the circle $ ABCD $ at the point $ A $$ CD $ produced 及 $ TA $ produced meet at the point $ E $ 已知 $ AB=CD $$\\angle BAT=24^{\\circ}$ 及 $\\angle AED=72^{\\circ}$ 求 $\\angle ABC $（見附圖）",
+      "options": {
+        "A": "$60^{\\circ}$",
+        "B": "$66^{\\circ}$",
+        "C": "$72^{\\circ}$",
+        "D": "$78^{\\circ}$"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2018 PII Q39。官方選擇題答案是 B。"
+    },
+    {
+      "id": 265,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "已知 $ a $ 是 a positive 常數. The 直線 $2x+5y=a $ cuts the $ x $-axis 及 the $ y $-axis at the points $ P $ 及 $ Q $ 分別. 設 $ R $ be a point lying on the $ y $-axis 使得 the $ x $-coordinate 的 the orthocentre 的 $\\triangle PQR $ 是 $10$ 求 the $ y $-coordinate 的 $ R $",
+      "options": {
+        "A": "$-25$",
+        "B": "$-4$",
+        "C": "$4$",
+        "D": "$25$"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2018 PII Q40。官方選擇題答案是 A。"
+    },
+    {
+      "id": 266,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "圖中 $ ABCDEFGH $ 是 a rectangular block. 設 $ X $ be a point lying on $ DE $ 使得 $ DX=9$ cm 及 $ EX=4$ cm . Denote the angle between $ BX $ 及 the plane $ ABGF $ by $\\theta $ 求 $\\cos\\theta $（見附圖）",
+      "options": {
+        "A": "$\\dfrac{3}{5}$",
+        "B": "$\\dfrac{4}{5}$",
+        "C": "$\\dfrac{8}{17}$",
+        "D": "$\\dfrac{15}{17}$"
+      },
+      "answer": "D",
+      "explanation": "來源：DSE-2018 PII Q41。官方選擇題答案是 D。"
+    },
+    {
+      "id": 267,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "In a class, there 是 $14$ boys 及 $15$ girls. 若 $3$ students 的 the same gender 是 selected from the class to form a team, how many different teams can be formed?",
+      "options": {
+        "A": "$819$",
+        "B": "$3 654$",
+        "C": "$4 914$",
+        "D": "$165 620$"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2018 PII Q42。官方選擇題答案是 A。"
+    },
+    {
+      "id": 268,
+      "section": "統計與概率",
+      "stage": 3,
+      "question": "John 及 Mary take turns to throw a fair die until one 的 them gets a number `$1$' 或 `$6$' . John throws the die first. 求 the probability that John gets a number `$6$'",
+      "options": {
+        "A": "$\\dfrac{1}{2}$",
+        "B": "$\\dfrac{1}{6}$",
+        "C": "$\\dfrac{3}{10}$",
+        "D": "$\\dfrac{7}{10}$"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2018 PII Q43。官方選擇題答案是 C。"
+    },
+    {
+      "id": 269,
+      "section": "統計與概率",
+      "stage": 3,
+      "question": "In a test, the mean 的 the test scores 是 $68$ marks. Peter gets $46$ marks in the test 及 his standard score 是 $-2.2$ 若 Susan gets $52$ marks in the test, 則 her standard score 是",
+      "options": {
+        "A": "$-2.5$",
+        "B": "$-1.6$",
+        "C": "$-0.6$",
+        "D": "$1.6$"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2018 PII Q44。官方選擇題答案是 B。"
+    },
+    {
+      "id": 270,
+      "section": "統計與概率",
+      "stage": 3,
+      "question": "There 是 $49$ terms in an 等差數列. 若 the variance 的 the first $7$ terms 的 the sequence 是 $9$ 則 the variance 的 the last $7$ terms 的 the sequence 是",
+      "options": {
+        "A": "$9$",
+        "B": "$18$",
+        "C": "$49$",
+        "D": "$81$"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2018 PII Q45。官方選擇題答案是 A。"
+    },
+    {
+      "id": 271,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "$(x+3y)^{2}-(x-3y)^{2}=$",
+      "options": {
+        "A": "$2x^{2}$",
+        "B": "$6xy $",
+        "C": "$12xy $",
+        "D": "$2x^{2}+18y^{2}$"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2024 PII Q01。官方選擇題答案是 C。"
+    },
+    {
+      "id": 272,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "$\\dfrac{(2a)^{3}}{(4a^{-5})^{-1}}=$",
+      "options": {
+        "A": "$2a^{8}$",
+        "B": "$32a^{8}$",
+        "C": "$\\dfrac{2}{a^{2}}$",
+        "D": "$\\dfrac{32}{a^{2}}$"
+      },
+      "answer": "D",
+      "explanation": "來源：DSE-2024 PII Q02。官方選擇題答案是 D。"
+    },
+    {
+      "id": 273,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "若 $ k=\\dfrac{5}{2m}+n $ 則 $ m=$",
+      "options": {
+        "A": "$\\dfrac{5}{2(k-n)}$",
+        "B": "$\\dfrac{5}{2(n-k)}$",
+        "C": "$\\dfrac{2(k-n)}{5}$",
+        "D": "$\\dfrac{2(n-k)}{5}$"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2024 PII Q03。官方選擇題答案是 A。"
+    },
+    {
+      "id": 274,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "$\\sqrt{333}=$",
+      "options": {
+        "A": "18 (準確至最接近 integer)",
+        "B": "18.24 (準確至 2 位小數)",
+        "C": "18.248 (準確至 3 位有效數字)",
+        "D": "18.2482 (準確至 4 位小數)"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2024 PII Q04。官方選擇題答案是 A。"
+    },
+    {
+      "id": 275,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "The price 的 2 apples 及 3 lemons 是 港幣38. 若 the price 的 3 apples 及 2 lemons 是 港幣47, 則 the price 的 4 apples 及 7 lemons 是",
+      "options": {
+        "A": "港幣78",
+        "B": "港幣80",
+        "C": "港幣82",
+        "D": "港幣84"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2024 PII Q05。官方選擇題答案是 B。"
+    },
+    {
+      "id": 276,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "若 $ a $$ b $ 及 $ c $ 是 non-zero 常數s 使得 $4x^{2}+2ax+3a=x(4x+b)+2c $ 則 $ a:b:c=$",
+      "options": {
+        "A": "$2:4:3$",
+        "B": "$3:4:2$",
+        "C": "$4:6:3$",
+        "D": "$6:4:3$"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2024 PII Q06。官方選擇題答案是 A。"
+    },
+    {
+      "id": 277,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "設 $ m $ 為常數，解 the equation $ x^{2}-3x=(m-1)^{2}-3(m-1)$。",
+      "options": {
+        "A": "$ x=m-1$ 或 $ x=m-4$",
+        "B": "$ x=m-1$ 或 $ x=4-m $",
+        "C": "$ x=1-m $ 或 $ x=m-4$",
+        "D": "$ x=1-m $ 或 $ x=4-m $"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2024 PII Q07。官方選擇題答案是 B。"
+    },
+    {
+      "id": 278,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "設 $ g(x)=(x+1)(x+a)$ 其中 $ a $ 為常數. 若 $ g(1)=g(2)$ 則 $ g(a)=$",
+      "options": {
+        "A": "$-4$",
+        "B": "$0$",
+        "C": "$12$",
+        "D": "$24$"
+      },
+      "answer": "D",
+      "explanation": "來源：DSE-2024 PII Q08。官方選擇題答案是 D。"
+    },
+    {
+      "id": 279,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "設 $ f(x)=x^{3}+kx^{2}+5x+10$ 其中 $ k $ 為常數. 若 $ f(x)$ 可被整除，除數為 $ x+k $ 求餘數：當 $ f(x)$ 是 除以 $ x+1$",
+      "options": {
+        "A": "$-2$",
+        "B": "$2$",
+        "C": "$6$",
+        "D": "$18$"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2024 PII Q09。官方選擇題答案是 C。"
+    },
+    {
+      "id": 280,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "不等式 $\\dfrac{1-x}{2}\\ge 4$ 或 $7+5x\\le -3$ 的解是",
+      "options": {
+        "A": "$ x\\le -7$",
+        "B": "$ x\\le -2$",
+        "C": "$-7\\le x\\le -2$",
+        "D": "$ x\\le -7$ 或 $ x\\ge -2$"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2024 PII Q10。官方選擇題答案是 B。"
+    },
+    {
+      "id": 281,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "In a school, $40\\",
+      "options": {
+        "A": "$20$",
+        "B": "$45$",
+        "C": "$55$",
+        "D": "$80$"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2024 PII Q11。官方選擇題答案是 C。"
+    },
+    {
+      "id": 282,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "A car travels at an average speed 的 $60 km/h $ for 18 minutes 及 則 the car travels at an average speed 的 $40 km/h $ for 27 minutes. The average speed 的 the car for the whole journey 是",
+      "options": {
+        "A": "$48 km/h $",
+        "B": "$50 km/h $",
+        "C": "$52 km/h $",
+        "D": "$54 km/h $"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2024 PII Q12。官方選擇題答案是 A。"
+    },
+    {
+      "id": 283,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "已知 $ z $ 正變於 the square 的 $ x $ 及 反變於 $ y $ 若 $ x $ 是 increased by $20\\",
+      "options": {
+        "A": "是 increased by $20\\",
+        "B": "是 decreased by $20\\",
+        "C": "是 increased by $80\\",
+        "D": "是 decreased by $80\\"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2024 PII Q13。官方選擇題答案是 C。"
+    },
+    {
+      "id": 284,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "下列何者 statements about the graph 的 $ y=2(6-x)^{2}-7$ 是 true?",
+      "options": {
+        "A": "The graph opens upwards",
+        "B": "The graph does 不 cut the $ x $-axis",
+        "C": "The $ y $-intercept 的 the graph 是 $-7$",
+        "D": "The graph passes through the point $(-6,-7)$"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2024 PII Q14。官方選擇題答案是 A。"
+    },
+    {
+      "id": 285,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "若 the arc length 及 the area 的 a sector 是 $8\\pi cm $ 及 $80\\pi cm^{2}$ 分別, 則 the angle 的 the sector 是",
+      "options": {
+        "A": "$36^{\\circ}$",
+        "B": "$45^{\\circ}$",
+        "C": "$60^{\\circ}$",
+        "D": "$72^{\\circ}$"
+      },
+      "answer": "D",
+      "explanation": "來源：DSE-2024 PII Q15。官方選擇題答案是 D。"
+    },
+    {
+      "id": 286,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "The ratio 的 the height 的 a right circular cylinder to the height 的 a right circular cone 是 $32:15$ while the ratio 的 the volume 的 the circular cylinder to the volume 的 the circular cone 是 $10:9$ 若 the base radius 的 the circular cylinder 是 $25 cm $ 則 the base radius 的 the circular cone 是",
+      "options": {
+        "A": "$20 cm $",
+        "B": "$24 cm $",
+        "C": "$48 cm $",
+        "D": "$60 cm $"
+      },
+      "answer": "D",
+      "explanation": "來源：DSE-2024 PII Q16。官方選擇題答案是 D。"
+    },
+    {
+      "id": 287,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "圖中 $ ABCD $ 是 a square. 設 $ M $ be the mid-point 的 $ BC $$ E $ 是 a point lying on $ AD $ 使得 $ AE:ED=3:1$$ F $ 是 a point lying on $ BC $ produced 使得 $ EF// AM $$ CD $ 及 $ EF $ intersect at the point $ G $ while $ AM $ 及 $ BG $ intersect at the point $ H $ 若 the area 的 $\\triangle BMH $ 是 $4 cm^{2}$ 則 the area 的 the trapezium $ AEGH $ 是 （見附圖）",
+      "options": {
+        "A": "$12 cm^{2}$",
+        "B": "$33 cm^{2}$",
+        "C": "$39 cm^{2}$",
+        "D": "$45 cm^{2}$"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2024 PII Q17。官方選擇題答案是 C。"
+    },
+    {
+      "id": 288,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "圖中 $ ABC $ 是 a 直線. 已知 $ AD=37 cm $$ BC=5 cm $$ BD=12 cm $$ CD=13 cm $ 及 $ CE=9 cm $ 若 $\\angle ACE=90^{\\circ}$ 求 the perimeter 的 the quadrilateral $ ADCE $（見附圖）",
+      "options": {
+        "A": "$76 cm $",
+        "B": "$90 cm $",
+        "C": "$100 cm $",
+        "D": "$180 cm $"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2024 PII Q18。官方選擇題答案是 C。"
+    },
+    {
+      "id": 289,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "According to the figure, 下列何者必定正確? （見附圖）",
+      "options": {
+        "A": "$ p+q-r=90^{\\circ}$",
+        "B": "$ p-r+s=180^{\\circ}$",
+        "C": "$ p+q-r+s=270^{\\circ}$",
+        "D": "$ p+q+r-s=540^{\\circ}$"
+      },
+      "answer": "D",
+      "explanation": "來源：DSE-2024 PII Q19。官方選擇題答案是 D。"
+    },
+    {
+      "id": 290,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "若 the sum 的 the 內角s 的 a regular polygon 是 $900^{\\circ}$ 下列何者 是/是 true? I. The number 的 diagonals 的 the polygon 是 7. II. The number 的 folds 的 旋轉對稱 的 the polygon 是 7. III. The number 的 axes 的 反射對稱 的 the polygon 是 7",
+      "options": {
+        "A": "I 只有",
+        "B": "II 只有",
+        "C": "I 及 III 只有",
+        "D": "II 及 III 只有"
+      },
+      "answer": "D",
+      "explanation": "來源：DSE-2024 PII Q20。官方選擇題答案是 D。"
+    },
+    {
+      "id": 291,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "圖中 $ ABCD $ 是 a rhombus. Denote the point 的 intersection 的 $ AC $ 及 $ BD $ by $ E $ 設 $ F $ be a point 使得 $ BH// EF $ 及 $ CFHG $ 是 a rectangle, 其中 $ G $ 及 $ H $ 是 points lying on $ AC $ produced 及 $ BC $ produced 分別. Denote the point 的 intersection 的 $ CD $ 及 $ EF $ by $ I $ 下列何者必定正確? I $ CI=FI $ II $\\angle ABE=\\angle GCH $ III $\\triangle ADE\\cong \\triangle HCF $（見附圖）",
+      "options": {
+        "A": "I 及 II 只有",
+        "B": "I 及 III 只有",
+        "C": "II 及 III 只有",
+        "D": "I, II 及 III"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2024 PII Q21。官方選擇題答案是 B。"
+    },
+    {
+      "id": 292,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "圖中 $ ABCD $ 是 a circle $ AC $ 及 $ BE $ 是 diameters 的 the circle. 設 $ P $ be the point 的 intersection 的 $ AC $ 及 $ BD $ 若 $\\angle ABE=46^{\\circ}$ 及 $\\angle DBE=16^{\\circ}$ 則 $\\angle APD=$（見附圖）",
+      "options": {
+        "A": "$104^{\\circ}$",
+        "B": "$108^{\\circ}$",
+        "C": "$120^{\\circ}$",
+        "D": "$135^{\\circ}$"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2024 PII Q22。官方選擇題答案是 B。"
+    },
+    {
+      "id": 293,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "圖中 $ ABC $ 是 a 直線 $\\dfrac{BC}{AD}=$（見附圖）",
+      "options": {
+        "A": "$\\dfrac{\\sin\\theta}{\\tan\\phi}$",
+        "B": "$\\dfrac{\\tan\\phi}{\\sin\\theta}$",
+        "C": "$\\dfrac{\\cos\\theta}{\\tan\\phi}$",
+        "D": "$\\dfrac{\\tan\\phi}{\\cos\\theta}$"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2024 PII Q23。官方選擇題答案是 A。"
+    },
+    {
+      "id": 294,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "坐標 the point $ U $ 是 $(-3,-8)$$ U $ 是 rotated anticlockwise about the origin through $90^{\\circ}$ to the point $ V $$ V $ 是 則 reflected with respect to the 直線 $ x=2$ to the point $ W $ 求 the $ x $-coordinate 的 $ W $",
+      "options": {
+        "A": "$-4$",
+        "B": "$-3$",
+        "C": "$7$",
+        "D": "$12$"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2024 PII Q24。官方選擇題答案是 A。"
+    },
+    {
+      "id": 295,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "點的坐標 $ A $ 及 $ B $ 是 $(-3,1)$ 及 $(-7,-5)$ 分別. 若 $ P $ 是 a point lying on the 直線 $ x-y+13=0$ 使得 $ AP=PB $ 則 the $ y $-coordinate 的 $ P $ 是",
+      "options": {
+        "A": "$-11$",
+        "B": "$-2$",
+        "C": "$2$",
+        "D": "$11$"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2024 PII Q25。官方選擇題答案是 C。"
+    },
+    {
+      "id": 296,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "求 the 常數 $ k $ 使得 the 直線 $6x-8y=7k $ 及 $ kx+12y=5$ do 不 intersect with 每件 other",
+      "options": {
+        "A": "$-16$",
+        "B": "$-9$",
+        "C": "$9$",
+        "D": "$16$"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2024 PII Q26。官方選擇題答案是 B。"
+    },
+    {
+      "id": 297,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "Denote the circle $3x^{2}+3y^{2}-6x+12y-4=0$ by $ C $ 下列何者正確? I. The origin lies inside $ C $ II. The circumference 的 $ C $ 是 less than $16$ III. The perpendicular distance from the centre 的 $ C $ to the $ x $-axis 是 $2$",
+      "options": {
+        "A": "I 及 II 只有",
+        "B": "I 及 III 只有",
+        "C": "II 及 III 只有",
+        "D": "I, II 及 III"
+      },
+      "answer": "D",
+      "explanation": "來源：DSE-2024 PII Q27。官方選擇題答案是 D。"
+    },
+    {
+      "id": 298,
+      "section": "統計與概率",
+      "stage": 3,
+      "question": "Two numbers 是 randomly drawn at the same time from six cards numbered 1, 2, 3, 4, 5 及 6 分別. 求 the probability that the product 的 the numbers drawn 是 不 less than 12",
+      "options": {
+        "A": "$\\dfrac{1}{3}$",
+        "B": "$\\dfrac{2}{3}$",
+        "C": "$\\dfrac{7}{15}$",
+        "D": "$\\dfrac{8}{15}$"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2024 PII Q28。官方選擇題答案是 C。"
+    },
+    {
+      "id": 299,
+      "section": "統計與概率",
+      "stage": 3,
+      "question": "The 箱形圖 below shows the distribution 的 the numbers 的 tokens got by a group 的 children in a game. 若 the range 的 the distribution 是 the triple 的 its inter-quartile range, 求 $ m $（見附圖）",
+      "options": {
+        "A": "$248$",
+        "B": "$275$",
+        "C": "$336$",
+        "D": "$360$"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2024 PII Q29。官方選擇題答案是 B。"
+    },
+    {
+      "id": 300,
+      "section": "統計與概率",
+      "stage": 3,
+      "question": "Consider the following positive integers:$5 5 5 6 9 9 11 13 m n $ 設 $ p $$ q $ 及 $ r $ be the 標準差, the mode 及 the median 的 the above positive integers 分別. 若 the mean 的 the above positive integers 是 7, 下列何者必定正確? I $ p>3$ II $ q=5$ III $ r<7$",
+      "options": {
+        "A": "I 及 II 只有",
+        "B": "I 及 III 只有",
+        "C": "II 及 III 只有",
+        "D": "I, II 及 III"
+      },
+      "answer": "D",
+      "explanation": "來源：DSE-2024 PII Q30。官方選擇題答案是 D。"
+    },
+    {
+      "id": 301,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "The H.C.F. 的 $ u^{2}v^{3}w $$ u^{3}vw^{2}$ 及 $ u^{2}v^{3}w^{4}$ 是",
+      "options": {
+        "A": "$ uvw $",
+        "B": "$ u^{2}vw $",
+        "C": "$ u^{2}v^{3}w^{4}$",
+        "D": "$ u^{3}v^{3}w^{4}$"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2024 PII Q31。官方選擇題答案是 B。"
+    },
+    {
+      "id": 302,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "$ AF000000000BC_{16}=$",
+      "options": {
+        "A": "$175\\times 16^{11}+188$",
+        "B": "$192\\times 16^{11}+205$",
+        "C": "$175\\times 16^{12}+188$",
+        "D": "$192\\times 16^{12}+205$"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2024 PII Q32。官方選擇題答案是 A。"
+    },
+    {
+      "id": 303,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "若 $ x=\\log_{2} y-2$ 及 $(\\log_{2} y)^{2}=5\\log_{2} y+x-7$ 則 $ y=$",
+      "options": {
+        "A": "$1$",
+        "B": "$8$",
+        "C": "$1$ 或 $3$",
+        "D": "$3$ 或 $8$"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2024 PII Q33。官方選擇題答案是 B。"
+    },
+    {
+      "id": 304,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "The graph 圖中 shows the linear relation between $ y^{3}$ 及 $\\sqrt{x}$ 若 $ x=36$ 則 $ y=$（見附圖）",
+      "options": {
+        "A": "$-64$",
+        "B": "$-16$",
+        "C": "$-8$",
+        "D": "$-4$"
+      },
+      "answer": "D",
+      "explanation": "來源：DSE-2024 PII Q34。官方選擇題答案是 D。"
+    },
+    {
+      "id": 305,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "設 $ z=(a-5)i+\\dfrac{(a+2)i}{2+i}$ 若 $ a $ 及 $ z $ 是 real numbers, 則 $ a-z=$",
+      "options": {
+        "A": "$2$",
+        "B": "$3$",
+        "C": "$4$",
+        "D": "$5$"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2024 PII Q35。官方選擇題答案是 A。"
+    },
+    {
+      "id": 306,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "The sum 的 the first $ n $ terms 的 a sequence 是 $ n(2n+3)$ 下列何者正確? I. 14 是 a term 的 the sequence. II. The $ n $ th term 的 the sequence 是 $4n+1$ III. The sequence 是 an 等差數列",
+      "options": {
+        "A": "I 及 II 只有",
+        "B": "I 及 III 只有",
+        "C": "II 及 III 只有",
+        "D": "I, II 及 III"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2024 PII Q36。官方選擇題答案是 C。"
+    },
+    {
+      "id": 307,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "Consider the following system 的 inequalities: \\[ \\begin{cases} x-2y\\le 1 x+4y\\le 13 2x-y\\ge -1 \\end{cases} \\] 設 $ R $ be the region which represents the above system 的 inequalities. 求 the 常數 $ c $ 使得 the least value 的 $5x-2y+c $ 是 22, 其中 $(x,y)$ 是 a point lying in $ R $",
+      "options": {
+        "A": "$1$",
+        "B": "$23$",
+        "C": "$25$",
+        "D": "$29$"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2024 PII Q37。官方選擇題答案是 C。"
+    },
+    {
+      "id": 308,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "圖中 $ TA $ 是 the tangent to the circle $ ABCDE $ at the point $ A $$ BC $ produced 及 $ ED $ produced meet at the point $ P $ 若 $\\angle ACB=43^{\\circ}$$\\angle DAT=55^{\\circ}$ 及 $\\angle CPD=29^{\\circ}$ 則 $\\angle CBE=$（見附圖）",
+      "options": {
+        "A": "$64^{\\circ}$",
+        "B": "$69^{\\circ}$",
+        "C": "$72^{\\circ}$",
+        "D": "$78^{\\circ}$"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2024 PII Q38。官方選擇題答案是 B。"
+    },
+    {
+      "id": 309,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "For $0^{\\circ}<\\theta\\le 360^{\\circ}$ how many roots does the equation $4\\cos^{2}\\theta-3\\cos\\theta-1=0$ have?",
+      "options": {
+        "A": "$3$",
+        "B": "$4$",
+        "C": "$5$",
+        "D": "$6$"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2024 PII Q39。官方選擇題答案是 A。"
+    },
+    {
+      "id": 310,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "圖中, the base $ PQR $ 的 the tetrahedron $ PQRS $ lies on the horizontal ground. 已知 $ Q $ 是 vertically below $ S $ 若 $\\angle PQR=90^{\\circ}$$\\angle QPS=30^{\\circ}$ 及 $\\angle QRS=45^{\\circ}$ 則 $\\cos\\angle PRS=$（見附圖）",
+      "options": {
+        "A": "$\\dfrac{1}{2}$",
+        "B": "$\\dfrac{3}{4}$",
+        "C": "$\\dfrac{\\sqrt{2}}{4}$",
+        "D": "$\\dfrac{\\sqrt{3}}{6}$"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2024 PII Q40。官方選擇題答案是 C。"
+    },
+    {
+      "id": 311,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "設 $ G $$ H $$ I $ 及 $ J $ be the centroid, the orthocentre, the in-centre 及 the circumcentre 的 $\\triangle PQR $ 分別. 若 $\\angle PQR=\\angle PRQ=22^{\\circ}$ 下列何者正確? I $ G $ lies inside $\\triangle PQR $ II $ H $ lies outside $\\triangle PQR $ III $ I $$ J $ 及 $ Q $ 是 collinear",
+      "options": {
+        "A": "I 及 II 只有",
+        "B": "I 及 III 只有",
+        "C": "II 及 III 只有",
+        "D": "I, II 及 III"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2024 PII Q41。官方選擇題答案是 A。"
+    },
+    {
+      "id": 312,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "A queue 是 formed by 2 managers 及 7 officers. 若 no managers 是 next to 每件 other, how many different queues can be formed?",
+      "options": {
+        "A": "$80 640$",
+        "B": "$141 120$",
+        "C": "$282 240$",
+        "D": "$362 880$"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2024 PII Q42。官方選擇題答案是 C。"
+    },
+    {
+      "id": 313,
+      "section": "統計與概率",
+      "stage": 3,
+      "question": "There 是 three questions in a test. The probabilities that a student answers the first question correctly, the second question correctly 及 the third question correctly 是 $0.6$$0.7$ 及 $0.8$ 分別. 求 the probability that the student answers at least 1 question correctly in this test",
+      "options": {
+        "A": "$0.024$",
+        "B": "$0.188$",
+        "C": "$0.812$",
+        "D": "$0.976$"
+      },
+      "answer": "D",
+      "explanation": "來源：DSE-2024 PII Q43。官方選擇題答案是 D。"
+    },
+    {
+      "id": 314,
+      "section": "統計與概率",
+      "stage": 3,
+      "question": "In an examination, the scores (in marks) 的 the candidates 是 as follows:$39 10 13 16 17 19 25 26 28 30 30 32$ 下列何者 是/是 true? I. The median 的 the examination scores 的 the candidates 是 22 marks. II. The standard score 的 每件 candidate in the examination 是 lower than 2. III. The 標準差 的 the examination scores 的 the candidates exceeds 8 marks",
+      "options": {
+        "A": "I 只有",
+        "B": "II 只有",
+        "C": "I 及 III 只有",
+        "D": "II 及 III 只有"
+      },
+      "answer": "D",
+      "explanation": "來源：DSE-2024 PII Q44。官方選擇題答案是 D。"
+    },
+    {
+      "id": 315,
+      "section": "統計與概率",
+      "stage": 3,
+      "question": "若 the variance 的 the seven numbers $ x_{1}$$ x_{2}$$ x_{3}$$ x_{4}$$ x_{5}$$ x_{6}$ 及 $ x_{7}$ 是 16, 則 the 標準差 的 the seven numbers $9x_{1}-5$$9x_{2}-5$$9x_{3}-5$$9x_{4}-5$$9x_{5}-5$$9x_{6}-5$ 及 $9x_{7}-5$ 是",
+      "options": {
+        "A": "$31$",
+        "B": "$36$",
+        "C": "$139$",
+        "D": "$144$"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2024 PII Q45。官方選擇題答案是 B。"
+    },
+    {
+      "id": 316,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "若 $\\dfrac{a+5b}{7a+2b}=\\dfrac{1}{b+3}$ 則 $ a=$",
+      "options": {
+        "A": "$\\dfrac{4-b}{5b^{2}+13b}$",
+        "B": "$\\dfrac{4+b}{5b^{2}+13b}$",
+        "C": "$\\dfrac{5b^{2}+13b}{4-b}$",
+        "D": "$\\dfrac{5b^{2}+13b}{4+b}$"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2023 PII Q01。官方選擇題答案是 C。"
+    },
+    {
+      "id": 317,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "$\\dfrac{2}{5-4x}-\\dfrac{1}{5+4x}=$",
+      "options": {
+        "A": "$\\dfrac{5+4x}{25-16x^{2}}$",
+        "B": "$\\dfrac{5-4x}{25-16x^{2}}$",
+        "C": "$\\dfrac{5+12x}{25-16x^{2}}$",
+        "D": "$\\dfrac{5-12x}{25-16x^{2}}$"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2023 PII Q02。官方選擇題答案是 C。"
+    },
+    {
+      "id": 318,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "$4^{n+2}3^{2n+4}=$",
+      "options": {
+        "A": "$6^{2n+4}$",
+        "B": "$6^{4n+8}$",
+        "C": "$12^{2n+4}$",
+        "D": "$12^{3n+6}$"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2023 PII Q03。官方選擇題答案是 A。"
+    },
+    {
+      "id": 319,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "$2x^{2}+xy-y^{2}+4x+4y=$",
+      "options": {
+        "A": "$(x+y)(2x+y-4)$",
+        "B": "$(x+y)(2x-y+4)$",
+        "C": "$(x-y)(2x+y-4)$",
+        "D": "$(x-y)(2x-y+4)$"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2023 PII Q04。官方選擇題答案是 B。"
+    },
+    {
+      "id": 320,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "若 $ c $ 及 $ d $ 是 常數s 使得 $(x+2)(x+c)+12=x(x+d)+6c(x+1)$ 則 $ d=$",
+      "options": {
+        "A": "$-13$",
+        "B": "$-3$",
+        "C": "$3$",
+        "D": "$17$"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2023 PII Q05。官方選擇題答案是 A。"
+    },
+    {
+      "id": 321,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "不等式 $ x-3<-5$ 或 $\\dfrac{6-x}{4}<2$ 的解是",
+      "options": {
+        "A": "$ x<-2$",
+        "B": "$ x>-2$",
+        "C": "$ x=-2$",
+        "D": "$ x\\neq -2$"
+      },
+      "answer": "D",
+      "explanation": "來源：DSE-2023 PII Q06。官方選擇題答案是 D。"
+    },
+    {
+      "id": 322,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "若 $ y=73.8$(準確至 3 位有效數字), 求 the range 的 values 的 $ y $",
+      "options": {
+        "A": "$73.7\\le y<73.9$",
+        "B": "$73.7<y\\le 73.9$",
+        "C": "$73.75\\le y<73.85$",
+        "D": "$73.75<y\\le 73.85$"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2023 PII Q07。官方選擇題答案是 C。"
+    },
+    {
+      "id": 323,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "設 $ g(x)=13-5x^{2}$ 若 $\\alpha $ 為常數, 求 $ g(1-3\\alpha)$",
+      "options": {
+        "A": "$8-45\\alpha^{2}$",
+        "B": "$8+45\\alpha^{2}$",
+        "C": "$8-30\\alpha+45\\alpha^{2}$",
+        "D": "$8+30\\alpha-45\\alpha^{2}$"
+      },
+      "answer": "D",
+      "explanation": "來源：DSE-2023 PII Q08。官方選擇題答案是 D。"
+    },
+    {
+      "id": 324,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "設 $ h(x)=ax^{6}+16x^{3}+b $ 其中 $ a $ 及 $ b $ 是 常數s. 若 $ h(x)$ 可被整除，除數為 $2x-3$ 求餘數：當 $ h(x)$ 是 除以 $2x+3$",
+      "options": {
+        "A": "$-108$",
+        "B": "$-54$",
+        "C": "$54$",
+        "D": "$108$"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2023 PII Q09。官方選擇題答案是 A。"
+    },
+    {
+      "id": 325,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "下列何者 statements about the graph 的 $ y=5+(x-3)^{2}$ 是 true?",
+      "options": {
+        "A": "The graph opens downwards",
+        "B": "The $ x $-intercept 的 the graph 是 $3$",
+        "C": "The $ y $-intercept 的 the graph 是 $5$",
+        "D": "The graph passes through the point $(3,5)$"
+      },
+      "answer": "D",
+      "explanation": "來源：DSE-2023 PII Q10。官方選擇題答案是 D。"
+    },
+    {
+      "id": 326,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "The 標價 的 a jacket 是 $60\\",
+      "options": {
+        "A": "港幣416",
+        "B": "港幣520",
+        "C": "港幣728",
+        "D": "港幣832"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2023 PII Q11。官方選擇題答案是 B。"
+    },
+    {
+      "id": 327,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "The scale 的 a map 是 $1:50 000$ 若 the actual area 的 an airport 是 $10 km^{2}$ 則 the area 的 this airport on the map 是",
+      "options": {
+        "A": "$2 cm^{2}$",
+        "B": "$4 cm^{2}$",
+        "C": "$20 cm^{2}$",
+        "D": "$40 cm^{2}$"
+      },
+      "answer": "D",
+      "explanation": "來源：DSE-2023 PII Q12。官方選擇題答案是 D。"
+    },
+    {
+      "id": 328,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "已知 $ z $ varies as the square 的 $ x $ 及 the cube root 的 $ y $ 當 $ x=12$ 及 $ y=64$$ z=36$ 當 $ x=16$ 及 $ y=729$$ z=$",
+      "options": {
+        "A": "$108$",
+        "B": "$144$",
+        "C": "$162$",
+        "D": "$216$"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2023 PII Q13。官方選擇題答案是 B。"
+    },
+    {
+      "id": 329,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "設 $ a_{n}$ be the $ n $ th term 的 a sequence. 若 $ a_{6}=23$$ a_{8}=60$ 及 $ a_{n+2}=a_{n+1}+a_{n}$ for any positive integer $ n $ 則 $ a_{3}=$",
+      "options": {
+        "A": "$4$",
+        "B": "$5$",
+        "C": "$9$",
+        "D": "$14$"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2023 PII Q14。官方選擇題答案是 B。"
+    },
+    {
+      "id": 330,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "The length 的 a side 的 a solid cube 是 $60 cm $ The volume 的 a solid right circular cylinder 是 equal to the volume 的 the cube while the curved surface area 的 the circular cylinder 是 equal to the total surface area 的 the cube. 求 the base radius 的 the circular cylinder",
+      "options": {
+        "A": "$20 cm $",
+        "B": "$30 cm $",
+        "C": "$76 cm $",
+        "D": "$172 cm $"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2023 PII Q15。官方選擇題答案是 A。"
+    },
+    {
+      "id": 331,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "圖中 $ AC $ 是 a diameter 的 the circle $ ABCD $ while $ BD $ 及 $ EF $ 是 diameters 的 the circle $ BEDF $ 已知 $ C $ 及 $ E $ lie on $ AF $ 設 $ G $ be the point 的 intersection 的 $ AF $ 及 $ BD $ 若 $ AG=30 cm $ 及 $ CG=10 cm $ 求 the area 的 the shaded region 準確至最接近 $ cm^{2}$（見附圖）",
+      "options": {
+        "A": "$209 cm^{2}$",
+        "B": "$367 cm^{2}$",
+        "C": "$383 cm^{2}$",
+        "D": "$540 cm^{2}$"
+      },
+      "answer": "D",
+      "explanation": "來源：DSE-2023 PII Q16。官方選擇題答案是 D。"
+    },
+    {
+      "id": 332,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "圖中 $ PQRS $ 是 a parallelogram. 設 $ X $ be a point lying on $ PQ $ Denote the point 的 intersection 的 $ PR $ 及 $ SX $ by $ Y $ 若 the area 的 $\\triangle PXY $ 及 the area 的 the quadrilateral $ QRYX $ 是 $32 cm^{2}$ 及 $58 cm^{2}$ 分別, 則 the area 的 $\\triangle RSY $ 是 （見附圖）",
+      "options": {
+        "A": "$40 cm^{2}$",
+        "B": "$50 cm^{2}$",
+        "C": "$58 cm^{2}$",
+        "D": "$72 cm^{2}$"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2023 PII Q17。官方選擇題答案是 B。"
+    },
+    {
+      "id": 333,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "According to the figure, 下列何者必定正確? （見附圖） \\item[] I $ a+b=90^{\\circ}$\\item[] II $ c+d=180^{\\circ}$\\item[] III $ a+b+c=d $",
+      "options": {
+        "A": "I 及 II 只有",
+        "B": "I 及 III 只有",
+        "C": "II 及 III 只有",
+        "D": "I, II 及 III"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2023 PII Q18。官方選擇題答案是 A。"
+    },
+    {
+      "id": 334,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "已知 $ ABCD $ 是 a rhombus. Denote the point 的 intersection 的 $ AC $ 及 $ BD $ by $ E $ 下列何者必定正確? \\item[] I $ AE=BE $\\item[] II $\\dfrac{AE}{AC}=\\dfrac{BE}{BD}$\\item[] III $ AE^{2}+BE^{2}=CD^{2}$",
+      "options": {
+        "A": "I 及 II 只有",
+        "B": "I 及 III 只有",
+        "C": "II 及 III 只有",
+        "D": "I, II 及 III"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2023 PII Q19。官方選擇題答案是 C。"
+    },
+    {
+      "id": 335,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "圖所示為 the square $ ABCD $ the regular pentagon $ ADEFG $ 及 the regular hexagon $ AGHIJK $ 求 $\\angle ABK $（見附圖）",
+      "options": {
+        "A": "$69^{\\circ}$",
+        "B": "$72^{\\circ}$",
+        "C": "$74^{\\circ}$",
+        "D": "$75^{\\circ}$"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2023 PII Q20。官方選擇題答案是 A。"
+    },
+    {
+      "id": 336,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "圖中 $ PQRS $ 是 a rectangle. 設 $ T $ be a point lying on $ QR $ 使得 $\\angle PTS=90^{\\circ}$$ PQ $ produced 及 $ ST $ produced meet at the point $ U $$ PT $ 是 produced to the point $ V $ 使得 $ RT=RV $ 下列何者必定正確? （見附圖）",
+      "options": {
+        "A": "$ RV\\parallel ST $",
+        "B": "$\\angle PTQ=\\angle RTS $",
+        "C": "$\\triangle PST\\sim \\triangle UTQ $",
+        "D": "$\\triangle PQT\\cong \\triangle TRS $"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2023 PII Q21。官方選擇題答案是 C。"
+    },
+    {
+      "id": 337,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "圖所示為 the cyclic quadrilateral $ RSTU $ 其中 $ ST=TU $$ RS $ produced 及 $ UT $ produced meet at the point $ V $ while $ RU $ produced 及 $ ST $ produced meet at the point $ W $ 若 $\\angle RWS=32^{\\circ}$ 及 $\\angle RVU=48^{\\circ}$ 則 $\\angle RSU=$（見附圖）",
+      "options": {
+        "A": "$65^{\\circ}$",
+        "B": "$73^{\\circ}$",
+        "C": "$80^{\\circ}$",
+        "D": "$82^{\\circ}$"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2023 PII Q22。官方選擇題答案是 B。"
+    },
+    {
+      "id": 338,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "圖中 $ ABCD $ 是 a trapezium with $ AD// BC $ 設 $ E $ be the mid-point 的 $ AD $ 已知 $\\angle ABE=\\angle BCE=90^{\\circ}$ 求 $\\dfrac{CE}{DE}$（見附圖）",
+      "options": {
+        "A": "$\\dfrac{1}{2}$",
+        "B": "$1$",
+        "C": "$\\tan\\alpha $",
+        "D": "$\\sin\\alpha\\cos\\alpha $"
+      },
+      "answer": "D",
+      "explanation": "來源：DSE-2023 PII Q23。官方選擇題答案是 D。"
+    },
+    {
+      "id": 339,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "The rectangular coordinates 的 the point $ P $ 是 $(\\sqrt{2},-\\sqrt{2})$ 若 $ P $ 是 rotated anticlockwise about the origin through $90^{\\circ}$ 則 the polar coordinates 的 its image 是",
+      "options": {
+        "A": "$(\\sqrt{2},45^{\\circ})$",
+        "B": "$(\\sqrt{2},225^{\\circ})$",
+        "C": "$(2,45^{\\circ})$",
+        "D": "$(2,225^{\\circ})$"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2023 PII Q24。官方選擇題答案是 C。"
+    },
+    {
+      "id": 340,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "求 the 常數 $ a $ 使得 the 直線 $2x+(a+3)y-5=0$ 及 $ ax-4y+1=0$ 是 垂直於 每件 other",
+      "options": {
+        "A": "$-6$",
+        "B": "$-5$",
+        "C": "$-2$",
+        "D": "$4$"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2023 PII Q25。官方選擇題答案是 A。"
+    },
+    {
+      "id": 341,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "The equations 的 the 直線 $\\ell $ 及 $ L $ 是 $9x+12y-37=0$ 及 $12x+16y+85=0$ 分別 $\\ell $ cuts the $ x $-axis at the point $ A $ while $ L $ cuts the $ y $-axis at the point $ B $ 設 $ P $ be a moving point in the rectangular coordinate plane 使得 the perpendicular distance from $ P $ to $\\ell $ 是 equal to the perpendicular distance from $ P $ to $ L $ Denote the locus 的 $ P $ by $\\Gamma $ 下列何者正確? \\item[] I $\\Gamma $ 是 平行於 $ L $\\item[] II $\\Gamma $ 是 垂直於 $ AB $\\item[] III $\\Gamma $ passes through the mid-point 的 $ AB $",
+      "options": {
+        "A": "I 及 II 只有",
+        "B": "I 及 III 只有",
+        "C": "II 及 III 只有",
+        "D": "I, II 及 III"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2023 PII Q26。官方選擇題答案是 B。"
+    },
+    {
+      "id": 342,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "The equations 的 the circles $ C_{1}$ 及 $ C_{2}$ 是 $ x^{2}+y^{2}+7x-4y+15=0$ 及 $2x^{2}+2y^{2}-2x-16y-17=0$ 分別. 設 $ G_{1}$ 及 $ G_{2}$ be the centres 的 $ C_{1}$ 及 $ C_{2}$ 分別. Denote the origin by $ O $ 下列何者正確? \\item[] I $\\triangle OG_{1}G_{2}$ 是 an equilateral triangle. \\item[] II. The line segment $ OG_{1}$ lies inside $ C_{2}$\\item[] III $ C_{1}$ 及 $ C_{2}$ intersect at two distinct points",
+      "options": {
+        "A": "I 及 II 只有",
+        "B": "I 及 III 只有",
+        "C": "II 及 III 只有",
+        "D": "I, II 及 III"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2023 PII Q27。官方選擇題答案是 C。"
+    },
+    {
+      "id": 343,
+      "section": "統計與概率",
+      "stage": 3,
+      "question": "A box contains five cards numbered $1$$2$$3$$4$ 及 $5$ 分別 while another box contains four cards numbered $6$$7$$8$ 及 $9$ 分別. 若 a number 是 randomly drawn from 每件 box, 求 the probability that the product 的 the two numbers drawn 可被整除，除數為 $4$",
+      "options": {
+        "A": "$\\dfrac{1}{5}$",
+        "B": "$\\dfrac{3}{10}$",
+        "C": "$\\dfrac{7}{20}$",
+        "D": "$\\dfrac{9}{20}$"
+      },
+      "answer": "D",
+      "explanation": "來源：DSE-2023 PII Q28。官方選擇題答案是 D。"
+    },
+    {
+      "id": 344,
+      "section": "統計與概率",
+      "stage": 3,
+      "question": "The 箱形圖 below shows the distribution 的 the numbers 的 training hours 的 some engineers in a year. 求 the upper quartile 的 the distribution. （見附圖）",
+      "options": {
+        "A": "$20$",
+        "B": "$40$",
+        "C": "$60$",
+        "D": "$70$"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2023 PII Q29。官方選擇題答案是 C。"
+    },
+    {
+      "id": 345,
+      "section": "統計與概率",
+      "stage": 3,
+      "question": "There 是 $14$ full-time employees 及 $56$ part-time employees in a company. The mean salary 的 the full-time employees 是 港幣31 530 while the mean salary 的 the part-time employees 是 港幣21 525 . 求 the mean salary 的 these employees 的 the company",
+      "options": {
+        "A": "港幣23 526",
+        "B": "港幣25 527",
+        "C": "港幣27 528",
+        "D": "港幣29 529"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2023 PII Q30。官方選擇題答案是 A。"
+    },
+    {
+      "id": 346,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "$1011001011001011_{2}=$",
+      "options": {
+        "A": "$11\\times 2^{11}+11\\times 2^{5}+11$",
+        "B": "$11\\times 2^{12}+11\\times 2^{6}+11$",
+        "C": "$11\\times 2^{13}+11\\times 2^{7}+11$",
+        "D": "$11\\times 2^{14}+11\\times 2^{8}+11$"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2023 PII Q31。官方選擇題答案是 B。"
+    },
+    {
+      "id": 347,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "The L.C.M.\\ 的 $ a^{4}b^{2}c $$ a^{3}b^{4}c $ 及 $ a^{2}b^{5}c^{2}$ 是",
+      "options": {
+        "A": "$ a^{2}b^{2}c $",
+        "B": "$ a^{2}b^{2}c^{2}$",
+        "C": "$ a^{4}b^{5}c $",
+        "D": "$ a^{4}b^{5}c^{2}$"
+      },
+      "answer": "D",
+      "explanation": "來源：DSE-2023 PII Q32。官方選擇題答案是 D。"
+    },
+    {
+      "id": 348,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "已知 $\\log_{8} y $ 是 a linear function 的 $\\log_{4} x $ The intercepts on the vertical axis 及 on the horizontal axis 的 the graph 的 the linear function 是 $5$ 及 $3$ 分別. 下列何者必定正確?",
+      "options": {
+        "A": "$ x^{5}y^{2}=8^{10}$",
+        "B": "$ x^{6}y^{5}=8^{20}$",
+        "C": "$ x^{10}y^{3}=8^{20}$",
+        "D": "$ x^{9}y^{10}=8^{30}$"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2023 PII Q33。官方選擇題答案是 A。"
+    },
+    {
+      "id": 349,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "若 $ k $ 是 a real number, 則 the real part 的 $\\dfrac{i}{k-i}+\\dfrac{2}{k+i}$ 是",
+      "options": {
+        "A": "$\\dfrac{2k+1}{k^{2}-1}$",
+        "B": "$\\dfrac{2k-1}{k^{2}+1}$",
+        "C": "$\\dfrac{k+2}{k^{2}-1}$",
+        "D": "$\\dfrac{k-2}{k^{2}+1}$"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2023 PII Q34。官方選擇題答案是 B。"
+    },
+    {
+      "id": 350,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "設 $ f(x)=3x^{2}+18mx+22m^{2}$ 其中 $ m $ 是 a real 常數. 下列何者 statements about the graph 的 $ y=-f(3x)$ must be true? \\item[] I. The $ x $-coordinate 的 the vertex 的 the graph 是 $ m $\\item[] II. The $ y $-coordinate 的 the vertex 的 the graph 是 $5m^{2}$\\item[] III. The equation 的 the axis 的 symmetry 的 the graph 是 $ x+m=0$",
+      "options": {
+        "A": "I 只有",
+        "B": "II 只有",
+        "C": "I 及 III 只有",
+        "D": "II 及 III 只有"
+      },
+      "answer": "D",
+      "explanation": "來源：DSE-2023 PII Q35。官方選擇題答案是 D。"
+    },
+    {
+      "id": 351,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "設 $ T(n)$ be the $ n $ th term 的 an 等差數列. 若 $ T(11)=83$ 及 $ T(25)+T(30)=463$ 求 the least value 的 $ k $ 使得 $ T(1)+T(2)+T(3)+\\cdots+T(k)>4\\times 10^{5}$",
+      "options": {
+        "A": "$299$",
+        "B": "$300$",
+        "C": "$944$",
+        "D": "$945$"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2023 PII Q36。官方選擇題答案是 B。"
+    },
+    {
+      "id": 352,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "Consider the following system 的 inequalities: \\[ \\begin{cases} x+3\\ge 0 2x+3y-12\\le 0 5x-3y+12\\le 0 \\end{cases} \\] 設 $ D $ be the region which represents the above system 的 inequalities. 求 the range 的 values 的 $\\beta $ 使得 the greatest value 的 $\\beta x+6y $ 是 $24$ 其中 $(x,y)$ 是 a point lying in $ D $",
+      "options": {
+        "A": "$\\beta\\le -10$",
+        "B": "$\\beta\\ge -10$",
+        "C": "$\\beta\\le 4$",
+        "D": "$\\beta\\ge 4$"
+      },
+      "answer": "D",
+      "explanation": "來源：DSE-2023 PII Q37。官方選擇題答案是 D。"
+    },
+    {
+      "id": 353,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "圖中 $ P $$ Q $ 及 $ R $ 是 points lying on a circle $ ST $$ TU $ 及 $ SU $ 是 the tangents to the circle at $ P $$ Q $ 及 $ R $ 分別 $ RQ $ produced 及 $ ST $ produced meet at the point $ V $ 若 $\\angle PSR=34^{\\circ}$ 及 $\\angle QPT=46^{\\circ}$ 則 $\\angle PVQ=$（見附圖）",
+      "options": {
+        "A": "$17^{\\circ}$",
+        "B": "$22^{\\circ}$",
+        "C": "$27^{\\circ}$",
+        "D": "$28^{\\circ}$"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2023 PII Q38。官方選擇題答案是 C。"
+    },
+    {
+      "id": 354,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "The 直線 $ hx+ky=6$ 及 the circle $ x^{2}+y^{2}-8x-4y-18=0$ intersect at the points $ M $ 及 $ N $ 其中 $ h $ 及 $ k $ 是 常數s. 若 坐標 the mid-point 的 $ MN $ 是 $(1,0)$ 求 $ k $",
+      "options": {
+        "A": "$4$",
+        "B": "$6$",
+        "C": "$9$",
+        "D": "$12$"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2023 PII Q39。官方選擇題答案是 A。"
+    },
+    {
+      "id": 355,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "The base 的 the right pyramid $ VABCD $ 是 the square $ ABCD $ 設 $\\theta $ be the angle between $\\triangle ABV $ 及 $\\triangle BCV $ 若 $ AB:AV=5:4$ 則 $\\cos\\theta=$",
+      "options": {
+        "A": "$\\dfrac{-25}{39}$",
+        "B": "$\\dfrac{-17}{33}$",
+        "C": "$\\dfrac{-9}{16}$",
+        "D": "$0$"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2023 PII Q40。官方選擇題答案是 A。"
+    },
+    {
+      "id": 356,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "The equations 的 the 直線 $ L_{1}$ 及 $ L_{2}$ 是 $3x-4y+k=0$ 及 $4x+3y-k=0$ 分別, 其中 $ k $ 是 a positive 常數. 已知 $ L_{1}$ cuts the $ x $-axis at the point $ P $ Denote the point 的 intersection 的 $ L_{1}$ 及 $ L_{2}$ by $ Q $ 若 $ R $ 是 a point lying on $ L_{2}$ 使得 the in-centre 的 $\\triangle PQR $ lies on the $ x $-axis, 則 the $ x $-coordinate 的 $ R $ 是",
+      "options": {
+        "A": "$-7k $",
+        "B": "$-k $",
+        "C": "$ k $",
+        "D": "$7k $"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2023 PII Q41。官方選擇題答案是 C。"
+    },
+    {
+      "id": 357,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "There 是 $15$ t每件ers in a group. 若 $5$ t每件ers 是 selected from the group to form a committee consisting 的 $1$ chairperson 及 $4$ members, how many different committees can be formed?",
+      "options": {
+        "A": "$3 003$",
+        "B": "$15 015$",
+        "C": "$20 475$",
+        "D": "$360 360$"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2023 PII Q42。官方選擇題答案是 B。"
+    },
+    {
+      "id": 358,
+      "section": "統計與概率",
+      "stage": 3,
+      "question": "當 a boy throws a dart, the probability that he hits the target 是 $0.6$ 若 this boy throws the dart $4$ times, 求 the probability that he hits the target at least $2$ times",
+      "options": {
+        "A": "$0.5248$",
+        "B": "$0.7056$",
+        "C": "$0.8208$",
+        "D": "$0.8464$"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2023 PII Q43。官方選擇題答案是 C。"
+    },
+    {
+      "id": 359,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "The table below shows the scores (in marks) 及 the corresponding standard scores 的 three students in an examination. （見表） 求 $ x $",
+      "options": {
+        "A": "$64$",
+        "B": "$66$",
+        "C": "$70$",
+        "D": "$78$"
+      },
+      "answer": "D",
+      "explanation": "來源：DSE-2023 PII Q44。官方選擇題答案是 D。"
+    },
+    {
+      "id": 360,
+      "section": "統計與概率",
+      "stage": 3,
+      "question": "已知 $ n $ 是 an integer. 設 $ u $$ v $ 及 $ w $ be the 標準差, the median 及 the range 的 the group 的 numbers $\\{1-9n, 3-9n, 4-9n, 5-9n, 7-9n\\}$ 分別. 下列何者必定正確? \\item[] I $ u=2$\\item[] II $ v<4$\\item[] III $ w>6$",
+      "options": {
+        "A": "I 只有",
+        "B": "II 只有",
+        "C": "I 及 III 只有",
+        "D": "II 及 III 只有"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2023 PII Q45。官方選擇題答案是 A。"
+    },
+    {
+      "id": 361,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "$\\dfrac{(2^n)(8^{3n})}{64^n}=$",
+      "options": {
+        "A": "$4^n $",
+        "B": "$4^{2n}$",
+        "C": "$4^{-3n}$",
+        "D": "$4^{-4n}$"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2021 PII Q01。官方選擇題答案是 B。"
+    },
+    {
+      "id": 362,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "若 $ m(m-a)=a(1-m)$ 則 $ a=$",
+      "options": {
+        "A": "$ m $",
+        "B": "$2m $",
+        "C": "$ m^2$",
+        "D": "$\\dfrac{m^2+m}{2}$"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2021 PII Q02。官方選擇題答案是 C。"
+    },
+    {
+      "id": 363,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "$(u+v)(u-v)(u-1)=$",
+      "options": {
+        "A": "$ u^3+u^2+uv^2+v^2$",
+        "B": "$ u^3+u^2-uv^2+v^2$",
+        "C": "$ u^3-u^2+uv^2+v^2$",
+        "D": "$ u^3-u^2-uv^2+v^2$"
+      },
+      "answer": "D",
+      "explanation": "來源：DSE-2021 PII Q03。官方選擇題答案是 D。"
+    },
+    {
+      "id": 364,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "$\\dfrac{6}{n-6}-\\dfrac{7}{n-7}=$",
+      "options": {
+        "A": "$\\dfrac{n}{(n-6)(n-7)}$",
+        "B": "$\\dfrac{n}{(n-6)(7-n)}$",
+        "C": "$\\dfrac{n+84}{(n-6)(n-7)}$",
+        "D": "$\\dfrac{n+84}{(n-6)(7-n)}$"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2021 PII Q04。官方選擇題答案是 B。"
+    },
+    {
+      "id": 365,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "若 $ x=6.24$(準確至 2 位小數), 求 the range 的 values 的 $ x $",
+      "options": {
+        "A": "$6.23<x\\le 6.25$",
+        "B": "$6.23\\le x<6.25$",
+        "C": "$6.235<x\\le 6.245$",
+        "D": "$6.235\\le x<6.245$"
+      },
+      "answer": "D",
+      "explanation": "來源：DSE-2021 PII Q05。官方選擇題答案是 D。"
+    },
+    {
+      "id": 366,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "若 $ a $$ b $ 及 $ c $ 是 non-zero 常數s 使得 $ a(x+3)+b(3x+1)\\equiv c(x+2)$ 則 $ a:b=$",
+      "options": {
+        "A": "$1:3$",
+        "B": "$1:5$",
+        "C": "$3:1$",
+        "D": "$5:1$"
+      },
+      "answer": "D",
+      "explanation": "來源：DSE-2021 PII Q06。官方選擇題答案是 D。"
+    },
+    {
+      "id": 367,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "設 $ f(x)=(x+h)(x-3)+k $ 其中 $ h $ 及 $ k $ 是 常數s. 若 $ f(0)=f(8)=1$ 求 $ k $",
+      "options": {
+        "A": "$-14$",
+        "B": "$-5$",
+        "C": "$20$",
+        "D": "$31$"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2021 PII Q07。官方選擇題答案是 A。"
+    },
+    {
+      "id": 368,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "設 $ p(x)$ be a polynomial. 當 $ p(x)$ 是 除以 $ x+1$ the remainder 是 $-2$ 若 $ p(x)$ 可被整除，除數為 $ x-1$ 求餘數：當 $ p(x)$ 是 除以 $ x^2-1$",
+      "options": {
+        "A": "$ x+1$",
+        "B": "$ x-1$",
+        "C": "$-x+1$",
+        "D": "$-x-1$"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2021 PII Q08。官方選擇題答案是 B。"
+    },
+    {
+      "id": 369,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "In a school, $33\\",
+      "options": {
+        "A": "15",
+        "B": "18",
+        "C": "25",
+        "D": "55"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2021 PII Q09。官方選擇題答案是 A。"
+    },
+    {
+      "id": 370,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "不等式 $9x+8\\le 4(x-3)$ 或 $6-7x>20$ 的解是",
+      "options": {
+        "A": "$ x\\le -4$",
+        "B": "$ x\\ge -4$",
+        "C": "$ x<-2$",
+        "D": "$ x>-2$"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2021 PII Q10。官方選擇題答案是 C。"
+    },
+    {
+      "id": 371,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "若 $\\alpha $ 及 $\\beta $ 是 non-zero numbers 使得 $\\dfrac{2\\alpha+3\\beta}{3\\alpha+2\\beta}=\\dfrac{7}{10}$ 則 $\\dfrac{2\\alpha+\\beta}{\\alpha+2\\beta}=$",
+      "options": {
+        "A": "$1$",
+        "B": "$\\dfrac{3}{2}$",
+        "C": "$\\dfrac{11}{6}$",
+        "D": "$\\dfrac{13}{8}$"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2021 PII Q11。官方選擇題答案是 C。"
+    },
+    {
+      "id": 372,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "若 $ w $ 正變於 the square 的 $ x $ 及 反變於 the cube 的 $ y $ 下列何者 must be 常數?",
+      "options": {
+        "A": "$\\dfrac{x}{w^2y^6}$",
+        "B": "$\\dfrac{x^2}{wy^3}$",
+        "C": "$\\dfrac{w}{x^2y^3}$",
+        "D": "$\\dfrac{w^2}{xy^2}$"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2021 PII Q12。官方選擇題答案是 B。"
+    },
+    {
+      "id": 373,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "圖中, the 1st pattern consists 的 3 dots. For any positive integer $ n $ the $(n+1)$ th pattern 是 formed by adding $(2n+3)$ dots to the $ n $ th pattern. 求 the number 的 dots in the 8th pattern. （見附圖）",
+      "options": {
+        "A": "63",
+        "B": "75",
+        "C": "80",
+        "D": "99"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2021 PII Q13。官方選擇題答案是 C。"
+    },
+    {
+      "id": 374,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "設 $ m $ 及 $ n $ be real 常數s. 下列何者 statements about the graph 的 $ y=(m-x)^2+n $ must be true? I. The graph opens upwards. II. The $ y $-intercept 的 the graph 是 positive. III. The graph passes through the point $(n,m)$",
+      "options": {
+        "A": "I 只有",
+        "B": "II 只有",
+        "C": "I 及 III 只有",
+        "D": "II 及 III 只有"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2021 PII Q14。官方選擇題答案是 A。"
+    },
+    {
+      "id": 375,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "The base 的 a solid right prism 是 a regular 6-sided polygon 的 side $8 cm $ 若 the volume 的 the prism 是 $288 cm^3$ 求 the total surface area 的 the prism 準確至最接近 $ cm^2$",
+      "options": {
+        "A": "$166 cm^2$",
+        "B": "$249 cm^2$",
+        "C": "$416 cm^2$",
+        "D": "$748 cm^2$"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2021 PII Q15。官方選擇題答案是 C。"
+    },
+    {
+      "id": 376,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "The sum 的 the total surface areas 的 two solid hemispheres 是 $351\\pi cm^2$ 若 the ratio 的 the radius 的 the smaller hemisphere to the radius 的 the larger hemisphere 是 $2:3$ 則 the difference 的 the volumes 的 the two hemispheres 是",
+      "options": {
+        "A": "$342\\pi cm^3$",
+        "B": "$630\\pi cm^3$",
+        "C": "$684\\pi cm^3$",
+        "D": "$1260\\pi cm^3$"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2021 PII Q16。官方選擇題答案是 A。"
+    },
+    {
+      "id": 377,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "The area 的 the sector $ OAB $ 是 $\\pi cm^2$ 其中 $ O $ 是 the centre 的 the sector $ OAB $ 若 $\\angle AOB=90^\\circ $ 下列何者正確? I. The radius 的 the sector $ OAB $ 是 $2 cm $ II. The perimeter 的 the sector $ OAB $ 是 $\\pi cm $ III. The area 的 the circle passing through $ O $$ A $ 及 $ B $ 是 $2\\pi cm^2$",
+      "options": {
+        "A": "I 及 II 只有",
+        "B": "I 及 III 只有",
+        "C": "II 及 III 只有",
+        "D": "I, II 及 III"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2021 PII Q17。官方選擇題答案是 B。"
+    },
+    {
+      "id": 378,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "圖中 $ AB=BC $ 及 $ AB\\parallel CD $ 設 $ E $ be the point 的 intersection 的 $ AD $ 及 $ BC $ 若 $\\angle ADC=28^\\circ $ 及 $\\angle AEB=94^\\circ $ 則 $\\angle CAD=$（見附圖）",
+      "options": {
+        "A": "$30^\\circ $",
+        "B": "$33^\\circ $",
+        "C": "$36^\\circ $",
+        "D": "$39^\\circ $"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2021 PII Q18。官方選擇題答案是 B。"
+    },
+    {
+      "id": 379,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "圖中 $ ABCD $ 是 a rectangle. 設 $ E $ be a point lying on $ AC $ 使得 $ BE $ 是 垂直於 $ AC $$ BE $ 是 produced to the point $ F $ 使得 $ CF=AD $ Denote the point 的 intersection 的 $ BF $ 及 $ CD $ by $ G $ 下列何者正確? I $\\angle DAE=\\angle DGF $ II $\\triangle BCE\\cong\\triangle CGE $ III $\\triangle BCE\\cong\\triangle FCE $（見附圖）",
+      "options": {
+        "A": "I 及 II 只有",
+        "B": "I 及 III 只有",
+        "C": "II 及 III 只有",
+        "D": "I, II 及 III"
+      },
+      "answer": "D",
+      "explanation": "來源：DSE-2021 PII Q19。官方選擇題答案是 D。"
+    },
+    {
+      "id": 380,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "圖中 $ ABCD $ 是 a square. 設 $ E $ 及 $ F $ be points lying on $ AB $ 及 $ BC $ 分別 使得 $ AE=3BE $ 及 $\\angle DEF=90^\\circ $ 若 the area 的 $\\triangle DEF $ 是 $25 cm^2$ 則 the area 的 $\\triangle CDF $ 是 （見附圖）",
+      "options": {
+        "A": "$48 cm^2$",
+        "B": "$50 cm^2$",
+        "C": "$52 cm^2$",
+        "D": "$75 cm^2$"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2021 PII Q20。官方選擇題答案是 C。"
+    },
+    {
+      "id": 381,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "若 $ ABCDEFGH $ 是 a regular 8-sided polygon, 下列何者正確? I $ AG// BF $ II $ BD=EG $ III $\\angle CAG=2\\angle BDH $",
+      "options": {
+        "A": "I 及 II 只有",
+        "B": "I 及 III 只有",
+        "C": "II 及 III 只有",
+        "D": "I, II 及 III"
+      },
+      "answer": "D",
+      "explanation": "來源：DSE-2021 PII Q21。官方選擇題答案是 D。"
+    },
+    {
+      "id": 382,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "圖中 $ ABCDE $ 是 a circle. 若 $ AC=BD $$\\angle AED=96^\\circ $ 及 $\\angle BDC=14^\\circ $ 則 $\\angle CAD=$（見附圖）",
+      "options": {
+        "A": "$41^\\circ $",
+        "B": "$44^\\circ $",
+        "C": "$49^\\circ $",
+        "D": "$55^\\circ $"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2021 PII Q22。官方選擇題答案是 A。"
+    },
+    {
+      "id": 383,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "坐標 the point $ P $ 是 $(7,-5)$$ P $ 是 reflected with respect to the $ y $-axis to the point $ Q $$ Q $ 是 則 rotated clockwise about the origin through $90^\\circ $ to the point $ R $ 求 the $ x $-coordinate 的 $ R $",
+      "options": {
+        "A": "$-7$",
+        "B": "$-5$",
+        "C": "$5$",
+        "D": "$7$"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2021 PII Q23。官方選擇題答案是 B。"
+    },
+    {
+      "id": 384,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "圖中 $\\dfrac{AB}{CD}=$（見附圖）",
+      "options": {
+        "A": "$\\cos\\theta\\sin\\phi $",
+        "B": "$\\sin\\theta\\cos\\phi $",
+        "C": "$\\tan\\theta\\cos\\phi $",
+        "D": "$\\tan\\theta\\sin\\phi $"
+      },
+      "answer": "D",
+      "explanation": "來源：DSE-2021 PII Q24。官方選擇題答案是 D。"
+    },
+    {
+      "id": 385,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "點的坐標 $ M $ 及 $ N $ 是 $(5,7)$ 及 $(6,8)$ 分別. 設 $ P $ be a moving point in the rectangular coordinate plane 使得 $ PM=MN $ 求 the equation 的 the locus 的 $ P $",
+      "options": {
+        "A": "$ x-y+2=0$",
+        "B": "$ x+y-13=0$",
+        "C": "$ x^2+y^2-10x-14y+72=0$",
+        "D": "$ x^2+y^2-12x-16y+98=0$"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2021 PII Q25。官方選擇題答案是 C。"
+    },
+    {
+      "id": 386,
+      "section": "統計與概率",
+      "stage": 3,
+      "question": "點的坐標 $ A $$ B $ 及 $ C $ 是 $(3,3)$$(5,8)$ 及 $(9,2)$ 分別. 設 $ P $ be a point 使得 $ AP $ 是 a median 的 $\\triangle ABC $ 求 the equation 的 the 直線 which passes through $ A $ 及 $ P $",
+      "options": {
+        "A": "$ x-2y+3=0$",
+        "B": "$2x-3y+1=0$",
+        "C": "$2x-3y+3=0$",
+        "D": "$3x+2y-15=0$"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2021 PII Q26。官方選擇題答案是 A。"
+    },
+    {
+      "id": 387,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "The slope 的 the 直線 $ L $ 是 $4$ 已知 $ L $ 及 the circle $ x^2+y^2-18x-20y+96=0$ intersect at the points $ P $ 及 $ Q $ 若 坐標 the mid-point 的 $ PQ $ 是 $(s,t)$ 下列何者必定正確?",
+      "options": {
+        "A": "$ s-4t-49=0$",
+        "B": "$ s-4t+31=0$",
+        "C": "$ s+4t-49=0$",
+        "D": "$ s+4t+31=0$"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2021 PII Q27。官方選擇題答案是 C。"
+    },
+    {
+      "id": 388,
+      "section": "統計與概率",
+      "stage": 3,
+      "question": "The 幹葉圖 below shows the distribution 的 the weights (in kg) 的 a group 的 workers. （見表） 若 a worker 是 randomly selected from the group, 求 the probability that the weight 的 the selected worker 是 不 less than the lower quartile 的 the distribution",
+      "options": {
+        "A": "$\\dfrac{1}{4}$",
+        "B": "$\\dfrac{1}{5}$",
+        "C": "$\\dfrac{1}{6}$",
+        "D": "$\\dfrac{5}{6}$"
+      },
+      "answer": "D",
+      "explanation": "來源：DSE-2021 PII Q28。官方選擇題答案是 D。"
+    },
+    {
+      "id": 389,
+      "section": "統計與概率",
+      "stage": 3,
+      "question": "The 箱形圖 below shows the distribution 的 the ages 的 a group 的 researchers. 求 the inter-quartile range 的 the distribution. （見附圖）",
+      "options": {
+        "A": "5",
+        "B": "10",
+        "C": "20",
+        "D": "34"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2021 PII Q29。官方選擇題答案是 B。"
+    },
+    {
+      "id": 390,
+      "section": "統計與概率",
+      "stage": 3,
+      "question": "The mean 的 70 integers 是 32. 若 the mean 的 30 的 these 70 integers 是 24, 則 the mean 的 the remaining 40 integers 是",
+      "options": {
+        "A": "38",
+        "B": "40",
+        "C": "43",
+        "D": "74"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2021 PII Q30。官方選擇題答案是 A。"
+    },
+    {
+      "id": 391,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "The H.C.F. 及 the L.C.M. 的 three expressions 是 $ x^2y^2z $ 及 $ x^3y^4z^5$ 分別. 若 the first expression 及 the second expression 是 $ x^3y^2z^2$ 及 $ x^3y^3z^5$ 分別, 則 the third expression 是",
+      "options": {
+        "A": "$ x^2y^4z $",
+        "B": "$ x^2y^4z^2$",
+        "C": "$ x^3y^3z $",
+        "D": "$ x^3y^3z^2$"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2021 PII Q31。官方選擇題答案是 A。"
+    },
+    {
+      "id": 392,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "$14\\times16^{15}+17\\times16^{14}+16^2+17=$",
+      "options": {
+        "A": "$ E101000000000021_{16}$",
+        "B": "$ F10000000000111_{16}$",
+        "C": "$ E110000000000021_{16}$",
+        "D": "$ F100000000000111_{16}$"
+      },
+      "answer": "D",
+      "explanation": "來源：DSE-2021 PII Q32。官方選擇題答案是 D。"
+    },
+    {
+      "id": 393,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "設 $ a $$ b $ 及 $ c $ be positive 常數s. On the same rectangular coordinate system, the graph 的 $ y=a+\\log_b x $ 及 the graph 的 $ y=\\log_c x $ cut the $ x $-axis at the points $ S $ 及 $ T $ 分別. Denote the origin by $ O $ 求 $ OT:OS $",
+      "options": {
+        "A": "$1:b^a $",
+        "B": "$1:c^a $",
+        "C": "$ b^a:1$",
+        "D": "$ c^a:1$"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2021 PII Q33。官方選擇題答案是 C。"
+    },
+    {
+      "id": 394,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "The graph 圖中 shows the linear relation between $\\log_5 x $ 及 $\\log_5 y $ 下列何者必定正確? （見附圖）",
+      "options": {
+        "A": "$ xy^2=625$",
+        "B": "$ x^2y=625$",
+        "C": "$\\dfrac{y^2}{x}=625$",
+        "D": "$\\dfrac{y}{x^2}=625$"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2021 PII Q34。官方選擇題答案是 C。"
+    },
+    {
+      "id": 395,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "設 $\\alpha $ be a real number. Define $ u=w+\\dfrac{1}{w}$ 及 $ v=w-\\dfrac{1}{w}$ 其中 $ w=\\dfrac{\\alpha+i}{\\alpha-i}$ 下列何者必定正確? I $ u $ 是 a real number. II. The real part 的 $ v $ 是 equal to $0$ III. The imaginary part 的 $ w $ 是 equal to the imaginary part 的 $2w $",
+      "options": {
+        "A": "I 及 II 只有",
+        "B": "I 及 III 只有",
+        "C": "II 及 III 只有",
+        "D": "I, II 及 III"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2021 PII Q35。官方選擇題答案是 A。"
+    },
+    {
+      "id": 396,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "若 $ p,q,r,s $ 是 a 等比數列, 下列何者必定正確? I $ ps=qr $ II $ p+s=q+r $ III $ p<q<r<s $",
+      "options": {
+        "A": "I 只有",
+        "B": "II 只有",
+        "C": "I 及 III 只有",
+        "D": "II 及 III 只有"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2021 PII Q36。官方選擇題答案是 A。"
+    },
+    {
+      "id": 397,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "設 $ k $ 為常數. 求 the range 的 values 的 $ k $ 使得 $ x^2+kx+k+8\\ge 0$ for any real number $ x $",
+      "options": {
+        "A": "$-8\\le k\\le 4$",
+        "B": "$-4\\le k\\le 8$",
+        "C": "$ k\\le -8$ 或 $ k\\ge 4$",
+        "D": "$ k\\le -4$ 或 $ k\\ge 8$"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2021 PII Q37。官方選擇題答案是 B。"
+    },
+    {
+      "id": 398,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "圖所示為 the rectangle $ ABCD $ 其中 $ AB=960 cm $ 及 $ BC=597 cm $ 設 $ E $$ F $ 及 $ G $ be points lying on $ AB $$ BC $ 及 $ CD $ 分別 使得 $ AE=638 cm $$ BF=280 cm $ 及 $ CG=480 cm $ Denote the point 的 intersection 的 $ AF $ 及 $ EG $ by $ H $ 求 $ DH $ 準確至最接近 cm. （見附圖）",
+      "options": {
+        "A": "$728 cm $",
+        "B": "$729 cm $",
+        "C": "$741 cm $",
+        "D": "$742 cm $"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2021 PII Q38。官方選擇題答案是 B。"
+    },
+    {
+      "id": 399,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "圖中 $ AC $ 是 a diameter 的 the circle $ ABCD $$ EF $ 是 the tangent to the circle at $ D $ 使得 $ AB\\parallel EC $ 若 $\\angle CDF=49^\\circ $ 及 $\\angle CED=31^\\circ $ 則 $\\angle ACB=$（見附圖）",
+      "options": {
+        "A": "$49^\\circ $",
+        "B": "$57^\\circ $",
+        "C": "$59^\\circ $",
+        "D": "$67^\\circ $"
+      },
+      "answer": "D",
+      "explanation": "來源：DSE-2021 PII Q39。官方選擇題答案是 D。"
+    },
+    {
+      "id": 400,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "若 the 直線 $4x=3y $ 及 the circle $ x^2+y^2-4x-22y+75=0$ intersect at the points $ M $ 及 $ N $ 則 the equation 的 the circle with $ MN $ as a diameter 是",
+      "options": {
+        "A": "$(x-6)^2+(y-8)^2=25$",
+        "B": "$(x-8)^2+(y-6)^2=25$",
+        "C": "$(x-6)^2+(y-8)^2=100$",
+        "D": "$(x-8)^2+(y-6)^2=100$"
+      },
+      "answer": "A",
+      "explanation": "來源：DSE-2021 PII Q40。官方選擇題答案是 A。"
+    },
+    {
+      "id": 401,
+      "section": "幾何與測量",
+      "stage": 2,
+      "question": "設 $ O $ be the origin. 坐標 the point $ P $ 是 $(26,-18)$ 若 坐標 the orthocentre 的 $\\triangle OPQ $ 是 $(21,-3)$ 則 the $ y $-coordinate 的 $ Q $ 是",
+      "options": {
+        "A": "$-30$",
+        "B": "$-10$",
+        "C": "$10$",
+        "D": "$30$"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2021 PII Q41。官方選擇題答案是 C。"
+    },
+    {
+      "id": 402,
+      "section": "代數與指數",
+      "stage": 1,
+      "question": "A committee 是 formed by 20 students 及 10 t每件ers. 若 7 members 是 selected from the committee to form a choir consisting 的 at least 4 students, how many different choirs can be formed?",
+      "options": {
+        "A": "$581 400$",
+        "B": "$873 120$",
+        "C": "$1 162 800$",
+        "D": "$1 744 200$"
+      },
+      "answer": "D",
+      "explanation": "來源：DSE-2021 PII Q42。官方選擇題答案是 D。"
+    },
+    {
+      "id": 403,
+      "section": "統計與概率",
+      "stage": 3,
+      "question": "A bag contains 7 red balls, 3 yellow balls 及 5 black balls. A child repeats drawing one ball at a time randomly from the bag without replacement until a black ball 是 drawn. 求 the probability that the child needs at most three draws",
+      "options": {
+        "A": "$\\dfrac{4}{7}$",
+        "B": "$\\dfrac{5}{9}$",
+        "C": "$\\dfrac{19}{27}$",
+        "D": "$\\dfrac{67}{91}$"
+      },
+      "answer": "D",
+      "explanation": "來源：DSE-2021 PII Q43。官方選擇題答案是 D。"
+    },
+    {
+      "id": 404,
+      "section": "統計與概率",
+      "stage": 3,
+      "question": "In an examination, the mean 的 the examination scores 是 45 marks. A boy gets 25 marks in the examination 及 his standard score 是 $-5$ 若 the standard score 的 a girl in the examination 是 $7$ 則 her examination score 是",
+      "options": {
+        "A": "4 marks",
+        "B": "53 marks",
+        "C": "73 marks",
+        "D": "80 marks"
+      },
+      "answer": "C",
+      "explanation": "來源：DSE-2021 PII Q44。官方選擇題答案是 C。"
+    },
+    {
+      "id": 405,
+      "section": "統計與概率",
+      "stage": 3,
+      "question": "已知 $ T(n)$ 是 the $ n $ th term 的 an 等差數列. 設 $ x_1$$ y_1$ 及 $ z_1$ be the median, the range 及 the variance 的 the group 的 numbers $\\{T(1),T(2),T(3),\\ldots,T(49)\\}$ 分別 while $ x_2$$ y_2$ 及 $ z_2$ be the median, the range 及 the variance 的 the group 的 numbers $\\{T(51),T(52),T(53),\\ldots,T(99)\\}$ 分別. 下列何者必定正確? I $ x_1<x_2$ II $ y_1=y_2$ III $ z_1>z_2$",
+      "options": {
+        "A": "I 只有",
+        "B": "II 只有",
+        "C": "I 及 III 只有",
+        "D": "II 及 III 只有"
+      },
+      "answer": "B",
+      "explanation": "來源：DSE-2021 PII Q45。官方選擇題答案是 B。"
     }
   ],
-  "totalQuestions": 24
+  "totalQuestions": 405
 }
