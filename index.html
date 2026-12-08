@@ -272,22 +272,8 @@
         <!-- 已解鎖完整溫習筆記卡 -->
         <div id="pokedex-unlocked" class="pokedex-unlocked hidden">
           <div class="pokedex-profile pixel-box">
-            <div class="pokedex-evo-row">
-              <div class="evo-item">
-                <div id="dex-sprite-1" class="evo-sprite"></div>
-                <span>Lv.1 藍草芽</span>
-              </div>
-              <span class="evo-arrow" aria-hidden="true">▶</span>
-              <div class="evo-item">
-                <div id="dex-sprite-2" class="evo-sprite"></div>
-                <span>Lv.2 冰寒靈</span>
-              </div>
-              <span class="evo-arrow" aria-hidden="true">▶</span>
-              <div class="evo-item">
-                <div id="dex-sprite-3" class="evo-sprite"></div>
-                <span>Lv.3 積土巨龍</span>
-              </div>
-            </div>
+            <p class="evo-note">十二道館各有自己的算靈，沒有共用進化。</p>
+            <div id="dex-lineup" class="dex-roster" aria-label="十二道館算靈"></div>
 
             <dl class="dex-meta-grid">
               <div><dt>篇名</dt><dd id="dex-title"></dd></div>
@@ -384,7 +370,7 @@
     </div>
   </div>
 
-  <script type="module" src="./app.js?v=11"></script>
+  <script type="module" src="./app.js?v=12"></script>
   <script>
     if ('serviceWorker' in navigator) {
       window.addEventListener('load', () => {

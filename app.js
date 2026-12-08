@@ -867,15 +867,19 @@ function handleThrowSpiritBall() {
 
 // ==================== 畫面 D：算靈圖鑑 ====================
 function renderDexRoster() {
-  const roster = document.getElementById('dex-roster');
-  if (!roster || !gymData) return;
-  roster.innerHTML = gymData.stages.map((st) => {
+  const boxes = [document.getElementById('dex-roster'), document.getElementById('dex-lineup')];
+  if (!gymData) return;
+  const html = gymData.stages.map((st) => {
     const owned = progress.badges.includes(`gym-${st.stage}`);
     return `<div class="dex-mon${owned ? '' : ' is-locked'}">
       ${getEnemySprite(st.enemy.spriteId)}
-      <span>${escapeHtml(st.enemy.name)}</span>
+      <span>第 ${st.stage} 館</span>
+      <strong>${escapeHtml(st.enemy.name)}</strong>
     </div>`;
   }).join('');
+  boxes.forEach((node) => {
+    if (node) node.innerHTML = html;
+  });
 }
 
 function renderPokedex() {
@@ -889,13 +893,9 @@ function renderPokedex() {
   el.pokedexUnlocked.classList.toggle('hidden', !unlocked);
 
   if (!unlocked) {
-    el.pokedexSilhouette.innerHTML = getEnemySprite('stage3');
+    if (el.pokedexSilhouette) el.pokedexSilhouette.innerHTML = getEnemySprite('gym12');
     return;
   }
-
-  el.dexSprite1.innerHTML = getEnemySprite('stage1');
-  el.dexSprite2.innerHTML = getEnemySprite('stage2');
-  el.dexSprite3.innerHTML = getEnemySprite('stage3');
 
   el.dexTitle.textContent = gymData.title;
   el.dexAuthor.textContent = gymData.author;
