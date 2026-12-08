@@ -339,18 +339,23 @@ function showScreen(name) {
 }
 
 function syncMuteButton() {
+  if (!el.btnMute) return;
   const muted = audio.isMuted();
   el.btnMute.setAttribute('aria-pressed', String(muted));
-  el.muteIcon.textContent = muted ? '🔇' : '🔊';
-  el.muteText.textContent = muted ? '已靜音' : '音效開';
+  if (el.muteIcon) el.muteIcon.textContent = muted ? '🔇' : '🔊';
+  if (el.muteText) el.muteText.textContent = muted ? '已靜音' : '音效開';
 }
 
 function syncModeButtons() {
   const isQuick = selectedMode === 'quick';
-  el.modeQuick.classList.toggle('active', isQuick);
-  el.modeQuick.setAttribute('aria-checked', String(isQuick));
-  el.modeAll.classList.toggle('active', !isQuick);
-  el.modeAll.setAttribute('aria-checked', String(!isQuick));
+  if (el.modeQuick) {
+    el.modeQuick.classList.toggle('active', isQuick);
+    el.modeQuick.setAttribute('aria-checked', String(isQuick));
+  }
+  if (el.modeAll) {
+    el.modeAll.classList.toggle('active', !isQuick);
+    el.modeAll.setAttribute('aria-checked', String(!isQuick));
+  }
 }
 
 // ==================== 畫面 A：主頁渲染 ====================
@@ -794,56 +799,60 @@ function enterDefeatScreen() {
   showScreen('defeat');
 }
 
+function listen(node, type, handler) {
+  if (node) node.addEventListener(type, handler);
+}
+
 // ==================== 事件綁定與初始化 ====================
 function bindEvents() {
-  el.btnMute.addEventListener('click', () => {
+  listen(el.btnMute, 'click', () => {
     audio.toggleMute();
     syncMuteButton();
   });
 
-  el.btnBackHome.addEventListener('click', () => {
+  listen(el.btnBackHome, 'click', () => {
     audio.playClick();
-    el.modalExplanation.classList.add('hidden');
+    if (el.modalExplanation) el.modalExplanation.classList.add('hidden');
     showScreen('home');
   });
 
-  el.modeQuick.addEventListener('click', () => {
+  listen(el.modeQuick, 'click', () => {
     audio.playClick();
     selectedMode = 'quick';
     syncModeButtons();
   });
 
-  el.modeAll.addEventListener('click', () => {
+  listen(el.modeAll, 'click', () => {
     audio.playClick();
     selectedMode = 'all';
     syncModeButtons();
   });
 
-  el.btnEnterGym.addEventListener('click', startGymBattle);
-  el.btnPokedexGoGym.addEventListener('click', startGymBattle);
-  el.btnRetryGym.addEventListener('click', startGymBattle);
+  listen(el.btnEnterGym, 'click', startGymBattle);
+  listen(el.btnPokedexGoGym, 'click', startGymBattle);
+  listen(el.btnRetryGym, 'click', startGymBattle);
 
-  el.btnOpenPokedex.addEventListener('click', () => {
+  listen(el.btnOpenPokedex, 'click', () => {
     audio.playClick();
     showScreen('pokedex');
   });
 
-  el.btnCapturePokedex.addEventListener('click', () => {
+  listen(el.btnCapturePokedex, 'click', () => {
     audio.playClick();
     showScreen('pokedex');
   });
 
-  el.btnCaptureHome.addEventListener('click', () => {
+  listen(el.btnCaptureHome, 'click', () => {
     audio.playClick();
     showScreen('home');
   });
 
-  el.btnDefeatHome.addEventListener('click', () => {
+  listen(el.btnDefeatHome, 'click', () => {
     audio.playClick();
     showScreen('home');
   });
 
-  el.btnResetProgress.addEventListener('click', () => {
+  listen(el.btnResetProgress, 'click', () => {
     audio.playClick();
     if (el.btnResetProgress.dataset.armed !== 'true') {
       el.btnResetProgress.dataset.armed = 'true';
@@ -861,31 +870,56 @@ function bindEvents() {
     renderHome();
   });
 
-  el.dialogBox.addEventListener('click', () => {
+  listen(el.dialogBox, 'click', () => {
     if (typewriterTimer) {
       finishTypewriter();
     }
   });
 
   el.optionBtns.forEach((btn) => {
+    if (!btn) return;
     btn.addEventListener('click', () => {
       const idx = Number(btn.dataset.index);
       handleOptionSelect(idx);
     });
   });
 
-  el.btnCorrectContinue.addEventListener('click', advanceBattle);
+  listen(el.btnCorrectContinue, 'click', advanceBattle);
 
-  el.btnModalContinue.addEventListener('click', () => {
+  listen(el.btnModalContinue, 'click', () => {
     el.modalExplanation.classList.add('hidden');
     advanceBattle();
   });
 
-  el.btnThrowBall.addEventListener('click', handleThrowSpiritBall);
-  el.btnUsePotion.addEventListener('click', handleUsePotion);
+  listen(el.btnThrowBall, 'click', handleThrowSpiritBall);
+  listen(el.btnUsePotion, 'click', handleUsePotion);
+}
+
+function reloadFreshShell() {
+  const url = new URL(location.href);
+  if (url.searchParams.get('build') === '3') return false;
+  url.searchParams.set('build', '3');
+  location.replace(url.href);
+  return true;
 }
 
 async function init() {
+  // 重新抓 DOM。若模組太早執行，頂層抓到的會是 null，靜音鍵 setAttribute 會把整段初始化打斷。
+  el.btnBackHome = document.getElementById('btn-back-home');
+  el.btnMute = document.getElementById('btn-mute');
+  el.muteIcon = document.getElementById('mute-icon');
+  el.muteText = document.getElementById('mute-text');
+  el.modeQuick = document.getElementById('mode-quick');
+  el.modeAll = document.getElementById('mode-all');
+  el.btnEnterGym = document.getElementById('btn-enter-gym');
+  el.screens.home = document.getElementById('screen-home');
+  el.screens.battle = document.getElementById('screen-battle');
+
+  // 舊版頁面沒有靜音鍵，新 app.js 會在 setAttribute 炸掉，按鈕因此沒綁上。
+  if (!el.btnMute || !el.screens.battle) {
+    if (reloadFreshShell()) return;
+  }
+
   syncMuteButton();
   bindEvents();
 
