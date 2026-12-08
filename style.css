@@ -407,6 +407,69 @@ body {
   gap: 10px;
 }
 
+.gym-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.gym-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  text-align: left;
+  background: #fffdf6;
+  color: var(--ink);
+  border: 3px solid var(--ink);
+  padding: 8px 10px;
+  min-height: 72px;
+  cursor: pointer;
+  font-family: var(--font-readable-zh);
+  box-shadow: 3px 3px 0 rgba(24, 32, 44, 0.2);
+}
+
+.gym-card:active {
+  transform: translate(1px, 1px);
+  box-shadow: 1px 1px 0 rgba(24, 32, 44, 0.2);
+}
+
+.gym-card.owned {
+  background: #e7f6df;
+}
+
+.gym-no {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--primary);
+}
+
+.gym-topic {
+  font-size: 0.95rem;
+  line-height: 1.25;
+}
+
+.gym-meta {
+  font-size: 0.75rem;
+  color: var(--ink-soft);
+}
+
+@media (max-width: 540px) {
+  .gym-list {
+    grid-template-columns: 1fr 1fr;
+    gap: 6px;
+  }
+
+  .gym-card {
+    min-height: 68px;
+    padding: 7px 8px;
+  }
+
+  .gym-topic {
+    font-size: 0.88rem;
+  }
+}
+
 .home-footer {
   margin-top: auto;
   text-align: center;

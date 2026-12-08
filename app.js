@@ -11,7 +11,7 @@ import {
 const PROGRESS_STORAGE_KEY = 'chinesemon_progress_v1';
 const OPTION_LABELS = ['A', 'B', 'C', 'D'];
 const TOTAL_GYMS = 12;
-const QUICK_MODE_PER_STAGE = 3;
+const QUICK_MODE_PER_STAGE = 5;
 
 const STAGE_VISUAL_META = {
   1: { spriteId: 'stage1', attackName: '指數爆發', isBoss: false },
@@ -260,10 +260,11 @@ function normalizeGymData(raw) {
       enemy: {
         name: st.enemy?.name || st.enemyName || `第 ${stageNum} 關算靈`,
         level: st.enemy?.level || st.level || stageNum,
-        element: st.enemy?.element || elementType,
+        element: (st.sections && st.sections[0]) || st.enemy?.element || elementType,
         spriteId: st.enemy?.spriteId || visual.spriteId,
         attackName: st.enemy?.attackName || visual.attackName
       },
+      topic: (st.sections && st.sections[0]) || st.description || `第 ${stageNum} 道館`,
       questions: normalizedQs
     };
   });
@@ -289,21 +290,18 @@ function normalizeGymData(raw) {
 }
 
 // 依模式組裝本場對戰題目（快速精選戰自動排除獨立出現的「承上題」以免語境斷裂）
-function buildBattleStages(mode) {
-  return gymData.stages.map((st) => {
-    let picked;
-    if (mode === 'all') {
-      picked = [...st.questions];
-    } else {
-      const standalone = st.questions.filter((q) => !q.question.startsWith('承上題'));
-      const pool = standalone.length >= QUICK_MODE_PER_STAGE ? standalone : st.questions;
-      picked = shuffleArray(pool).slice(0, Math.min(QUICK_MODE_PER_STAGE, pool.length));
-    }
-    return {
-      ...st,
-      questions: picked
-    };
-  });
+function buildBattleStages(mode, stageNum) {
+  const st = gymData.stages.find((item) => item.stage === Number(stageNum));
+  if (!st) return [];
+  let picked;
+  if (mode === 'all') {
+    picked = [...st.questions];
+  } else {
+    const standalone = st.questions.filter((q) => !String(q.question).startsWith('承上題'));
+    const pool = standalone.length ? standalone : st.questions;
+    picked = shuffleArray(pool).slice(0, Math.min(QUICK_MODE_PER_STAGE, pool.length));
+  }
+  return [{ ...st, questions: picked }];
 }
 
 // ==================== 本地存檔工具 ====================
@@ -389,17 +387,18 @@ function renderHome() {
   el.homeEnemySprite.innerHTML = getEnemySprite('stage1');
   el.homeBadgeIcon.innerHTML = getBadgeSprite();
 
-  const hasQuanxueBadge = progress.badges.includes(gymData.badge.id);
-  el.homeBadgeIcon.classList.toggle('locked', !hasQuanxueBadge);
-  el.homeBadgeCount.textContent = `${progress.badges.length} / ${gymData.totalGyms}`;
+  const owned = progress.badges.filter((id) => String(id).startsWith('gym-')).length;
+  el.homeBadgeCount.textContent = `${owned} / ${gymData.totalGyms}`;
   el.homeBestAccuracy.textContent =
     progress.bestAccuracy !== null ? `${progress.bestAccuracy}%` : '--%';
 
   if (el.homeBankInfo) {
-    el.homeBankInfo.textContent = `MVP 篇章：《數學核心》（${gymData.totalQuestions} 題完整題庫）`;
+    el.homeBankInfo.textContent = `十二道館，共 ${gymData.totalQuestions} 題`;
   }
-  el.modeAll.textContent = `📚 全題庫特訓（${gymData.totalQuestions} 題・含補血）`;
+  if (el.modeQuick) el.modeQuick.textContent = '⚡ 精選 5 題';
+  if (el.modeAll) el.modeAll.textContent = '📚 本館全部題目';
   syncModeButtons();
+  renderGymList();
 
   // 還原重置按鈕文字
   clearTimeout(resetConfirmTimer);
@@ -409,11 +408,29 @@ function renderHome() {
 }
 
 // ==================== 畫面 B：回合制戰鬥 ====================
-function startGymBattle() {
+function renderGymList() {
+  const list = document.getElementById('gym-list');
+  if (!list || !gymData) return;
+  list.innerHTML = gymData.stages.map((st) => {
+    const owned = progress.badges.includes(`gym-${st.stage}`);
+    const count = st.questions.length;
+    return `<button class="gym-card${owned ? ' owned' : ''}" type="button" data-stage="${st.stage}" ${count ? '' : 'disabled'}>
+      <span class="gym-no">第 ${st.stage} 道館${owned ? '・已過關' : ''}</span>
+      <strong class="gym-topic">${escapeHtml(st.topic)}</strong>
+      <span class="gym-meta">${escapeHtml(st.enemy.name)}・${count} 題</span>
+    </button>`;
+  }).join('');
+}
+
+function startGymBattle(stageNum) {
+  const stage = Number(stageNum);
+  if (!stage || !gymData) return;
   audio.playClick();
+  battle.gymStage = stage;
   battle.mode = selectedMode;
   battle.potions = selectedMode === 'all' ? 3 : 0;
-  battle.runStages = buildBattleStages(selectedMode);
+  battle.runStages = buildBattleStages(selectedMode, stage);
+  if (!battle.runStages.length || !battle.runStages[0].questions.length) return;
   battle.stageIndex = 0;
   battle.questionIndexInStage = 0;
   battle.globalQuestionIndex = 0;
@@ -453,7 +470,7 @@ function loadStageEnemy() {
   el.enemyName.textContent = enemy.name;
   el.enemyLevel.textContent = `LV.${enemy.level}`;
   el.enemyElement.textContent = enemy.element;
-  el.stageIndicator.textContent = `第 ${stage.stage}/${battle.runStages.length} 關`;
+  el.stageIndicator.textContent = `第 ${stage.stage} 道館・${stage.topic || ''}`;
 
   el.enemySpriteBox.innerHTML = getEnemySprite(enemy.spriteId);
   el.enemySpriteBox.classList.toggle('boss-size', Boolean(stage.isBoss));
@@ -785,21 +802,22 @@ function enterCaptureScreen() {
     saveProgress();
   }
 
-  el.captureTitle.textContent = `擊敗館主荀子與「積土巨龍」！`;
-  el.captureTargetSprite.innerHTML = getEnemySprite('stage3');
+  const stage = battle.runStages[0];
+  el.captureTitle.textContent = `擊敗第 ${stage.stage} 道館「${stage.enemy.name}」！`;
+  el.captureTargetSprite.innerHTML = getEnemySprite(stage.enemy.spriteId);
   el.captureTargetSprite.classList.remove('absorbed');
   el.captureBallWrap.innerHTML = getSpiritBallSprite();
   el.captureBallWrap.className = 'capture-ball-wrap hidden';
   el.captureStars.classList.add('hidden');
   el.captureMessage.textContent =
-    '算靈已被削弱！點擊下方按鈕投擲「算靈球」收服它，並領取《數學核心》徽章！';
+    `「${stage.enemy.name}」已被削弱。投擲算靈球，領取「${stage.topic}」徽章。`;
 
   el.btnThrowBall.disabled = false;
   el.btnThrowBall.classList.remove('hidden');
   el.badgeAwardPanel.classList.add('hidden');
 
   el.awardBadgeSprite.innerHTML = getBadgeSprite();
-  el.awardBadgeName.textContent = gymData.badge.name;
+  el.awardBadgeName.textContent = `${stage.topic}徽章`;
   el.awardAccuracySummary.textContent = `本次答對 ${battle.correctCount} / ${battle.totalQuestions} 題（答對率 ${accuracy}%）`;
 
   showScreen('capture');
@@ -822,10 +840,12 @@ function handleThrowSpiritBall() {
     el.captureBallWrap.classList.remove('shaking');
     el.captureBallWrap.classList.add('caught');
     el.captureStars.classList.remove('hidden');
-    el.captureMessage.textContent = `太好了！成功收服「${gymData.spiritName}」，並解鎖《數學核心》算靈圖鑑！`;
+    const stage = battle.runStages[0];
+    el.captureMessage.textContent = `太好了！成功收服「${stage.enemy.name}」，解鎖「${stage.topic}」徽章！`;
 
-    if (!progress.badges.includes(gymData.badge.id)) {
-      progress.badges.push(gymData.badge.id);
+    const badgeId = `gym-${stage.stage}`;
+    if (!progress.badges.includes(badgeId)) {
+      progress.badges.push(badgeId);
     }
     if (!progress.unlockedDex.includes(gymData.id)) {
       progress.unlockedDex.push(gymData.id);
@@ -946,9 +966,19 @@ function bindEvents() {
     syncModeButtons();
   });
 
-  listen(el.btnEnterGym, 'click', startGymBattle);
-  listen(el.btnPokedexGoGym, 'click', startGymBattle);
-  listen(el.btnRetryGym, 'click', startGymBattle);
+  const gymList = document.getElementById('gym-list');
+  if (gymList) {
+    gymList.addEventListener('click', (event) => {
+      const card = event.target.closest('[data-stage]');
+      if (!card || card.disabled) return;
+      startGymBattle(Number(card.dataset.stage));
+    });
+  }
+  listen(el.btnPokedexGoGym, 'click', () => {
+    audio.playClick();
+    showScreen('home');
+  });
+  listen(el.btnRetryGym, 'click', () => startGymBattle(battle.gymStage));
 
   listen(el.btnOpenPokedex, 'click', () => {
     audio.playClick();
@@ -1162,7 +1192,7 @@ async function init() {
   bindEvents();
 
   try {
-    const res = await fetch('./data/math.json?v=8');
+    const res = await fetch('./data/math.json?v=9');
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     const raw = await res.json();
     gymData = normalizeGymData(raw);
