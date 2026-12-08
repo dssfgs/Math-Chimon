@@ -149,7 +149,8 @@
         "D": "$ y=8$"
       },
       "answer": "B",
-      "explanation": "來源：DSE-2013 PII Q07。官方選擇題答案是 B。"
+      "explanation": "來源：DSE-2013 PII Q07。官方選擇題答案是 B。",
+      "figure": "./figures/dse-2013-pii-q07.svg"
     },
     {
       "id": 8,
@@ -247,7 +248,8 @@
         "D": "I, II 及 III"
       },
       "answer": "D",
-      "explanation": "來源：DSE-2013 PII Q14。官方選擇題答案是 D。"
+      "explanation": "來源：DSE-2013 PII Q14。官方選擇題答案是 D。",
+      "figure": "./figures/dse-2013-pii-q14.svg"
     },
     {
       "id": 15,
@@ -261,7 +263,8 @@
         "D": "$16$"
       },
       "answer": "B",
-      "explanation": "來源：DSE-2013 PII Q15。官方選擇題答案是 B。"
+      "explanation": "來源：DSE-2013 PII Q15。官方選擇題答案是 B。",
+      "figure": "./figures/dse-2013-pii-q15.svg"
     },
     {
       "id": 16,
@@ -275,7 +278,8 @@
         "D": "$1.07 cm^2$"
       },
       "answer": "B",
-      "explanation": "來源：DSE-2013 PII Q16。官方選擇題答案是 B。"
+      "explanation": "來源：DSE-2013 PII Q16。官方選擇題答案是 B。",
+      "figure": "./figures/dse-2013-pii-q16.svg"
     },
     {
       "id": 17,
@@ -289,7 +293,8 @@
         "D": "$51\\pi cm^2$"
       },
       "answer": "B",
-      "explanation": "來源：DSE-2013 PII Q17。官方選擇題答案是 B。"
+      "explanation": "來源：DSE-2013 PII Q17。官方選擇題答案是 B。",
+      "figure": "./figures/dse-2013-pii-q17.svg"
     },
     {
       "id": 18,
@@ -303,7 +308,8 @@
         "D": "$320 cm^2$"
       },
       "answer": "C",
-      "explanation": "來源：DSE-2013 PII Q18。官方選擇題答案是 C。"
+      "explanation": "來源：DSE-2013 PII Q18。官方選擇題答案是 C。",
+      "figure": "./figures/dse-2013-pii-q18.svg"
     },
     {
       "id": 19,
@@ -317,7 +323,8 @@
         "D": "$74^\\circ $"
       },
       "answer": "C",
-      "explanation": "來源：DSE-2013 PII Q19。官方選擇題答案是 C。"
+      "explanation": "來源：DSE-2013 PII Q19。官方選擇題答案是 C。",
+      "figure": "./figures/dse-2013-pii-q19.svg"
     },
     {
       "id": 20,
@@ -331,7 +338,8 @@
         "D": "S $27^\\circ $ E"
       },
       "answer": "D",
-      "explanation": "來源：DSE-2013 PII Q20。官方選擇題答案是 D。"
+      "explanation": "來源：DSE-2013 PII Q20。官方選擇題答案是 D。",
+      "figure": "./figures/dse-2013-pii-q20.svg"
     },
     {
       "id": 21,
@@ -443,7 +451,8 @@
         "D": "$ y $ 正變於 $ x^{-3}$"
       },
       "answer": "A",
-      "explanation": "來源：DSE-2013 PII Q28。官方選擇題答案是 A。"
+      "explanation": "來源：DSE-2013 PII Q28。官方選擇題答案是 A。",
+      "figure": "./figures/dse-2013-pii-q28.svg"
     },
     {
       "id": 29,
@@ -457,7 +466,8 @@
         "D": "圖像 D（見試卷）"
       },
       "answer": "D",
-      "explanation": "來源：DSE-2013 PII Q29。官方選擇題答案是 D。"
+      "explanation": "來源：DSE-2013 PII Q29。官方選擇題答案是 D。",
+      "figure": "./figures/dse-2013-pii-q29.svg"
     },
     {
       "id": 30,
@@ -471,7 +481,8 @@
         "D": "$\\theta=36^\\circ $"
       },
       "answer": "B",
-      "explanation": "來源：DSE-2013 PII Q30。官方選擇題答案是 B。"
+      "explanation": "來源：DSE-2013 PII Q30。官方選擇題答案是 B。",
+      "figure": "./figures/dse-2013-pii-q30.svg"
     },
     {
       "id": 31,
@@ -499,7 +510,8 @@
         "D": "圖像 D（見試卷）"
       },
       "answer": "B",
-      "explanation": "來源：DSE-2013 PII Q32。官方選擇題答案是 B。"
+      "explanation": "來源：DSE-2013 PII Q32。官方選擇題答案是 B。",
+      "figure": "./figures/dse-2013-pii-q32.svg"
     },
     {
       "id": 33,
@@ -597,7 +609,8 @@
         "D": "I, II 及 III"
       },
       "answer": "A",
-      "explanation": "來源：DSE-2013 PII Q39。官方選擇題答案是 A。"
+      "explanation": "來源：DSE-2013 PII Q39。官方選擇題答案是 A。",
+      "figure": "./figures/dse-2013-pii-q39.svg"
     },
     {
       "id": 40,
@@ -625,7 +638,8 @@
         "D": "$34^\\circ $"
       },
       "answer": "D",
-      "explanation": "來源：DSE-2013 PII Q41。官方選擇題答案是 D。"
+      "explanation": "來源：DSE-2013 PII Q41。官方選擇題答案是 D。",
+      "figure": "./figures/dse-2013-pii-q41.svg"
     },
     {
       "id": 42,
@@ -765,7 +779,8 @@
         "D": "$ a < 0$ 及 $ b < 0$"
       },
       "answer": "D",
-      "explanation": "來源：DSE-2012 PII Q06。官方選擇題答案是 D。"
+      "explanation": "來源：DSE-2012 PII Q06。官方選擇題答案是 D。",
+      "figure": "./figures/dse-2012-pii-q06.svg"
     },
     {
       "id": 52,
@@ -849,7 +864,8 @@
         "D": "$37$"
       },
       "answer": "B",
-      "explanation": "來源：DSE-2012 PII Q12。官方選擇題答案是 B。"
+      "explanation": "來源：DSE-2012 PII Q12。官方選擇題答案是 B。",
+      "figure": "./figures/dse-2012-pii-q12.svg"
     },
     {
       "id": 58,
@@ -891,7 +907,8 @@
         "D": "$288 cm^2$"
       },
       "answer": "A",
-      "explanation": "來源：DSE-2012 PII Q15。官方選擇題答案是 A。"
+      "explanation": "來源：DSE-2012 PII Q15。官方選擇題答案是 A。",
+      "figure": "./figures/dse-2012-pii-q15.svg"
     },
     {
       "id": 61,
@@ -905,7 +922,8 @@
         "D": "$40 cm $"
       },
       "answer": "B",
-      "explanation": "來源：DSE-2012 PII Q16。官方選擇題答案是 B。"
+      "explanation": "來源：DSE-2012 PII Q16。官方選擇題答案是 B。",
+      "figure": "./figures/dse-2012-pii-q16.svg"
     },
     {
       "id": 62,
@@ -919,7 +937,8 @@
         "D": "$21 cm^2$"
       },
       "answer": "B",
-      "explanation": "來源：DSE-2012 PII Q17。官方選擇題答案是 B。"
+      "explanation": "來源：DSE-2012 PII Q17。官方選擇題答案是 B。",
+      "figure": "./figures/dse-2012-pii-q17.svg"
     },
     {
       "id": 63,
@@ -933,7 +952,8 @@
         "D": "$\\dfrac{\\ell\\cos\\beta}{\\sin\\alpha}$"
       },
       "answer": "A",
-      "explanation": "來源：DSE-2012 PII Q18。官方選擇題答案是 A。"
+      "explanation": "來源：DSE-2012 PII Q18。官方選擇題答案是 A。",
+      "figure": "./figures/dse-2012-pii-q18.svg"
     },
     {
       "id": 64,
@@ -961,7 +981,8 @@
         "D": "$138^{\\circ}$"
       },
       "answer": "C",
-      "explanation": "來源：DSE-2012 PII Q20。官方選擇題答案是 C。"
+      "explanation": "來源：DSE-2012 PII Q20。官方選擇題答案是 C。",
+      "figure": "./figures/dse-2012-pii-q20.svg"
     },
     {
       "id": 66,
@@ -975,7 +996,8 @@
         "D": "$(12\\pi + 9\\sqrt{3}) cm^2$"
       },
       "answer": "D",
-      "explanation": "來源：DSE-2012 PII Q21。官方選擇題答案是 D。"
+      "explanation": "來源：DSE-2012 PII Q21。官方選擇題答案是 D。",
+      "figure": "./figures/dse-2012-pii-q21.svg"
     },
     {
       "id": 67,
@@ -1031,7 +1053,8 @@
         "D": "II, III 及 IV 只有"
       },
       "answer": "C",
-      "explanation": "來源：DSE-2012 PII Q25。官方選擇題答案是 C。"
+      "explanation": "來源：DSE-2012 PII Q25。官方選擇題答案是 C。",
+      "figure": "./figures/dse-2012-pii-q25.svg"
     },
     {
       "id": 71,
@@ -1045,7 +1068,8 @@
         "D": "I, II 及 III"
       },
       "answer": "A",
-      "explanation": "來源：DSE-2012 PII Q26。官方選擇題答案是 A。"
+      "explanation": "來源：DSE-2012 PII Q26。官方選擇題答案是 A。",
+      "figure": "./figures/dse-2012-pii-q26.svg"
     },
     {
       "id": 72,
@@ -1087,7 +1111,8 @@
         "D": "$2.09$"
       },
       "answer": "B",
-      "explanation": "來源：DSE-2012 PII Q29。官方選擇題答案是 B。"
+      "explanation": "來源：DSE-2012 PII Q29。官方選擇題答案是 B。",
+      "figure": "./figures/dse-2012-pii-q29.svg"
     },
     {
       "id": 75,
@@ -1129,7 +1154,8 @@
         "D": "$81$"
       },
       "answer": "C",
-      "explanation": "來源：DSE-2012 PII Q32。官方選擇題答案是 C。"
+      "explanation": "來源：DSE-2012 PII Q32。官方選擇題答案是 C。",
+      "figure": "./figures/dse-2012-pii-q32.svg"
     },
     {
       "id": 78,
@@ -1185,7 +1211,8 @@
         "D": "I, II 及 III"
       },
       "answer": "D",
-      "explanation": "來源：DSE-2012 PII Q36。官方選擇題答案是 D。"
+      "explanation": "來源：DSE-2012 PII Q36。官方選擇題答案是 D。",
+      "figure": "./figures/dse-2012-pii-q36.svg"
     },
     {
       "id": 82,
@@ -1213,7 +1240,8 @@
         "D": "圖像 D（見試卷）"
       },
       "answer": "C",
-      "explanation": "來源：DSE-2012 PII Q38。官方選擇題答案是 C。"
+      "explanation": "來源：DSE-2012 PII Q38。官方選擇題答案是 C。",
+      "figure": "./figures/dse-2012-pii-q38.svg"
     },
     {
       "id": 84,
@@ -1227,7 +1255,8 @@
         "D": "the graph 的 $ y = 4 + 3\\cos 2x^{\\circ}$"
       },
       "answer": "D",
-      "explanation": "來源：DSE-2012 PII Q39。官方選擇題答案是 D。"
+      "explanation": "來源：DSE-2012 PII Q39。官方選擇題答案是 D。",
+      "figure": "./figures/dse-2012-pii-q39.svg"
     },
     {
       "id": 85,
@@ -1241,7 +1270,8 @@
         "D": "$71^{\\circ}$"
       },
       "answer": "D",
-      "explanation": "來源：DSE-2012 PII Q40。官方選擇題答案是 D。"
+      "explanation": "來源：DSE-2012 PII Q40。官方選擇題答案是 D。",
+      "figure": "./figures/dse-2012-pii-q40.svg"
     },
     {
       "id": 86,
@@ -1255,7 +1285,8 @@
         "D": "$54^{\\circ}$"
       },
       "answer": "C",
-      "explanation": "來源：DSE-2012 PII Q41。官方選擇題答案是 C。"
+      "explanation": "來源：DSE-2012 PII Q41。官方選擇題答案是 C。",
+      "figure": "./figures/dse-2012-pii-q41.svg"
     },
     {
       "id": 87,
@@ -1381,7 +1412,8 @@
         "D": "$ m>0$ 及 $ n>0$"
       },
       "answer": "C",
-      "explanation": "來源：DSE-2014 PII Q05。官方選擇題答案是 C。"
+      "explanation": "來源：DSE-2014 PII Q05。官方選擇題答案是 C。",
+      "figure": "./figures/dse-2014-pii-q05.svg"
     },
     {
       "id": 96,
@@ -1521,7 +1553,8 @@
         "D": "$224$ cm $^{2}$"
       },
       "answer": "C",
-      "explanation": "來源：DSE-2014 PII Q15。官方選擇題答案是 C。"
+      "explanation": "來源：DSE-2014 PII Q15。官方選擇題答案是 C。",
+      "figure": "./figures/dse-2014-pii-q15.svg"
     },
     {
       "id": 106,
@@ -1535,7 +1568,8 @@
         "D": "$73^{\\circ}$"
       },
       "answer": "C",
-      "explanation": "來源：DSE-2014 PII Q16。官方選擇題答案是 C。"
+      "explanation": "來源：DSE-2014 PII Q16。官方選擇題答案是 C。",
+      "figure": "./figures/dse-2014-pii-q16.svg"
     },
     {
       "id": 107,
@@ -1549,7 +1583,8 @@
         "D": "$33$ cm $^{2}$"
       },
       "answer": "D",
-      "explanation": "來源：DSE-2014 PII Q17。官方選擇題答案是 D。"
+      "explanation": "來源：DSE-2014 PII Q17。官方選擇題答案是 D。",
+      "figure": "./figures/dse-2014-pii-q17.svg"
     },
     {
       "id": 108,
@@ -1563,7 +1598,8 @@
         "D": "$\\dfrac{\\ell\\tan\\theta}{\\cos\\theta}$"
       },
       "answer": "A",
-      "explanation": "來源：DSE-2014 PII Q18。官方選擇題答案是 A。"
+      "explanation": "來源：DSE-2014 PII Q18。官方選擇題答案是 A。",
+      "figure": "./figures/dse-2014-pii-q18.svg"
     },
     {
       "id": 109,
@@ -1591,7 +1627,8 @@
         "D": "$76^{\\circ}$"
       },
       "answer": "B",
-      "explanation": "來源：DSE-2014 PII Q20。官方選擇題答案是 B。"
+      "explanation": "來源：DSE-2014 PII Q20。官方選擇題答案是 B。",
+      "figure": "./figures/dse-2014-pii-q20.svg"
     },
     {
       "id": 111,
@@ -1605,7 +1642,8 @@
         "D": "$142^{\\circ}$"
       },
       "answer": "A",
-      "explanation": "來源：DSE-2014 PII Q21。官方選擇題答案是 A。"
+      "explanation": "來源：DSE-2014 PII Q21。官方選擇題答案是 A。",
+      "figure": "./figures/dse-2014-pii-q21.svg"
     },
     {
       "id": 112,
@@ -1661,7 +1699,8 @@
         "D": "I, II 及 III"
       },
       "answer": "D",
-      "explanation": "來源：DSE-2014 PII Q25。官方選擇題答案是 D。"
+      "explanation": "來源：DSE-2014 PII Q25。官方選擇題答案是 D。",
+      "figure": "./figures/dse-2014-pii-q25.svg"
     },
     {
       "id": 116,
@@ -1717,7 +1756,8 @@
         "D": "$ 港幣135$"
       },
       "answer": "C",
-      "explanation": "來源：DSE-2014 PII Q29。官方選擇題答案是 C。"
+      "explanation": "來源：DSE-2014 PII Q29。官方選擇題答案是 C。",
+      "figure": "./figures/dse-2014-pii-q29.svg"
     },
     {
       "id": 120,
@@ -1759,7 +1799,8 @@
         "D": "I, II 及 III"
       },
       "answer": "C",
-      "explanation": "來源：DSE-2014 PII Q32。官方選擇題答案是 C。"
+      "explanation": "來源：DSE-2014 PII Q32。官方選擇題答案是 C。",
+      "figure": "./figures/dse-2014-pii-q32.svg"
     },
     {
       "id": 123,
@@ -1843,7 +1884,8 @@
         "D": "圖像 D（見試卷）"
       },
       "answer": "A",
-      "explanation": "來源：DSE-2014 PII Q38。官方選擇題答案是 A。"
+      "explanation": "來源：DSE-2014 PII Q38。官方選擇題答案是 A。",
+      "figure": "./figures/dse-2014-pii-q38.svg"
     },
     {
       "id": 129,
@@ -1871,7 +1913,8 @@
         "D": "$\\dfrac{17}{15}$"
       },
       "answer": "D",
-      "explanation": "來源：DSE-2014 PII Q40。官方選擇題答案是 D。"
+      "explanation": "來源：DSE-2014 PII Q40。官方選擇題答案是 D。",
+      "figure": "./figures/dse-2014-pii-q40.svg"
     },
     {
       "id": 131,
@@ -1885,7 +1928,8 @@
         "D": "$62^{\\circ}$"
       },
       "answer": "C",
-      "explanation": "來源：DSE-2014 PII Q41。官方選擇題答案是 C。"
+      "explanation": "來源：DSE-2014 PII Q41。官方選擇題答案是 C。",
+      "figure": "./figures/dse-2014-pii-q41.svg"
     },
     {
       "id": 132,
@@ -2137,7 +2181,8 @@
         "D": "I, II 及 III"
       },
       "answer": "C",
-      "explanation": "來源：DSE-2026 PII Q14。官方選擇題答案是 C。"
+      "explanation": "來源：DSE-2026 PII Q14。官方選擇題答案是 C。",
+      "figure": "./figures/dse-2026-pii-q14.svg"
     },
     {
       "id": 150,
@@ -2193,7 +2238,8 @@
         "D": "$285$ cm $^{2}$"
       },
       "answer": "C",
-      "explanation": "來源：DSE-2026 PII Q18。官方選擇題答案是 C。"
+      "explanation": "來源：DSE-2026 PII Q18。官方選擇題答案是 C。",
+      "figure": "./figures/dse-2026-pii-q18.svg"
     },
     {
       "id": 154,
@@ -2221,7 +2267,8 @@
         "D": "$20$ cm"
       },
       "answer": "B",
-      "explanation": "來源：DSE-2026 PII Q20。官方選擇題答案是 B。"
+      "explanation": "來源：DSE-2026 PII Q20。官方選擇題答案是 B。",
+      "figure": "./figures/dse-2026-pii-q20.svg"
     },
     {
       "id": 156,
@@ -2249,7 +2296,8 @@
         "D": "$ p+q+r=180^{\\circ}$"
       },
       "answer": "C",
-      "explanation": "來源：DSE-2026 PII Q22。官方選擇題答案是 C。"
+      "explanation": "來源：DSE-2026 PII Q22。官方選擇題答案是 C。",
+      "figure": "./figures/dse-2026-pii-q22.svg"
     },
     {
       "id": 158,
@@ -2291,7 +2339,8 @@
         "D": "$49^{\\circ}$"
       },
       "answer": "B",
-      "explanation": "來源：DSE-2026 PII Q25。官方選擇題答案是 B。"
+      "explanation": "來源：DSE-2026 PII Q25。官方選擇題答案是 B。",
+      "figure": "./figures/dse-2026-pii-q25.svg"
     },
     {
       "id": 161,
@@ -2473,7 +2522,8 @@
         "D": "$72^{\\circ}$"
       },
       "answer": "B",
-      "explanation": "來源：DSE-2026 PII Q38。官方選擇題答案是 B。"
+      "explanation": "來源：DSE-2026 PII Q38。官方選擇題答案是 B。",
+      "figure": "./figures/dse-2026-pii-q38.svg"
     },
     {
       "id": 174,
@@ -2487,7 +2537,8 @@
         "D": "$38^{\\circ}$"
       },
       "answer": "A",
-      "explanation": "來源：DSE-2026 PII Q39。官方選擇題答案是 A。"
+      "explanation": "來源：DSE-2026 PII Q39。官方選擇題答案是 A。",
+      "figure": "./figures/dse-2026-pii-q39.svg"
     },
     {
       "id": 175,
@@ -2501,7 +2552,8 @@
         "D": "$\\dfrac{2\\sqrt{2}}{3}$"
       },
       "answer": "D",
-      "explanation": "來源：DSE-2026 PII Q40。官方選擇題答案是 D。"
+      "explanation": "來源：DSE-2026 PII Q40。官方選擇題答案是 D。",
+      "figure": "./figures/dse-2026-pii-q40.svg"
     },
     {
       "id": 176,
@@ -2767,7 +2819,8 @@
         "D": "II 及 III 只有"
       },
       "answer": "A",
-      "explanation": "來源：DSE-2025 PII Q14。官方選擇題答案是 A。"
+      "explanation": "來源：DSE-2025 PII Q14。官方選擇題答案是 A。",
+      "figure": "./figures/dse-2025-pii-q14.svg"
     },
     {
       "id": 195,
@@ -2809,7 +2862,8 @@
         "D": "$115$ cm $^{2}$"
       },
       "answer": "B",
-      "explanation": "來源：DSE-2025 PII Q17。官方選擇題答案是 B。"
+      "explanation": "來源：DSE-2025 PII Q17。官方選擇題答案是 B。",
+      "figure": "./figures/dse-2025-pii-q17.svg"
     },
     {
       "id": 198,
@@ -2823,7 +2877,8 @@
         "D": "$169$ cm"
       },
       "answer": "C",
-      "explanation": "來源：DSE-2025 PII Q18。官方選擇題答案是 C。"
+      "explanation": "來源：DSE-2025 PII Q18。官方選擇題答案是 C。",
+      "figure": "./figures/dse-2025-pii-q18.svg"
     },
     {
       "id": 199,
@@ -2837,7 +2892,8 @@
         "D": "I, II 及 III"
       },
       "answer": "D",
-      "explanation": "來源：DSE-2025 PII Q19。官方選擇題答案是 D。"
+      "explanation": "來源：DSE-2025 PII Q19。官方選擇題答案是 D。",
+      "figure": "./figures/dse-2025-pii-q19.svg"
     },
     {
       "id": 200,
@@ -2865,7 +2921,8 @@
         "D": "$15$ cm"
       },
       "answer": "B",
-      "explanation": "來源：DSE-2025 PII Q21。官方選擇題答案是 B。"
+      "explanation": "來源：DSE-2025 PII Q21。官方選擇題答案是 B。",
+      "figure": "./figures/dse-2025-pii-q21.svg"
     },
     {
       "id": 202,
@@ -2879,7 +2936,8 @@
         "D": "$71^{\\circ}$"
       },
       "answer": "D",
-      "explanation": "來源：DSE-2025 PII Q22。官方選擇題答案是 D。"
+      "explanation": "來源：DSE-2025 PII Q22。官方選擇題答案是 D。",
+      "figure": "./figures/dse-2025-pii-q22.svg"
     },
     {
       "id": 203,
@@ -2893,7 +2951,8 @@
         "D": "$\\tan\\angle ADC=\\dfrac{BC}{CD}$"
       },
       "answer": "C",
-      "explanation": "來源：DSE-2025 PII Q23。官方選擇題答案是 C。"
+      "explanation": "來源：DSE-2025 PII Q23。官方選擇題答案是 C。",
+      "figure": "./figures/dse-2025-pii-q23.svg"
     },
     {
       "id": 204,
@@ -2977,7 +3036,8 @@
         "D": "$4$"
       },
       "answer": "A",
-      "explanation": "來源：DSE-2025 PII Q29。官方選擇題答案是 A。"
+      "explanation": "來源：DSE-2025 PII Q29。官方選擇題答案是 A。",
+      "figure": "./figures/dse-2025-pii-q29.svg"
     },
     {
       "id": 210,
@@ -3103,7 +3163,8 @@
         "D": "$55^{\\circ}$"
       },
       "answer": "A",
-      "explanation": "來源：DSE-2025 PII Q38。官方選擇題答案是 A。"
+      "explanation": "來源：DSE-2025 PII Q38。官方選擇題答案是 A。",
+      "figure": "./figures/dse-2025-pii-q38.svg"
     },
     {
       "id": 219,
@@ -3285,7 +3346,8 @@
         "D": "I 及 III 只有"
       },
       "answer": "D",
-      "explanation": "來源：DSE-2018 PII Q06。官方選擇題答案是 D。"
+      "explanation": "來源：DSE-2018 PII Q06。官方選擇題答案是 D。",
+      "figure": "./figures/dse-2018-pii-q06.svg"
     },
     {
       "id": 232,
@@ -3397,7 +3459,8 @@
         "D": "$17<x<27$"
       },
       "answer": "B",
-      "explanation": "來源：DSE-2018 PII Q14。官方選擇題答案是 B。"
+      "explanation": "來源：DSE-2018 PII Q14。官方選擇題答案是 B。",
+      "figure": "./figures/dse-2018-pii-q14.svg"
     },
     {
       "id": 240,
@@ -3411,7 +3474,8 @@
         "D": "$720$ cm $^{3}$"
       },
       "answer": "D",
-      "explanation": "來源：DSE-2018 PII Q15。官方選擇題答案是 D。"
+      "explanation": "來源：DSE-2018 PII Q15。官方選擇題答案是 D。",
+      "figure": "./figures/dse-2018-pii-q15.svg"
     },
     {
       "id": 241,
@@ -3425,7 +3489,8 @@
         "D": "$429$ cm $^{2}$"
       },
       "answer": "A",
-      "explanation": "來源：DSE-2018 PII Q16。官方選擇題答案是 A。"
+      "explanation": "來源：DSE-2018 PII Q16。官方選擇題答案是 A。",
+      "figure": "./figures/dse-2018-pii-q16.svg"
     },
     {
       "id": 242,
@@ -3439,7 +3504,8 @@
         "D": "$150\\pi $ cm $^{2}$"
       },
       "answer": "B",
-      "explanation": "來源：DSE-2018 PII Q17。官方選擇題答案是 B。"
+      "explanation": "來源：DSE-2018 PII Q17。官方選擇題答案是 B。",
+      "figure": "./figures/dse-2018-pii-q17.svg"
     },
     {
       "id": 243,
@@ -3453,7 +3519,8 @@
         "D": "$84^{\\circ}$"
       },
       "answer": "B",
-      "explanation": "來源：DSE-2018 PII Q18。官方選擇題答案是 B。"
+      "explanation": "來源：DSE-2018 PII Q18。官方選擇題答案是 B。",
+      "figure": "./figures/dse-2018-pii-q18.svg"
     },
     {
       "id": 244,
@@ -3467,7 +3534,8 @@
         "D": "I, II 及 III"
       },
       "answer": "D",
-      "explanation": "來源：DSE-2018 PII Q19。官方選擇題答案是 D。"
+      "explanation": "來源：DSE-2018 PII Q19。官方選擇題答案是 D。",
+      "figure": "./figures/dse-2018-pii-q19.svg"
     },
     {
       "id": 245,
@@ -3481,7 +3549,8 @@
         "D": "$20$ cm"
       },
       "answer": "B",
-      "explanation": "來源：DSE-2018 PII Q20。官方選擇題答案是 B。"
+      "explanation": "來源：DSE-2018 PII Q20。官方選擇題答案是 B。",
+      "figure": "./figures/dse-2018-pii-q20.svg"
     },
     {
       "id": 246,
@@ -3495,7 +3564,8 @@
         "D": "I, II 及 III"
       },
       "answer": "C",
-      "explanation": "來源：DSE-2018 PII Q21。官方選擇題答案是 C。"
+      "explanation": "來源：DSE-2018 PII Q21。官方選擇題答案是 C。",
+      "figure": "./figures/dse-2018-pii-q21.svg"
     },
     {
       "id": 247,
@@ -3509,7 +3579,8 @@
         "D": "$42^{\\circ}$"
       },
       "answer": "B",
-      "explanation": "來源：DSE-2018 PII Q22。官方選擇題答案是 B。"
+      "explanation": "來源：DSE-2018 PII Q22。官方選擇題答案是 B。",
+      "figure": "./figures/dse-2018-pii-q22.svg"
     },
     {
       "id": 248,
@@ -3523,7 +3594,8 @@
         "D": "$8$"
       },
       "answer": "B",
-      "explanation": "來源：DSE-2018 PII Q23。官方選擇題答案是 B。"
+      "explanation": "來源：DSE-2018 PII Q23。官方選擇題答案是 B。",
+      "figure": "./figures/dse-2018-pii-q23.svg"
     },
     {
       "id": 249,
@@ -3635,7 +3707,8 @@
         "D": "the graph 的 $ y=f(-x+11)$"
       },
       "answer": "C",
-      "explanation": "來源：DSE-2018 PII Q31。官方選擇題答案是 C。"
+      "explanation": "來源：DSE-2018 PII Q31。官方選擇題答案是 C。",
+      "figure": "./figures/dse-2018-pii-q31.svg"
     },
     {
       "id": 257,
@@ -3649,7 +3722,8 @@
         "D": "II 及 III 只有"
       },
       "answer": "C",
-      "explanation": "來源：DSE-2018 PII Q32。官方選擇題答案是 C。"
+      "explanation": "來源：DSE-2018 PII Q32。官方選擇題答案是 C。",
+      "figure": "./figures/dse-2018-pii-q32.svg"
     },
     {
       "id": 258,
@@ -3663,7 +3737,8 @@
         "D": "$8$"
       },
       "answer": "D",
-      "explanation": "來源：DSE-2018 PII Q33。官方選擇題答案是 D。"
+      "explanation": "來源：DSE-2018 PII Q33。官方選擇題答案是 D。",
+      "figure": "./figures/dse-2018-pii-q33.svg"
     },
     {
       "id": 259,
@@ -3747,7 +3822,8 @@
         "D": "$78^{\\circ}$"
       },
       "answer": "B",
-      "explanation": "來源：DSE-2018 PII Q39。官方選擇題答案是 B。"
+      "explanation": "來源：DSE-2018 PII Q39。官方選擇題答案是 B。",
+      "figure": "./figures/dse-2018-pii-q39.svg"
     },
     {
       "id": 265,
@@ -3775,7 +3851,8 @@
         "D": "$\\dfrac{15}{17}$"
       },
       "answer": "D",
-      "explanation": "來源：DSE-2018 PII Q41。官方選擇題答案是 D。"
+      "explanation": "來源：DSE-2018 PII Q41。官方選擇題答案是 D。",
+      "figure": "./figures/dse-2018-pii-q41.svg"
     },
     {
       "id": 267,
@@ -4069,7 +4146,8 @@
         "D": "$45 cm^{2}$"
       },
       "answer": "C",
-      "explanation": "來源：DSE-2024 PII Q17。官方選擇題答案是 C。"
+      "explanation": "來源：DSE-2024 PII Q17。官方選擇題答案是 C。",
+      "figure": "./figures/dse-2024-pii-q17.svg"
     },
     {
       "id": 288,
@@ -4083,7 +4161,8 @@
         "D": "$180 cm $"
       },
       "answer": "C",
-      "explanation": "來源：DSE-2024 PII Q18。官方選擇題答案是 C。"
+      "explanation": "來源：DSE-2024 PII Q18。官方選擇題答案是 C。",
+      "figure": "./figures/dse-2024-pii-q18.svg"
     },
     {
       "id": 289,
@@ -4097,7 +4176,8 @@
         "D": "$ p+q+r-s=540^{\\circ}$"
       },
       "answer": "D",
-      "explanation": "來源：DSE-2024 PII Q19。官方選擇題答案是 D。"
+      "explanation": "來源：DSE-2024 PII Q19。官方選擇題答案是 D。",
+      "figure": "./figures/dse-2024-pii-q19.svg"
     },
     {
       "id": 290,
@@ -4125,7 +4205,8 @@
         "D": "I, II 及 III"
       },
       "answer": "B",
-      "explanation": "來源：DSE-2024 PII Q21。官方選擇題答案是 B。"
+      "explanation": "來源：DSE-2024 PII Q21。官方選擇題答案是 B。",
+      "figure": "./figures/dse-2024-pii-q21.svg"
     },
     {
       "id": 292,
@@ -4139,7 +4220,8 @@
         "D": "$135^{\\circ}$"
       },
       "answer": "B",
-      "explanation": "來源：DSE-2024 PII Q22。官方選擇題答案是 B。"
+      "explanation": "來源：DSE-2024 PII Q22。官方選擇題答案是 B。",
+      "figure": "./figures/dse-2024-pii-q22.svg"
     },
     {
       "id": 293,
@@ -4153,7 +4235,8 @@
         "D": "$\\dfrac{\\tan\\phi}{\\cos\\theta}$"
       },
       "answer": "A",
-      "explanation": "來源：DSE-2024 PII Q23。官方選擇題答案是 A。"
+      "explanation": "來源：DSE-2024 PII Q23。官方選擇題答案是 A。",
+      "figure": "./figures/dse-2024-pii-q23.svg"
     },
     {
       "id": 294,
@@ -4237,7 +4320,8 @@
         "D": "$360$"
       },
       "answer": "B",
-      "explanation": "來源：DSE-2024 PII Q29。官方選擇題答案是 B。"
+      "explanation": "來源：DSE-2024 PII Q29。官方選擇題答案是 B。",
+      "figure": "./figures/dse-2024-pii-q29.svg"
     },
     {
       "id": 300,
@@ -4307,7 +4391,8 @@
         "D": "$-4$"
       },
       "answer": "D",
-      "explanation": "來源：DSE-2024 PII Q34。官方選擇題答案是 D。"
+      "explanation": "來源：DSE-2024 PII Q34。官方選擇題答案是 D。",
+      "figure": "./figures/dse-2024-pii-q34.svg"
     },
     {
       "id": 305,
@@ -4391,7 +4476,8 @@
         "D": "$\\dfrac{\\sqrt{3}}{6}$"
       },
       "answer": "C",
-      "explanation": "來源：DSE-2024 PII Q40。官方選擇題答案是 C。"
+      "explanation": "來源：DSE-2024 PII Q40。官方選擇題答案是 C。",
+      "figure": "./figures/dse-2024-pii-q40.svg"
     },
     {
       "id": 311,
@@ -4685,7 +4771,8 @@
         "D": "$540 cm^{2}$"
       },
       "answer": "D",
-      "explanation": "來源：DSE-2023 PII Q16。官方選擇題答案是 D。"
+      "explanation": "來源：DSE-2023 PII Q16。官方選擇題答案是 D。",
+      "figure": "./figures/dse-2023-pii-q16.svg"
     },
     {
       "id": 332,
@@ -4699,7 +4786,8 @@
         "D": "$72 cm^{2}$"
       },
       "answer": "B",
-      "explanation": "來源：DSE-2023 PII Q17。官方選擇題答案是 B。"
+      "explanation": "來源：DSE-2023 PII Q17。官方選擇題答案是 B。",
+      "figure": "./figures/dse-2023-pii-q17.svg"
     },
     {
       "id": 333,
@@ -4713,7 +4801,8 @@
         "D": "I, II 及 III"
       },
       "answer": "A",
-      "explanation": "來源：DSE-2023 PII Q18。官方選擇題答案是 A。"
+      "explanation": "來源：DSE-2023 PII Q18。官方選擇題答案是 A。",
+      "figure": "./figures/dse-2023-pii-q18.svg"
     },
     {
       "id": 334,
@@ -4741,7 +4830,8 @@
         "D": "$75^{\\circ}$"
       },
       "answer": "A",
-      "explanation": "來源：DSE-2023 PII Q20。官方選擇題答案是 A。"
+      "explanation": "來源：DSE-2023 PII Q20。官方選擇題答案是 A。",
+      "figure": "./figures/dse-2023-pii-q20.svg"
     },
     {
       "id": 336,
@@ -4755,7 +4845,8 @@
         "D": "$\\triangle PQT\\cong \\triangle TRS $"
       },
       "answer": "C",
-      "explanation": "來源：DSE-2023 PII Q21。官方選擇題答案是 C。"
+      "explanation": "來源：DSE-2023 PII Q21。官方選擇題答案是 C。",
+      "figure": "./figures/dse-2023-pii-q21.svg"
     },
     {
       "id": 337,
@@ -4769,7 +4860,8 @@
         "D": "$82^{\\circ}$"
       },
       "answer": "B",
-      "explanation": "來源：DSE-2023 PII Q22。官方選擇題答案是 B。"
+      "explanation": "來源：DSE-2023 PII Q22。官方選擇題答案是 B。",
+      "figure": "./figures/dse-2023-pii-q22.svg"
     },
     {
       "id": 338,
@@ -4783,7 +4875,8 @@
         "D": "$\\sin\\alpha\\cos\\alpha $"
       },
       "answer": "D",
-      "explanation": "來源：DSE-2023 PII Q23。官方選擇題答案是 D。"
+      "explanation": "來源：DSE-2023 PII Q23。官方選擇題答案是 D。",
+      "figure": "./figures/dse-2023-pii-q23.svg"
     },
     {
       "id": 339,
@@ -4867,7 +4960,8 @@
         "D": "$70$"
       },
       "answer": "C",
-      "explanation": "來源：DSE-2023 PII Q29。官方選擇題答案是 C。"
+      "explanation": "來源：DSE-2023 PII Q29。官方選擇題答案是 C。",
+      "figure": "./figures/dse-2023-pii-q29.svg"
     },
     {
       "id": 345,
@@ -4993,7 +5087,8 @@
         "D": "$28^{\\circ}$"
       },
       "answer": "C",
-      "explanation": "來源：DSE-2023 PII Q38。官方選擇題答案是 C。"
+      "explanation": "來源：DSE-2023 PII Q38。官方選擇題答案是 C。",
+      "figure": "./figures/dse-2023-pii-q38.svg"
     },
     {
       "id": 354,
@@ -5273,7 +5368,8 @@
         "D": "99"
       },
       "answer": "C",
-      "explanation": "來源：DSE-2021 PII Q13。官方選擇題答案是 C。"
+      "explanation": "來源：DSE-2021 PII Q13。官方選擇題答案是 C。",
+      "figure": "./figures/dse-2021-pii-q13.svg"
     },
     {
       "id": 374,
@@ -5343,7 +5439,8 @@
         "D": "$39^\\circ $"
       },
       "answer": "B",
-      "explanation": "來源：DSE-2021 PII Q18。官方選擇題答案是 B。"
+      "explanation": "來源：DSE-2021 PII Q18。官方選擇題答案是 B。",
+      "figure": "./figures/dse-2021-pii-q18.svg"
     },
     {
       "id": 379,
@@ -5357,7 +5454,8 @@
         "D": "I, II 及 III"
       },
       "answer": "D",
-      "explanation": "來源：DSE-2021 PII Q19。官方選擇題答案是 D。"
+      "explanation": "來源：DSE-2021 PII Q19。官方選擇題答案是 D。",
+      "figure": "./figures/dse-2021-pii-q19.svg"
     },
     {
       "id": 380,
@@ -5371,7 +5469,8 @@
         "D": "$75 cm^2$"
       },
       "answer": "C",
-      "explanation": "來源：DSE-2021 PII Q20。官方選擇題答案是 C。"
+      "explanation": "來源：DSE-2021 PII Q20。官方選擇題答案是 C。",
+      "figure": "./figures/dse-2021-pii-q20.svg"
     },
     {
       "id": 381,
@@ -5399,7 +5498,8 @@
         "D": "$55^\\circ $"
       },
       "answer": "A",
-      "explanation": "來源：DSE-2021 PII Q22。官方選擇題答案是 A。"
+      "explanation": "來源：DSE-2021 PII Q22。官方選擇題答案是 A。",
+      "figure": "./figures/dse-2021-pii-q22.svg"
     },
     {
       "id": 383,
@@ -5427,7 +5527,8 @@
         "D": "$\\tan\\theta\\sin\\phi $"
       },
       "answer": "D",
-      "explanation": "來源：DSE-2021 PII Q24。官方選擇題答案是 D。"
+      "explanation": "來源：DSE-2021 PII Q24。官方選擇題答案是 D。",
+      "figure": "./figures/dse-2021-pii-q24.svg"
     },
     {
       "id": 385,
@@ -5497,7 +5598,8 @@
         "D": "34"
       },
       "answer": "B",
-      "explanation": "來源：DSE-2021 PII Q29。官方選擇題答案是 B。"
+      "explanation": "來源：DSE-2021 PII Q29。官方選擇題答案是 B。",
+      "figure": "./figures/dse-2021-pii-q29.svg"
     },
     {
       "id": 390,
@@ -5567,7 +5669,8 @@
         "D": "$\\dfrac{y}{x^2}=625$"
       },
       "answer": "C",
-      "explanation": "來源：DSE-2021 PII Q34。官方選擇題答案是 C。"
+      "explanation": "來源：DSE-2021 PII Q34。官方選擇題答案是 C。",
+      "figure": "./figures/dse-2021-pii-q34.svg"
     },
     {
       "id": 395,
@@ -5623,7 +5726,8 @@
         "D": "$742 cm $"
       },
       "answer": "B",
-      "explanation": "來源：DSE-2021 PII Q38。官方選擇題答案是 B。"
+      "explanation": "來源：DSE-2021 PII Q38。官方選擇題答案是 B。",
+      "figure": "./figures/dse-2021-pii-q38.svg"
     },
     {
       "id": 399,
@@ -5637,7 +5741,8 @@
         "D": "$67^\\circ $"
       },
       "answer": "D",
-      "explanation": "來源：DSE-2021 PII Q39。官方選擇題答案是 D。"
+      "explanation": "來源：DSE-2021 PII Q39。官方選擇題答案是 D。",
+      "figure": "./figures/dse-2021-pii-q39.svg"
     },
     {
       "id": 400,

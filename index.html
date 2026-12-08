@@ -11,7 +11,8 @@
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
-  <link rel="stylesheet" href="./style.css?v=5" />
+  <link rel="stylesheet" href="./vendor/cm/fonts.css" />
+  <link rel="stylesheet" href="./style.css?v=6" />
 </head>
 <body>
   <div class="console-shell">
@@ -155,9 +156,15 @@
           <div id="dialog-box" class="dialog-box pixel-box" role="region" aria-live="polite" title="點擊即時顯示全文">
             <div class="dialog-meta">
               <span id="question-tag" class="dialog-tag">第 1 關 - 字詞</span>
-              <span id="typewriter-hint" class="typewriter-hint">點擊對話框加速</span>
+              <span class="dialog-meta-actions">
+                <button id="btn-read-figure" class="read-figure-btn hidden" type="button">讀圖</button>
+                <span id="typewriter-hint" class="typewriter-hint">點擊對話框加速</span>
+              </span>
             </div>
             <p id="dialog-text" class="dialog-text"></p>
+            <div id="question-figure-wrap" class="question-figure hidden">
+              <div id="question-figure" class="question-figure-preview"></div>
+            </div>
           </div>
 
           <!-- 2x2 寶可夢招式選項網格 -->
@@ -349,6 +356,22 @@
     </div>
   </div>
 
-  <script type="module" src="./app.js?v=5"></script>
+  <div id="figure-reader" class="figure-reader hidden" role="dialog" aria-modal="true" aria-label="讀圖">
+    <div class="figure-reader-card">
+      <div class="figure-reader-bar">
+        <span>讀圖</span>
+        <span class="figure-reader-hint">拖動畫面，或用按鈕放大</span>
+        <button id="btn-close-figure" class="pixel-mini-btn" type="button">關閉</button>
+      </div>
+      <div id="figure-reader-stage" class="figure-reader-stage"></div>
+      <div class="figure-reader-tools">
+        <button id="btn-zoom-out" class="pixel-mini-btn" type="button">縮小</button>
+        <button id="btn-zoom-reset" class="pixel-mini-btn" type="button">原大</button>
+        <button id="btn-zoom-in" class="pixel-mini-btn" type="button">放大</button>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="./app.js?v=6"></script>
 </body>
 </html>

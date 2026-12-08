@@ -98,6 +98,15 @@ const el = {
   questionTag: document.getElementById('question-tag'),
   typewriterHint: document.getElementById('typewriter-hint'),
   dialogText: document.getElementById('dialog-text'),
+  btnReadFigure: document.getElementById('btn-read-figure'),
+  questionFigureWrap: document.getElementById('question-figure-wrap'),
+  questionFigure: document.getElementById('question-figure'),
+  figureReader: document.getElementById('figure-reader'),
+  figureReaderStage: document.getElementById('figure-reader-stage'),
+  btnCloseFigure: document.getElementById('btn-close-figure'),
+  btnZoomIn: document.getElementById('btn-zoom-in'),
+  btnZoomOut: document.getElementById('btn-zoom-out'),
+  btnZoomReset: document.getElementById('btn-zoom-reset'),
   optionsGrid: document.getElementById('options-grid'),
   optionBtns: [
     document.getElementById('opt-0'),
@@ -237,6 +246,7 @@ function normalizeGymData(raw) {
         section: q.section || st.category || '',
         tag: q.tag || `第 ${stageNum} 關・${q.section || st.category || ''}`,
         question: q.question,
+        figure: q.figure || '',
         options: optsArray,
         answerIndex,
         explanation: q.explanation || ''
@@ -339,6 +349,7 @@ const SCREEN_LABELS = {
 
 function showScreen(name) {
   stopTypewriter();
+  closeFigureReader();
   Object.entries(el.screens).forEach(([key, node]) => {
     node.classList.toggle('active', key === name);
   });
@@ -518,6 +529,7 @@ function renderCurrentQuestion() {
 
   updatePlayerStatusUI();
   startTypewriter(q.question);
+  showQuestionFigure(q);
 }
 
 // 打字機逐字顯示效果（點擊對話框即時顯示全文與高亮）
@@ -547,6 +559,60 @@ function finishTypewriter() {
     el.dialogText.innerHTML = formatRichText(typewriterFullText);
   }
   el.typewriterHint.textContent = '請選擇下方招式作答';
+}
+
+function closeFigureReader() {
+  if (el.figureReader) el.figureReader.classList.add('hidden');
+}
+
+let figureScale = 1;
+let figurePan = { x: 0, y: 0 };
+let figureDrag = null;
+
+function applyFigureTransform() {
+  const target = el.figureReaderStage && el.figureReaderStage.querySelector('.figure-zoom-target');
+  if (!target) return;
+  target.style.transform = `translate(${figurePan.x}px, ${figurePan.y}px) scale(${figureScale})`;
+}
+
+function readFigure() {
+  const svg = el.questionFigure && el.questionFigure.querySelector('svg');
+  if (!svg || !el.figureReaderStage) return;
+  audio.playClick();
+  const holder = document.createElement('div');
+  holder.className = 'figure-zoom-target';
+  holder.appendChild(svg.cloneNode(true));
+  el.figureReaderStage.innerHTML = '';
+  el.figureReaderStage.appendChild(holder);
+  figureScale = 1.35;
+  figurePan = { x: 0, y: 0 };
+  applyFigureTransform();
+  el.figureReader.classList.remove('hidden');
+}
+
+function zoomFigure(next) {
+  figureScale = Math.min(4, Math.max(0.6, next));
+  applyFigureTransform();
+}
+
+async function showQuestionFigure(q) {
+  closeFigureReader();
+  if (!el.questionFigureWrap || !el.questionFigure) return;
+  el.questionFigure.innerHTML = '';
+  el.questionFigureWrap.classList.add('hidden');
+  if (el.btnReadFigure) el.btnReadFigure.classList.add('hidden');
+  if (!q.figure) return;
+  try {
+    const res = await fetch(q.figure);
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    const svg = await res.text();
+    if (!svg.includes('<svg')) throw new Error('not svg');
+    el.questionFigure.innerHTML = svg;
+    el.questionFigureWrap.classList.remove('hidden');
+    if (el.btnReadFigure) el.btnReadFigure.classList.remove('hidden');
+  } catch (err) {
+    console.error('讀圖失敗：', err);
+  }
 }
 
 function stopTypewriter() {
@@ -918,6 +984,46 @@ function bindEvents() {
     advanceBattle();
   });
 
+  listen(el.btnReadFigure, 'click', (event) => {
+    event.stopPropagation();
+    readFigure();
+  });
+  listen(el.btnCloseFigure, 'click', () => {
+    audio.playClick();
+    closeFigureReader();
+  });
+  listen(el.btnZoomIn, 'click', () => zoomFigure(figureScale + 0.35));
+  listen(el.btnZoomOut, 'click', () => zoomFigure(figureScale - 0.35));
+  listen(el.btnZoomReset, 'click', () => {
+    figureScale = 1.35;
+    figurePan = { x: 0, y: 0 };
+    applyFigureTransform();
+  });
+  if (el.figureReaderStage) {
+    el.figureReaderStage.addEventListener('pointerdown', (event) => {
+      figureDrag = {
+        x: event.clientX,
+        y: event.clientY,
+        px: figurePan.x,
+        py: figurePan.y
+      };
+      el.figureReaderStage.setPointerCapture(event.pointerId);
+    });
+    el.figureReaderStage.addEventListener('pointermove', (event) => {
+      if (!figureDrag) return;
+      figurePan.x = figureDrag.px + (event.clientX - figureDrag.x);
+      figurePan.y = figureDrag.py + (event.clientY - figureDrag.y);
+      applyFigureTransform();
+    });
+    el.figureReaderStage.addEventListener('pointerup', () => {
+      figureDrag = null;
+    });
+    el.figureReaderStage.addEventListener('wheel', (event) => {
+      event.preventDefault();
+      zoomFigure(figureScale + (event.deltaY < 0 ? 0.15 : -0.15));
+    }, { passive: false });
+  }
+
   listen(el.btnThrowBall, 'click', handleThrowSpiritBall);
   listen(el.btnUsePotion, 'click', handleUsePotion);
 }
@@ -951,7 +1057,7 @@ async function init() {
   bindEvents();
 
   try {
-    const res = await fetch('./data/math.json?v=5');
+    const res = await fetch('./data/math.json?v=6');
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     const raw = await res.json();
     gymData = normalizeGymData(raw);
