@@ -175,15 +175,21 @@ function escapeHtml(str) {
     .replace(/"/g, '&quot;');
 }
 
+function formatPlain(chunk) {
+  return escapeHtml(chunk)
+    .replace(/\n/g, '<br>')
+    .replace(/【([^】]+)】/g, '<span class="hl-key">$1</span>');
+}
+
 function formatRichText(str) {
   if (!str) return '';
   const raw = String(str);
   const parts = [];
-  const re = /\$\$([\s\S]+?)\$\$|\$([^$]+)\$/g;
+  const re = /\$\$([\s\S]+?)\$\$|\$((?:\\.|[^$])+)\$/g;
   let last = 0;
   let match;
   while ((match = re.exec(raw))) {
-    parts.push(escapeHtml(raw.slice(last, match.index)).replace(/【([^】]+)】/g, '<span class="hl-key">$1</span>'));
+    parts.push(formatPlain(raw.slice(last, match.index)));
     const tex = (match[1] != null ? match[1] : match[2])
       .replace(/>/g, '>')
       .replace(/</g, '<')
@@ -200,7 +206,7 @@ function formatRichText(str) {
     }
     last = match.index + match[0].length;
   }
-  parts.push(escapeHtml(raw.slice(last)).replace(/【([^】]+)】/g, '<span class="hl-key">$1</span>'));
+  parts.push(formatPlain(raw.slice(last)));
   return parts.join('');
 }
 
@@ -1214,7 +1220,7 @@ async function init() {
   bindEvents();
 
   try {
-    const res = await fetch('./data/math.json?v=10');
+    const res = await fetch('./data/math.json?v=13');
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     const raw = await res.json();
     gymData = normalizeGymData(raw);
