@@ -4448,7 +4448,8 @@
         "D": "$78^{\\circ}$"
       },
       "answer": "B",
-      "explanation": "來源：DSE-2024 PII Q38。官方選擇題答案是 B。"
+      "explanation": "來源：DSE-2024 PII Q38。官方選擇題答案是 B。",
+      "figure": "./figures/dse-2024-pii-q38.svg"
     },
     {
       "id": 309,

@@ -563,16 +563,42 @@ function finishTypewriter() {
 
 function closeFigureReader() {
   if (el.figureReader) el.figureReader.classList.add('hidden');
+  document.body.classList.remove('figure-open');
 }
 
 let figureScale = 1;
 let figurePan = { x: 0, y: 0 };
 let figureDrag = null;
+let figurePinch = null;
+const figurePointers = new Map();
+let figureTap = null;
 
 function applyFigureTransform() {
   const target = el.figureReaderStage && el.figureReaderStage.querySelector('.figure-zoom-target');
   if (!target) return;
   target.style.transform = `translate(${figurePan.x}px, ${figurePan.y}px) scale(${figureScale})`;
+}
+
+function fitFigure() {
+  const stage = el.figureReaderStage;
+  const svg = stage && stage.querySelector('svg');
+  if (!svg) return;
+  const box = svg.viewBox && svg.viewBox.baseVal;
+  const aspect = box && box.width && box.height ? box.width / box.height : 1.5;
+  const availW = Math.max(48, stage.clientWidth - 12);
+  const availH = Math.max(48, stage.clientHeight - 12);
+  let width = availW;
+  let height = width / aspect;
+  if (height > availH) {
+    height = availH;
+    width = height * aspect;
+  }
+  svg.style.width = `${width}px`;
+  svg.style.height = `${height}px`;
+  svg.style.maxWidth = 'none';
+  figureScale = 1;
+  figurePan = { x: 0, y: 0 };
+  applyFigureTransform();
 }
 
 function readFigure() {
@@ -584,14 +610,13 @@ function readFigure() {
   holder.appendChild(svg.cloneNode(true));
   el.figureReaderStage.innerHTML = '';
   el.figureReaderStage.appendChild(holder);
-  figureScale = 1.35;
-  figurePan = { x: 0, y: 0 };
-  applyFigureTransform();
   el.figureReader.classList.remove('hidden');
+  document.body.classList.add('figure-open');
+  requestAnimationFrame(fitFigure);
 }
 
 function zoomFigure(next) {
-  figureScale = Math.min(4, Math.max(0.6, next));
+  figureScale = Math.min(4, Math.max(0.7, next));
   applyFigureTransform();
 }
 
@@ -988,37 +1013,82 @@ function bindEvents() {
     event.stopPropagation();
     readFigure();
   });
+  listen(el.questionFigureWrap, 'click', (event) => {
+    event.stopPropagation();
+    readFigure();
+  });
   listen(el.btnCloseFigure, 'click', () => {
     audio.playClick();
     closeFigureReader();
   });
-  listen(el.btnZoomIn, 'click', () => zoomFigure(figureScale + 0.35));
-  listen(el.btnZoomOut, 'click', () => zoomFigure(figureScale - 0.35));
-  listen(el.btnZoomReset, 'click', () => {
-    figureScale = 1.35;
-    figurePan = { x: 0, y: 0 };
-    applyFigureTransform();
-  });
+  listen(el.btnZoomIn, 'click', () => zoomFigure(figureScale + 0.4));
+  listen(el.btnZoomOut, 'click', () => zoomFigure(figureScale - 0.4));
+  listen(el.btnZoomReset, 'click', fitFigure);
   if (el.figureReaderStage) {
-    el.figureReaderStage.addEventListener('pointerdown', (event) => {
-      figureDrag = {
-        x: event.clientX,
-        y: event.clientY,
-        px: figurePan.x,
-        py: figurePan.y
-      };
-      el.figureReaderStage.setPointerCapture(event.pointerId);
+    const stage = el.figureReaderStage;
+    stage.addEventListener('pointerdown', (event) => {
+      stage.setPointerCapture(event.pointerId);
+      figurePointers.set(event.pointerId, { x: event.clientX, y: event.clientY });
+      if (figurePointers.size === 1) {
+        figureDrag = {
+          x: event.clientX,
+          y: event.clientY,
+          px: figurePan.x,
+          py: figurePan.y
+        };
+        figureTap = { x: event.clientX, y: event.clientY, t: Date.now() };
+        figurePinch = null;
+      } else if (figurePointers.size === 2) {
+        figureDrag = null;
+        figureTap = null;
+        const pts = [...figurePointers.values()];
+        figurePinch = {
+          dist: Math.hypot(pts[0].x - pts[1].x, pts[0].y - pts[1].y) || 1,
+          scale: figureScale
+        };
+      }
     });
-    el.figureReaderStage.addEventListener('pointermove', (event) => {
+    stage.addEventListener('pointermove', (event) => {
+      if (!figurePointers.has(event.pointerId)) return;
+      figurePointers.set(event.pointerId, { x: event.clientX, y: event.clientY });
+      if (figurePointers.size >= 2 && figurePinch) {
+        const pts = [...figurePointers.values()];
+        const dist = Math.hypot(pts[0].x - pts[1].x, pts[0].y - pts[1].y);
+        zoomFigure(figurePinch.scale * (dist / figurePinch.dist));
+        return;
+      }
       if (!figureDrag) return;
       figurePan.x = figureDrag.px + (event.clientX - figureDrag.x);
       figurePan.y = figureDrag.py + (event.clientY - figureDrag.y);
       applyFigureTransform();
     });
-    el.figureReaderStage.addEventListener('pointerup', () => {
-      figureDrag = null;
-    });
-    el.figureReaderStage.addEventListener('wheel', (event) => {
+    const endPointer = (event) => {
+      const start = figurePointers.get(event.pointerId);
+      figurePointers.delete(event.pointerId);
+      if (figurePointers.size < 2) figurePinch = null;
+      if (figurePointers.size === 0) {
+        if (figureTap && start) {
+          const moved = Math.hypot(event.clientX - figureTap.x, event.clientY - figureTap.y);
+          const now = Date.now();
+          if (moved < 12 && now - figureTap.t < 300) {
+            if (now - figureLastTap < 320) {
+              if (figureScale > 1.25) fitFigure();
+              else zoomFigure(2.2);
+              figureLastTap = 0;
+            } else {
+              figureLastTap = now;
+            }
+          }
+        }
+        figureDrag = null;
+      } else if (figurePointers.size === 1) {
+        const left = [...figurePointers.values()][0];
+        figureDrag = { x: left.x, y: left.y, px: figurePan.x, py: figurePan.y };
+      }
+    };
+    stage.addEventListener('pointerup', endPointer);
+    stage.addEventListener('pointercancel', endPointer);
+    stage.addEventListener('wheel', (event) => {
       event.preventDefault();
       zoomFigure(figureScale + (event.deltaY < 0 ? 0.15 : -0.15));
     }, { passive: false });

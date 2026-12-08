@@ -1454,6 +1454,7 @@ body {
   border: 2px solid var(--ink);
   max-height: 190px;
   overflow: auto;
+  cursor: zoom-in;
 }
 
 .question-figure-preview {
@@ -1466,6 +1467,11 @@ body {
   max-width: 100%;
   height: auto;
   max-height: 170px;
+}
+
+body.figure-open {
+  overflow: hidden;
+  touch-action: none;
 }
 
 .figure-reader {
@@ -1486,6 +1492,7 @@ body {
 .figure-reader-card {
   width: min(960px, 100%);
   height: min(720px, 100%);
+  max-height: 100dvh;
   background: #f8f1dc;
   border: 3px solid #111;
   display: flex;
@@ -1502,6 +1509,23 @@ body {
   background: #1e293b;
   color: #f8fafc;
   font-family: var(--font-readable-zh);
+  flex-shrink: 0;
+}
+
+.figure-reader-bar {
+  padding-top: calc(8px + env(safe-area-inset-top));
+}
+
+.figure-reader-tools {
+  justify-content: center;
+  padding-bottom: calc(8px + env(safe-area-inset-bottom));
+}
+
+.figure-reader-tools .pixel-mini-btn,
+.figure-reader-bar .pixel-mini-btn,
+.read-figure-btn {
+  min-height: 40px;
+  min-width: 64px;
 }
 
 .figure-reader-hint {
@@ -1510,12 +1534,9 @@ body {
   font-size: 0.85rem;
 }
 
-.figure-reader-tools {
-  justify-content: center;
-}
-
 .figure-reader-stage {
   flex: 1;
+  min-height: 0;
   overflow: hidden;
   background:
     linear-gradient(45deg, #efe6cf 25%, transparent 25%),
@@ -1534,10 +1555,50 @@ body {
 
 .figure-zoom-target {
   transform-origin: center center;
+  touch-action: none;
 }
 
 .figure-zoom-target svg {
-  max-width: min(860px, 92vw);
+  width: auto;
   height: auto;
+  max-width: none;
   background: #fff;
+}
+
+@media (max-width: 540px) {
+  .dialog-meta {
+    flex-wrap: wrap;
+  }
+
+  .read-figure-btn {
+    min-height: 44px;
+    padding: 6px 14px;
+    font-size: 1rem;
+  }
+
+  .question-figure {
+    max-height: 38vh;
+  }
+
+  .figure-reader {
+    padding: 0;
+  }
+
+  .figure-reader-card {
+    width: 100%;
+    height: 100dvh;
+    border: none;
+    box-shadow: none;
+  }
+
+  .figure-reader-hint {
+    font-size: 0.75rem;
+  }
+
+  .figure-reader-tools .pixel-mini-btn,
+  .figure-reader-bar .pixel-mini-btn {
+    min-height: 46px;
+    min-width: 72px;
+    font-size: 1rem;
+  }
 }
