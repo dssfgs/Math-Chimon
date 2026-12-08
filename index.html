@@ -20,7 +20,7 @@
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
   <link rel="stylesheet" href="./vendor/cm/fonts.css" />
-  <link rel="stylesheet" href="./style.css?v=9" />
+  <link rel="stylesheet" href="./style.css?v=10" />
 </head>
 <body>
   <div class="console-shell">
@@ -46,8 +46,7 @@
           <h1 id="game-title" class="game-title">數學寶可夢：<br />DSE 十二道館</h1>
           <div class="hero-showcase">
             <div class="hero-sprite-wrap" id="home-player-sprite"></div>
-            <div class="hero-vs" aria-hidden="true">VS</div>
-            <div class="hero-sprite-wrap hero-enemy-float" id="home-enemy-sprite"></div>
+            <div class="hero-roster" id="home-roster" aria-label="十二隻算靈"></div>
           </div>
           <p class="hero-subtitle">十二道館，每館一個課題。學生可自由選擇要挑戰的道館。</p>
         </div>
@@ -258,6 +257,8 @@
           <span id="pokedex-status-pill" class="type-badge">未收服</span>
         </div>
 
+        <div id="dex-roster" class="dex-roster" aria-label="十二道館算靈"></div>
+
         <!-- 未解鎖狀態 -->
         <div id="pokedex-locked" class="pokedex-locked pixel-box">
           <div id="pokedex-silhouette" class="pokedex-silhouette"></div>
@@ -383,7 +384,7 @@
     </div>
   </div>
 
-  <script type="module" src="./app.js?v=9"></script>
+  <script type="module" src="./app.js?v=10"></script>
   <script>
     if ('serviceWorker' in navigator) {
       window.addEventListener('load', () => {

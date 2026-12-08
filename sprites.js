@@ -213,20 +213,232 @@ const BADGE_PALETTE = {
   B: '#1d4ed8'  // 深藍核心
 };
 
+const GYM2_GRID = [
+  '................',
+  '......KKKK......',
+  '.....KGGGGK.....',
+  '....KGKWWKGK....',
+  '....KGGGGGGK....',
+  '...KKOOOOOOKK...',
+  '..KOOKOOOOOKOK..',
+  '..KOOOKKKOOOOK..',
+  '..KOOOWWWWOOOK..',
+  '...KOOOOOOOOK...',
+  '....KKK..KKK....',
+  '.....K....K.....',
+  '................',
+  '................',
+  '................',
+  '................'
+];
+const GYM2_PALETTE = { K: '#162030', G: '#3d9a4a', W: '#f8fafc', O: '#e07a2f' };
+
+const GYM3_GRID = [
+  '.KK..........KK.',
+  'KOOK........KOOK',
+  'KOOOK......KOOOK',
+  '.KOOKKKKKKKOOK..',
+  '..KOOOOOOOOOK...',
+  '..KOWWKKWWOOK...',
+  '..KOKKKKKKOOK...',
+  '..KOWWPPWWOOK...',
+  '...KOOOOOOOK....',
+  '....KKKKKKK.....',
+  '.....K...K......',
+  '.....KKKKK......',
+  '................',
+  '................',
+  '................',
+  '................'
+];
+const GYM3_PALETTE = { K: '#162030', O: '#f08a2a', W: '#fff7ea', P: '#e11d48' };
+
+const GYM4_GRID = [
+  '................',
+  '......KKKK......',
+  '.....KYYYYK.....',
+  '....KYYWWYYK....',
+  '.KKK.KYYYYK.KKK.',
+  'KRRKKYYYYYYKKRRK',
+  'KRRK.KYYYYK.KRRK',
+  '.KK..KYYYYK..KK.',
+  '.....KYYYYK.....',
+  '......KKKK......',
+  '......K..K......',
+  '......K..K......',
+  '................',
+  '................',
+  '................',
+  '................'
+];
+const GYM4_PALETTE = { K: '#162030', Y: '#f6c445', W: '#fffbeb', R: '#e11d48' };
+
+const GYM5_GRID = [
+  'KK............KK',
+  'KGGK........KGGK',
+  'KGWWKK....KKWWGK',
+  '.KGKKGGGGGGKKGK.',
+  '..KGGGGGGGGGGK..',
+  '..KGGWWWWWWGGK..',
+  '..KGKWWKKWWKGK..',
+  '...KGGGGGGGGK...',
+  '....KGGGGGGK....',
+  '.....KKKKKK.....',
+  '......K..K......',
+  '......KKKK......',
+  '................',
+  '................',
+  '................',
+  '................'
+];
+const GYM5_PALETTE = { K: '#162030', G: '#8b93a7', W: '#f8fafc' };
+
+const GYM6_GRID = [
+  '......KK........',
+  '.....KPPK..KK...',
+  '....KPPPPKKPPK..',
+  '...KPPGWPPPPPK..',
+  '...KPPPPPPPPPK..',
+  '..KKPPWWKWWPPK..',
+  '.KGGKPPPPPPPK...',
+  '.KGGKKPPPPPK....',
+  '...KPPPPPPPK....',
+  '....KPPPPPK.....',
+  '.....KK..KK.....',
+  '......K..K......',
+  '................',
+  '................',
+  '................',
+  '................'
+];
+const GYM6_PALETTE = { K: '#162030', P: '#7c3aed', W: '#f5f3ff', G: '#f6c445' };
+
+const GYM7_GRID = [
+  '................',
+  '....KKKKKK......',
+  '...KGGGGGGK.....',
+  '..KGGWWGGGGK....',
+  '..KGKGGKGGGGKK..',
+  '...KGGGGGGGGGGK.',
+  '....KGGGGGGGGGK.',
+  '.....KYYYYYYYYK.',
+  '......KYYYYYYK..',
+  '.......KKKKKK...',
+  '......K.........',
+  '......K.........',
+  '................',
+  '................',
+  '................',
+  '................'
+];
+const GYM7_PALETTE = { K: '#162030', G: '#16a34a', W: '#f8fafc', Y: '#fde68a' };
+
+const GYM8_GRID = [
+  '................',
+  '......KKKK......',
+  '.....KGGGGK.....',
+  '....KGKGGKGK....',
+  '....KGGGGGGK....',
+  '..KKKGGGGGGKKK..',
+  '.KBBKGGWWGGKBBK.',
+  '.KBBKKGGGGKKBBK.',
+  '..KK.KGGGGK.KK..',
+  '.....KGGGGK.....',
+  '......KKKK......',
+  '......K..K......',
+  '................',
+  '................',
+  '................',
+  '................'
+];
+const GYM8_PALETTE = { K: '#162030', G: '#15803d', W: '#ecfccb', B: '#c2814a' };
+
+const GYM9_GRID = [
+  '....KKKKKKKK....',
+  '...KYYYYYYYYK...',
+  '..KYYKKYYYYYYK..',
+  '.KYYKWWKYYYYYYK.',
+  '.KYYYYKKYYYYYYK.',
+  '.KYYYYYYYYYYYYK.',
+  '..KYYYPPPYYYYK..',
+  '..KYYYYYYYYYYK..',
+  '...KKYYYYYYKK...',
+  '.....KYYYYK.....',
+  '......KKKK......',
+  '......K..K......',
+  '................',
+  '................',
+  '................',
+  '................'
+];
+const GYM9_PALETTE = { K: '#162030', Y: '#f5b942', W: '#fff7ea', P: '#f8fafc' };
+
+const GYM10_GRID = [
+  '................',
+  '......KKKK......',
+  '.....KWWWWK.....',
+  '....KWWKKWWK....',
+  '.KKKKWWWWWWKKKK.',
+  'KBBBKWWWWWWKBBBK',
+  'KBBK.KYYYYK.KBBK',
+  '.KK..KYYYYK..KK.',
+  '.....KYYYYK.....',
+  '......KKKK......',
+  '......K..K......',
+  '......KKKK......',
+  '................',
+  '................',
+  '................',
+  '................'
+];
+const GYM10_PALETTE = { K: '#162030', W: '#f8fafc', B: '#92400e', Y: '#f6c445' };
+
+const GYM11_GRID = [
+  '..KK......KK....',
+  '.KBBK....KBBK...',
+  '.KBBKKKKKKBBK...',
+  '.KBBBBBBBBBBK...',
+  '.KBBWWKKWWBBK...',
+  '.KBBKKKKKKBBK...',
+  '..KBBBBBBBBK....',
+  '..KBCCCCCCBK....',
+  '..KBBBBBBBBK....',
+  '...KBBBBBBK.....',
+  '....KK..KK......',
+  '....K....K......',
+  '................',
+  '................',
+  '................',
+  '................'
+];
+const GYM11_PALETTE = { K: '#162030', B: '#9a5b32', W: '#f8fafc', C: '#f3d2b3' };
+
+const ENEMIES = {
+  gym1: { grid: STAGE1_GRID, palette: STAGE1_PALETTE, label: '指數芽' },
+  gym2: { grid: GYM2_GRID, palette: GYM2_PALETTE, label: '因式蟲' },
+  gym3: { grid: GYM3_GRID, palette: GYM3_PALETTE, label: '百分狐' },
+  gym4: { grid: GYM4_GRID, palette: GYM4_PALETTE, label: '變分鳥' },
+  gym5: { grid: GYM5_GRID, palette: GYM5_PALETTE, label: '方程狼' },
+  gym6: { grid: GYM6_GRID, palette: GYM6_PALETTE, label: '圖像龍' },
+  gym7: { grid: GYM7_GRID, palette: GYM7_PALETTE, label: '數列蛇' },
+  gym8: { grid: GYM8_GRID, palette: GYM8_PALETTE, label: '坐標龜' },
+  gym9: { grid: GYM9_GRID, palette: GYM9_PALETTE, label: '圓形獅' },
+  gym10: { grid: GYM10_GRID, palette: GYM10_PALETTE, label: '三角鷹' },
+  gym11: { grid: GYM11_GRID, palette: GYM11_PALETTE, label: '立體熊' },
+  gym12: { grid: STAGE3_GRID, palette: STAGE3_PALETTE, label: '統計龍' },
+  stage1: { grid: STAGE1_GRID, palette: STAGE1_PALETTE, label: '指數芽' },
+  stage2: { grid: GYM2_GRID, palette: GYM2_PALETTE, label: '因式蟲' },
+  stage3: { grid: STAGE3_GRID, palette: STAGE3_PALETTE, label: '統計龍' }
+};
+
 export function getPlayerSprite() {
-  return renderPixelGrid(PLAYER_BACK_GRID, PLAYER_PALETTE, '身穿香港中學校服背影的文言訓練家', 'sprite-player');
+  return renderPixelGrid(PLAYER_BACK_GRID, PLAYER_PALETTE, '身穿香港中學校服背影的數學訓練家', 'sprite-player');
 }
 
 export function getEnemySprite(spriteId) {
-  switch (spriteId) {
-    case 'stage1':
-      return renderPixelGrid(STAGE1_GRID, STAGE1_PALETTE, 'Lv.1 藍草芽像素文靈', 'sprite-enemy');
-    case 'stage2':
-      return renderPixelGrid(STAGE2_GRID, STAGE2_PALETTE, 'Lv.2 冰寒靈像素文靈', 'sprite-enemy');
-    case 'stage3':
-    default:
-      return renderPixelGrid(STAGE3_GRID, STAGE3_PALETTE, 'Lv.3 館主荀子與積土巨龍像素圖', 'sprite-enemy sprite-boss');
-  }
+  const spec = ENEMIES[spriteId] || ENEMIES.gym1;
+  const extra = spriteId === 'gym12' || spriteId === 'stage3' ? 'sprite-enemy sprite-boss' : 'sprite-enemy';
+  return renderPixelGrid(spec.grid, spec.palette, spec.label, extra);
 }
 
 export function getSpiritBallSprite() {

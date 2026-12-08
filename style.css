@@ -413,11 +413,35 @@ body {
   gap: 8px;
 }
 
+.hero-roster {
+  display: grid;
+  grid-template-columns: repeat(6, 34px);
+  gap: 4px;
+  align-self: center;
+}
+
+.roster-mon {
+  width: 34px;
+  height: 34px;
+  padding: 1px;
+  border: 2px solid var(--ink);
+  background: #fff;
+  cursor: pointer;
+}
+
+.roster-mon svg,
+.gym-sprite svg,
+.dex-mon svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
 .gym-card {
   display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 2px;
+  flex-direction: row;
+  align-items: center;
+  gap: 6px;
   text-align: left;
   background: #fffdf6;
   color: var(--ink);
@@ -438,6 +462,41 @@ body {
   background: #e7f6df;
 }
 
+.gym-sprite {
+  width: 40px;
+  height: 40px;
+  flex: none;
+}
+
+.gym-copy {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.dex-roster {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+.dex-mon {
+  background: #fffdf6;
+  border: 2px solid var(--ink);
+  padding: 4px;
+  text-align: center;
+  font-size: 0.72rem;
+}
+
+.dex-mon svg {
+  height: 52px;
+}
+
+.dex-mon.is-locked {
+  filter: grayscale(1);
+  opacity: 0.45;
+}
 .gym-no {
   font-size: 0.72rem;
   font-weight: 700;

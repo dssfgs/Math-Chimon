@@ -14,7 +14,7 @@
       "stage": 1,
       "enemyName": "指數芽",
       "level": 8,
-      "spriteId": "stage1",
+      "spriteId": "gym1",
       "attackName": "指數爆發",
       "isBoss": false,
       "sections": [
@@ -26,7 +26,7 @@
       "stage": 2,
       "enemyName": "因式蟲",
       "level": 10,
-      "spriteId": "stage2",
+      "spriteId": "gym2",
       "attackName": "因式裂解",
       "isBoss": false,
       "sections": [
@@ -38,7 +38,7 @@
       "stage": 3,
       "enemyName": "百分狐",
       "level": 12,
-      "spriteId": "stage3",
+      "spriteId": "gym3",
       "attackName": "利率咬擊",
       "isBoss": false,
       "sections": [
@@ -50,7 +50,7 @@
       "stage": 4,
       "enemyName": "變分鳥",
       "level": 14,
-      "spriteId": "stage1",
+      "spriteId": "gym4",
       "attackName": "正比反撲",
       "isBoss": false,
       "sections": [
@@ -62,7 +62,7 @@
       "stage": 5,
       "enemyName": "方程狼",
       "level": 16,
-      "spriteId": "stage2",
+      "spriteId": "gym5",
       "attackName": "不等式撕咬",
       "isBoss": false,
       "sections": [
@@ -74,7 +74,7 @@
       "stage": 6,
       "enemyName": "圖像龍",
       "level": 18,
-      "spriteId": "stage3",
+      "spriteId": "gym6",
       "attackName": "拋物線吐息",
       "isBoss": false,
       "sections": [
@@ -86,7 +86,7 @@
       "stage": 7,
       "enemyName": "數列蛇",
       "level": 20,
-      "spriteId": "stage1",
+      "spriteId": "gym7",
       "attackName": "公差纏擊",
       "isBoss": false,
       "sections": [
@@ -98,7 +98,7 @@
       "stage": 8,
       "enemyName": "坐標龜",
       "level": 22,
-      "spriteId": "stage2",
+      "spriteId": "gym8",
       "attackName": "斜率衝撞",
       "isBoss": false,
       "sections": [
@@ -110,7 +110,7 @@
       "stage": 9,
       "enemyName": "圓形獅",
       "level": 24,
-      "spriteId": "stage3",
+      "spriteId": "gym9",
       "attackName": "切線咆哮",
       "isBoss": false,
       "sections": [
@@ -122,7 +122,7 @@
       "stage": 10,
       "enemyName": "三角鷹",
       "level": 26,
-      "spriteId": "stage1",
+      "spriteId": "gym10",
       "attackName": "方位俯衝",
       "isBoss": false,
       "sections": [
@@ -134,7 +134,7 @@
       "stage": 11,
       "enemyName": "立體熊",
       "level": 28,
-      "spriteId": "stage2",
+      "spriteId": "gym11",
       "attackName": "體積重擊",
       "isBoss": false,
       "sections": [
@@ -146,7 +146,7 @@
       "stage": 12,
       "enemyName": "統計龍",
       "level": 30,
-      "spriteId": "stage3",
+      "spriteId": "gym12",
       "attackName": "數據洪流",
       "isBoss": true,
       "sections": [

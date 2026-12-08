@@ -6,7 +6,7 @@ import {
   getEnemySprite,
   getSpiritBallSprite,
   getBadgeSprite
-} from './sprites.js';
+} from './sprites.js?v=10';
 
 const PROGRESS_STORAGE_KEY = 'chinesemon_progress_v1';
 const OPTION_LABELS = ['A', 'B', 'C', 'D'];
@@ -384,7 +384,12 @@ function syncModeButtons() {
 // ==================== 畫面 A：主頁渲染 ====================
 function renderHome() {
   el.homePlayerSprite.innerHTML = getPlayerSprite();
-  el.homeEnemySprite.innerHTML = getEnemySprite('stage1');
+  const roster = document.getElementById('home-roster');
+  if (roster) {
+    roster.innerHTML = gymData.stages.map((st) =>
+      `<button class="roster-mon" type="button" data-stage="${st.stage}" aria-label="${escapeHtml(st.enemy.name)}">${getEnemySprite(st.enemy.spriteId)}</button>`
+    ).join('');
+  }
   el.homeBadgeIcon.innerHTML = getBadgeSprite();
 
   const owned = progress.badges.filter((id) => String(id).startsWith('gym-')).length;
@@ -415,9 +420,12 @@ function renderGymList() {
     const owned = progress.badges.includes(`gym-${st.stage}`);
     const count = st.questions.length;
     return `<button class="gym-card${owned ? ' owned' : ''}" type="button" data-stage="${st.stage}" ${count ? '' : 'disabled'}>
-      <span class="gym-no">第 ${st.stage} 道館${owned ? '・已過關' : ''}</span>
-      <strong class="gym-topic">${escapeHtml(st.topic)}</strong>
-      <span class="gym-meta">${escapeHtml(st.enemy.name)}・${count} 題</span>
+      <span class="gym-sprite">${getEnemySprite(st.enemy.spriteId)}</span>
+      <span class="gym-copy">
+        <span class="gym-no">第 ${st.stage} 道館${owned ? '・已過關' : ''}</span>
+        <strong class="gym-topic">${escapeHtml(st.topic)}</strong>
+        <span class="gym-meta">${escapeHtml(st.enemy.name)}・${count} 題</span>
+      </span>
     </button>`;
   }).join('');
 }
@@ -858,8 +866,21 @@ function handleThrowSpiritBall() {
 }
 
 // ==================== 畫面 D：算靈圖鑑 ====================
+function renderDexRoster() {
+  const roster = document.getElementById('dex-roster');
+  if (!roster || !gymData) return;
+  roster.innerHTML = gymData.stages.map((st) => {
+    const owned = progress.badges.includes(`gym-${st.stage}`);
+    return `<div class="dex-mon${owned ? '' : ' is-locked'}">
+      ${getEnemySprite(st.enemy.spriteId)}
+      <span>${escapeHtml(st.enemy.name)}</span>
+    </div>`;
+  }).join('');
+}
+
 function renderPokedex() {
-  const unlocked = progress.unlockedDex.includes(gymData.id);
+  const unlocked = progress.badges.some((id) => String(id).startsWith('gym-'));
+  renderDexRoster();
 
   el.pokedexStatusPill.textContent = unlocked ? '已收服' : '未收服';
   el.pokedexStatusPill.style.background = unlocked ? '#2e7d5b' : '#64748b';
@@ -967,13 +988,14 @@ function bindEvents() {
   });
 
   const gymList = document.getElementById('gym-list');
-  if (gymList) {
-    gymList.addEventListener('click', (event) => {
-      const card = event.target.closest('[data-stage]');
-      if (!card || card.disabled) return;
-      startGymBattle(Number(card.dataset.stage));
-    });
-  }
+  const homeRoster = document.getElementById('home-roster');
+  const startFromCard = (event) => {
+    const card = event.target.closest('[data-stage]');
+    if (!card || card.disabled) return;
+    startGymBattle(Number(card.dataset.stage));
+  };
+  if (gymList) gymList.addEventListener('click', startFromCard);
+  if (homeRoster) homeRoster.addEventListener('click', startFromCard);
   listen(el.btnPokedexGoGym, 'click', () => {
     audio.playClick();
     showScreen('home');
@@ -1192,7 +1214,7 @@ async function init() {
   bindEvents();
 
   try {
-    const res = await fetch('./data/math.json?v=9');
+    const res = await fetch('./data/math.json?v=10');
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     const raw = await res.json();
     gymData = normalizeGymData(raw);
