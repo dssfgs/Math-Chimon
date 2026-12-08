@@ -1096,6 +1096,41 @@ function bindEvents() {
 
   listen(el.btnThrowBall, 'click', handleThrowSpiritBall);
   listen(el.btnUsePotion, 'click', handleUsePotion);
+  setupInstallPrompt();
+}
+
+function setupInstallPrompt() {
+  const button = document.getElementById('btn-install');
+  const hint = document.getElementById('install-hint');
+  if (!button) return;
+  const standalone = window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone === true;
+  if (standalone) return;
+
+  let deferredPrompt = null;
+  window.addEventListener('beforeinstallprompt', (event) => {
+    event.preventDefault();
+    deferredPrompt = event;
+    button.classList.remove('hidden');
+  });
+
+  const ios = /iphone|ipad|ipod/i.test(navigator.userAgent)
+    || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  if (ios) button.classList.remove('hidden');
+
+  button.addEventListener('click', async () => {
+    audio.playClick();
+    if (deferredPrompt) {
+      deferredPrompt.prompt();
+      try { await deferredPrompt.userChoice; } catch (err) { /* 使用者取消 */ }
+      deferredPrompt = null;
+      button.classList.add('hidden');
+      if (hint) hint.classList.add('hidden');
+      return;
+    }
+    if (!hint) return;
+    hint.textContent = '用 Safari 按「分享」，再選「加入主畫面」。';
+    hint.classList.remove('hidden');
+  });
 }
 
 function reloadFreshShell() {
@@ -1127,7 +1162,7 @@ async function init() {
   bindEvents();
 
   try {
-    const res = await fetch('./data/math.json?v=6');
+    const res = await fetch('./data/math.json?v=8');
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     const raw = await res.json();
     gymData = normalizeGymData(raw);

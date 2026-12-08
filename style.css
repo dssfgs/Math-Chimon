@@ -221,6 +221,21 @@ body {
   background: var(--secondary-hover);
 }
 
+.pixel-btn-install {
+  background: var(--bezel-bg);
+}
+
+.install-hint {
+  margin: 0;
+  text-align: center;
+  font-size: 0.88rem;
+  line-height: 1.45;
+  color: var(--ink);
+  background: #fff7d6;
+  border: 2px solid var(--ink);
+  padding: 8px 10px;
+}
+
 .pixel-btn-danger {
   background: var(--danger);
 }

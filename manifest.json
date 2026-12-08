@@ -1,0 +1,31 @@
+{
+  "name": "數學小精寶：DSE 十二道館",
+  "short_name": "數學道館",
+  "description": "香港 DSE 數學核心，像素風道館對戰。可加到主畫面，離線也能開。",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#1b2432",
+  "theme_color": "#1b2432",
+  "lang": "zh-Hant-HK",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

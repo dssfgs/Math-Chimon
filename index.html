@@ -3,8 +3,16 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#1b2432" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="數學道館" />
   <title>數學小精寶｜DSE 數學寶可夢：十二道館</title>
   <meta name="description" content="將香港中學文憑試（DSE）數學科核心概念轉化為復古像素風回合制對戰遊戲，從第 1 道館「指數與代數」開始收服算靈！" />
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" href="./icons/favicon-32.png" sizes="32x32" />
+  <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DotGothic16&family=Noto+Sans+TC:wght@500;700&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet" />
@@ -12,7 +20,7 @@
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
   <link rel="stylesheet" href="./vendor/cm/fonts.css" />
-  <link rel="stylesheet" href="./style.css?v=6" />
+  <link rel="stylesheet" href="./style.css?v=8" />
 </head>
 <body>
   <div class="console-shell">
@@ -77,6 +85,10 @@
           <button id="btn-open-pokedex" class="pixel-btn pixel-btn-secondary" type="button">
             📖 算靈圖鑑（溫習筆記）
           </button>
+          <button id="btn-install" class="pixel-btn pixel-btn-install hidden" type="button">
+            ＋ 加到主畫面
+          </button>
+          <p id="install-hint" class="install-hint hidden"></p>
           <button id="btn-reset-progress" class="pixel-btn pixel-btn-danger" type="button">
             ↺ 重置進度
           </button>
@@ -360,7 +372,7 @@
     <div class="figure-reader-card">
       <div class="figure-reader-bar">
         <span>讀圖</span>
-        <span class="figure-reader-hint">拖動畫面，或用按鈕放大</span>
+        <span class="figure-reader-hint">雙指放大，拖動查看</span>
         <button id="btn-close-figure" class="pixel-mini-btn" type="button">關閉</button>
       </div>
       <div id="figure-reader-stage" class="figure-reader-stage"></div>
@@ -372,6 +384,13 @@
     </div>
   </div>
 
-  <script type="module" src="./app.js?v=7"></script>
+  <script type="module" src="./app.js?v=8"></script>
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('./sw.js').catch(() => {});
+      });
+    }
+  </script>
 </body>
 </html>
