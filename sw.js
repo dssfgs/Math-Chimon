@@ -2,7 +2,7 @@ const CACHE = 'math-chimon-v10';
 const PRECACHE = [
   './',
   './index.html',
-  './app.js?v=10',
+  './app.js?v=11',
   './style.css?v=10',
   './audio.js',
   './sprites.js',

@@ -261,7 +261,7 @@ function normalizeGymData(raw) {
         name: st.enemy?.name || st.enemyName || `第 ${stageNum} 關算靈`,
         level: st.enemy?.level || st.level || stageNum,
         element: (st.sections && st.sections[0]) || st.enemy?.element || elementType,
-        spriteId: st.enemy?.spriteId || visual.spriteId,
+        spriteId: st.spriteId || st.enemy?.spriteId || `gym${stageNum}`,
         attackName: st.enemy?.attackName || visual.attackName
       },
       topic: (st.sections && st.sections[0]) || st.description || `第 ${stageNum} 道館`,
