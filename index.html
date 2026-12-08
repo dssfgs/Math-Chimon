@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-HK">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>數學小精寶｜DSE 數學寶可夢：十二道館</title>
+  <meta name="description" content="將香港中學文憑試（DSE）數學科核心概念轉化為復古像素風回合制對戰遊戲，從第 1 道館「指數與代數」開始收服算靈！" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DotGothic16&family=Noto+Sans+TC:wght@500;700&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div class="console-shell">
+    <header class="top-bar">
+      <div class="top-bar-left">
+        <span class="console-brand">DSE-GBC</span>
+        <span id="top-screen-label">道館主頁</span>
+      </div>
+    </header>
+    <main id="game-viewport">
+      <section id="screen-home" class="screen active">
+        <div class="title-hero pixel-box">
+          <h1>數學寶可夢：DSE 十二道館</h1>
+          <p>挑戰第 1 道館「指數與代數」，擊敗「算靈」三階段進化！</p>
+        </div>
+        <nav>
+          <button id="btn-enter-gym" class="pixel-btn pixel-btn-primary">▶ 進入數學道館</button>
+        </nav>
+      </section>
+    </main>
+  </div>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
