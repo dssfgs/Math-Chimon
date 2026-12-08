@@ -951,7 +951,7 @@ async function init() {
   bindEvents();
 
   try {
-    const res = await fetch('./data/math.json');
+    const res = await fetch('./data/math.json?v=5');
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     const raw = await res.json();
     gymData = normalizeGymData(raw);
