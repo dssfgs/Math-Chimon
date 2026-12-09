@@ -25,21 +25,24 @@ const SECTION_NOTES = {
     String.raw`$a^0 = 1$（$a \ne 0$），$a^{-n} = \dfrac{1}{a^n}$，$a^{m/n} = \sqrt[n]{a^m}$。`,
     String.raw`對數：$\log_a (xy) = \log_a x + \log_a y$，$\log_a \dfrac{x}{y} = \log_a x - \log_a y$，$\log_a (x^n) = n\log_a x$。`,
     String.raw`換底：$\log_a b = \dfrac{1}{\log_b a} = \dfrac{\log_c b}{\log_c a}$。真數必須為正，底數為正且不等於 $1$。`,
-    String.raw`根式：$\sqrt{a}\sqrt{b} = \sqrt{ab}$。分母有根號時先有理化。`
+    String.raw`進制轉換：二進制與十六進制按位值展開為 $2^n$ 或 $16^n$ 之和（$\mathrm{A}=10,\dots,\mathrm{F}=15$）。`,
+    String.raw`複數：$i^2 = -1$，$i^4 = 1$；分母有 $a+bi$ 時上下同乘共軛複數 $a-bi$ 化為實數分母。`
   ],
   2: [
     String.raw`換主項：先處理分母和根號，兩邊做同一運算，最後只留主項在一邊。`,
     String.raw`恆等式用比較係數，或代入方便的數（例如 $0$、$1$、$-1$）求未知係數。`,
     String.raw`因式分解先提公因式，再試平方差 $a^2 - b^2 = (a-b)(a+b)$、完全平方和十字相乘。`,
     String.raw`立方和差：$a^3 \pm b^3 = (a \pm b)(a^2 \mp ab + b^2)$。`,
-    String.raw`分組時先觀察哪兩項有公因式，抽出後再看括號是否相同。`
+    String.raw`餘式與因式定理：$f(x)$ 除以 $ax-b$ 的餘數為 $f\!\left(\dfrac{b}{a}\right)$；若整除則餘數為 $0$。`,
+    String.raw`H.C.F. 取共同因式的最低次方；L.C.M. 取所有因式的最高次方。`
   ],
   3: [
     String.raw`百分變化 $= \dfrac{\text{新值} - \text{舊值}}{\text{舊值}} \times 100\%$。減去的是舊值，不是新值。`,
-    String.raw`盈虧百分率以成本做分母。先分清成本、標價、售價。`,
-    String.raw`售價 $=$ 標價 $\times$（$1 -$ 折扣率）。八折是標價的 $80\%$。`,
-    String.raw`單利 $I = PRT$。複利 $A = P(1+r)^n$，$r$ 是每一期的利率，$n$ 是期數。`,
-    String.raw`比例尺是圖上距離 : 實際距離，先把單位化成一樣。`
+    String.raw`盈虧百分率以成本做分母；售價 $=$ 標價 $\times$（$1 -$ 折扣率）。`,
+    String.raw`複利 $A = P(1+r)^n$，$r$ 是每一期的利率，$n$ 是期數。`,
+    String.raw`連比與速率：先通一公共項再求比；平均速率 $=$ 總路程 $\div$ 總時間。`,
+    String.raw`比例尺是圖上距離 : 實際距離，面積比為長度比的平方，先把單位化成一致。`,
+    String.raw`近似與誤差：最大絕對誤差 $=$ 準確度單位的一半，實際值滿足下限 $\le x <$ 上限。`
   ],
   4: [
     String.raw`正變 $y = kx$，反變 $y = \dfrac{k}{x}$，聯變 $y = kxz$。`,
@@ -48,56 +51,57 @@ const SECTION_NOTES = {
     String.raw`正變的圖像是過原點的直線；反變的圖像是雙曲線，不過原點。`
   ],
   5: [
-    String.raw`二次方程 $ax^2 + bx + c = 0$：$x = \dfrac{-b \pm \sqrt{b^2 - 4ac}}{2a}$。`,
-    String.raw`判別式 $\Delta = b^2 - 4ac$。$\Delta > 0$ 兩個相異實根，$\Delta = 0$ 兩個相等實根，$\Delta < 0$ 沒有實根。`,
+    String.raw`二次方程 $ax^2 + bx + c = 0$：$x = \dfrac{-b \pm \sqrt{b^2 - 4ac}}{2a}$；判別式 $\Delta = b^2 - 4ac$。`,
     String.raw`兩根之和 $= -\dfrac{b}{a}$，兩根之積 $= \dfrac{c}{a}$。`,
-    String.raw`不等式兩邊乘或除以負數，不等號要轉向。先畫數線，再取區間。`,
-    String.raw`分式不等式先移項通分，考慮分母不可為零，再在數線上標臨界點。`
+    String.raw`聯立方程用代入法或加減消元法；應用題先設未知數再列式。`,
+    String.raw`不等式兩邊乘或除以負數，不等號要轉向。複合不等式分清「及」取交集、「或」取聯集。`,
+    String.raw`線性規劃先畫可行域並求各頂點坐標，再代入目標函數找最大或最小值。`
   ],
   6: [
+    String.raw`函數求值：$f(g(m))$ 是把 $f(x)$ 中的每個 $x$ 整體代換成 $(g(m))$。`,
     String.raw`$y = a(x-h)^2 + k$ 的頂點是 $(h,k)$，對稱軸是 $x = h$。`,
     String.raw`$y = ax^2 + bx + c$ 的對稱軸是 $x = -\dfrac{b}{2a}$。$a > 0$ 開口向上，$a < 0$ 開口向下。`,
     String.raw`$y$ 截距：令 $x = 0$。$x$ 截距：令 $y = 0$ 再解方程。`,
-    String.raw`看圖像先找開口、頂點或對稱軸、截距，再判斷所求的值落在哪一段。`
+    String.raw`看圖像先找開口、頂點或對稱軸、截距，再判斷圖像平移或反射後的方程。`
   ],
   7: [
     String.raw`等差通項 $T_n = a + (n-1)d$。和 $S_n = \dfrac{n}{2}\big(2a + (n-1)d\big) = \dfrac{n}{2}(a+l)$。`,
     String.raw`等比通項 $T_n = ar^{n-1}$。$r \ne 1$ 時，$S_n = \dfrac{a(r^n - 1)}{r-1}$。`,
-    String.raw`先判斷是等差還是等比，再找首項和公差或公比。`,
+    String.raw`遞歸數列與點子圖案按遞推式逐步順推或反推各項。`,
     String.raw`由 $S_n$ 求 $T_n$：$T_1 = S_1$，$n \ge 2$ 時 $T_n = S_n - S_{n-1}$。`
   ],
   8: [
     String.raw`斜率 $m = \dfrac{y_2 - y_1}{x_2 - x_1}$。平行則斜率相等；垂直則 $m_1 m_2 = -1$。`,
     String.raw`中點 $\left(\dfrac{x_1+x_2}{2}, \dfrac{y_1+y_2}{2}\right)$。距離 $\sqrt{(x_2-x_1)^2 + (y_2-y_1)^2}$。`,
+    String.raw`極坐標 $(r,\theta)$ 與直角坐標 $(r\cos\theta, r\sin\theta)$ 互化；旋轉與反射先畫草圖定象限。`,
     String.raw`圓：$(x-h)^2 + (y-k)^2 = r^2$。一般式 $x^2 + y^2 + Dx + Ey + F = 0$，圓心 $\left(-\dfrac{D}{2}, -\dfrac{E}{2}\right)$。`,
-    String.raw`到兩點等距的軌跡是垂直平分線；到一定點距離不變的軌跡是圓。`
+    String.raw`到兩點等距的軌跡是垂直平分線；到一定點距離不變的軌跡是圓；外心、垂心與內心善用幾何性質與斜率。`
   ],
   9: [
     String.raw`三角形內角和是 $180^\circ$。外角等於兩個內對角之和。`,
-    String.raw`全等：SSS、SAS、ASA、RHS。相似：AAA、兩邊成比例且夾角相等、三邊成比例。`,
+    String.raw`全等與相似：由相似三角形求邊長比、面積比（邊長比的平方）。`,
     String.raw`同弧上的圓周角相等，圓心角是圓周角的兩倍。直徑所對的圓周角是直角。`,
-    String.raw`切線垂直於過切點的半徑。由圓外一點所引兩切線等長。`,
-    String.raw`交錯弓形：切線與弦的夾角，等於弦所對的圓周角。多邊形內角和是 $(n-2)\times 180^\circ$。`
+    String.raw`切線垂直於過切點的半徑；交錯弓形：切線與弦的夾角等於弦所對的圓周角。`,
+    String.raw`多邊形內角和 $(n-2)\times 180^\circ$，外角和 $360^\circ$；弧長 $= 2\pi r \cdot \dfrac{\theta}{360^\circ}$，扇形面積 $= \pi r^2 \cdot \dfrac{\theta}{360^\circ}$。`
   ],
   10: [
     String.raw`$\sin$、$\cos$、$\tan$ 先對好斜邊、對邊、鄰邊。$\tan \theta = \dfrac{\sin \theta}{\cos \theta}$。`,
-    String.raw`正弦公式 $\dfrac{a}{\sin A} = \dfrac{b}{\sin B} = 2R$。已知兩角一邊，或兩邊和其中一邊的對角時常用。`,
-    String.raw`餘弦公式 $c^2 = a^2 + b^2 - 2ab\cos C$。已知三邊，或兩邊及其夾角時常用。`,
-    String.raw`三角形面積 $= \dfrac{1}{2}ab\sin C$。`,
-    String.raw`方位角從正北順時針量。先畫草圖，標北，再找要求的角。`
+    String.raw`正弦公式 $\dfrac{a}{\sin A} = \dfrac{b}{\sin B} = 2R$；餘弦公式 $c^2 = a^2 + b^2 - 2ab\cos C$；面積 $= \dfrac{1}{2}ab\sin C$。`,
+    String.raw`三角方程先解基礎三角比再按象限與區間數根的個數；圖像留意週期與振幅。`,
+    String.raw`三維三角先找線面角或兩面角的直角三角形；方位角從正北順時針量。`
   ],
   11: [
     String.raw`棱柱體積 $=$ 底面積 $\times$ 高。圓柱 $\pi r^2 h$。錐和棱錐是同底同高棱柱的 $\dfrac{1}{3}$。`,
     String.raw`球體積 $\dfrac{4}{3}\pi r^3$，球表面積 $4\pi r^2$。`,
-    String.raw`相似圖形：長度比 $k$，面積比 $k^2$，體積比 $k^3$。`,
-    String.raw`求積先確認底和對應的高，單位先化成一致。`
+    String.raw`相似立體：長度比 $k$，表面積比 $k^2$，體積比 $k^3$；平截頭體用大錐減小錐。`,
+    String.raw`求積先確認底和對應的高，表面面積留意有否蓋面，單位先化成一致。`
   ],
   12: [
-    String.raw`平均、中位數、眾數量度集中趨勢。分組數據用組中點估計平均。`,
-    String.raw`分佈域 $=$ 最大 $-$ 最小。四分位數間距 $= Q_3 - Q_1$。`,
-    String.raw`每個數據加同一個常數，標準差不變；每個數據乘 $k$，標準差乘 $|k|$。`,
-    String.raw`概率在 $0$ 與 $1$ 之間。互斥事件概率相加，獨立事件概率相乘。$P(A') = 1 - P(A)$。`,
-    String.raw`幹葉圖、累積頻數曲線先讀中位數和四分位數，再判斷分佈域或四分位數間距。`
+    String.raw`平均、中位數、眾數量度集中趨勢；分佈域 $=$ 最大 $-$ 最小，四分位數間距 $= Q_3 - Q_1$。`,
+    String.raw`標準分 $z = \dfrac{x - \mu}{\sigma}$；每個數據加常數時方差不變，乘 $k$ 時標準差乘 $|k|$、方差乘 $k^2$。`,
+    String.raw`幹葉圖、框線圖及棒形圖先數總頻數再定 $Q_1$、中位數與 $Q_3$。`,
+    String.raw`排列 $P^n_r$ 計較次序，組合 $C^n_r$ 不計次序；「不相鄰」用插空法，「至少」常用補集計算。`,
+    String.raw`概率在 $0$ 與 $1$ 之間，互斥相加、獨立相乘，$P(A') = 1 - P(A)$。`
   ]
 };
 
@@ -1409,7 +1413,7 @@ async function init() {
   bindEvents();
 
   try {
-    const res = await fetch('./data/math.json?v=13');
+    const res = await fetch('./data/math.json?v=14');
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     const raw = await res.json();
     gymData = normalizeGymData(raw);
