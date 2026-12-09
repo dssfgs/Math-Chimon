@@ -6,11 +6,13 @@ import {
   getEnemySprite,
   getSpiritBallSprite,
   getBadgeSprite
-} from './sprites.js?v=10';
+} from './sprites.js?v=11';
 
 const PROGRESS_STORAGE_KEY = 'chinesemon_progress_v1';
 const OPTION_LABELS = ['A', 'B', 'C', 'D'];
-const TOTAL_GYMS = 12;
+const LEVEL_STORAGE_KEY = 'mathchimon_level_v1';
+const DEFAULT_LEVEL = 3;
+const ROSTER_SIZE = 12;
 const QUICK_MODE_PER_STAGE = 5;
 
 const STAGE_VISUAL_META = {
@@ -20,88 +22,305 @@ const STAGE_VISUAL_META = {
 };
 
 const SECTION_NOTES = {
-  1: [
-    String.raw`指數定律：$a^m \cdot a^n = a^{m+n}$，$\dfrac{a^m}{a^n} = a^{m-n}$，$(a^m)^n = a^{mn}$。`,
-    String.raw`$a^0 = 1$（$a \ne 0$），$a^{-n} = \dfrac{1}{a^n}$，$a^{m/n} = \sqrt[n]{a^m}$。`,
-    String.raw`對數：$\log_a (xy) = \log_a x + \log_a y$，$\log_a \dfrac{x}{y} = \log_a x - \log_a y$，$\log_a (x^n) = n\log_a x$。`,
-    String.raw`換底：$\log_a b = \dfrac{1}{\log_b a} = \dfrac{\log_c b}{\log_c a}$。真數必須為正，底數為正且不等於 $1$。`,
-    String.raw`進制轉換：二進制與十六進制按位值展開為 $2^n$ 或 $16^n$ 之和（$\mathrm{A}=10,\dots,\mathrm{F}=15$）。`,
-    String.raw`複數：$i^2 = -1$，$i^4 = 1$；分母有 $a+bi$ 時上下同乘共軛複數 $a-bi$ 化為實數分母。`
+  'j-01': [
+    String.raw`有效數字由左起第一個非零數字開始數；捨入只看下一位，$5$ 或以上進一。`,
+    String.raw`最大絕對誤差 $=$ 準確度單位的一半。量得 $25\text{ m}$（準確至最接近的 m）即 $24.5 \le x < 25.5$。`,
+    String.raw`求積或求商的範圍：最大值用各上限，最小值用各下限；除法求最大值用「上限 $\div$ 下限」。`,
+    String.raw`相對誤差 $= \dfrac{\text{最大絕對誤差}}{\text{量度值}}$，百分誤差再乘 $100\%$。`
   ],
-  2: [
-    String.raw`換主項：先處理分母和根號，兩邊做同一運算，最後只留主項在一邊。`,
-    String.raw`恆等式用比較係數，或代入方便的數（例如 $0$、$1$、$-1$）求未知係數。`,
-    String.raw`因式分解先提公因式，再試平方差 $a^2 - b^2 = (a-b)(a+b)$、完全平方和十字相乘。`,
-    String.raw`立方和差：$a^3 \pm b^3 = (a \pm b)(a^2 \mp ab + b^2)$。`,
-    String.raw`餘式與因式定理：$f(x)$ 除以 $ax-b$ 的餘數為 $f\!\left(\dfrac{b}{a}\right)$；若整除則餘數為 $0$。`,
-    String.raw`H.C.F. 取共同因式的最低次方；L.C.M. 取所有因式的最高次方。`
+  'j-02': [
+    String.raw`由方程求 $x:y$：把 $x$ 項和 $y$ 項分到兩邊，再寫成比。`,
+    String.raw`連比要先通一公共項，例如 $a:b = 4:3$、$a:c = 2:5$ 化成 $a:b:c = 4:3:10$。`,
+    String.raw`平均速率 $=$ 總路程 $\div$ 總時間，不是兩個速率的平均。留意分鐘和小時的換算。`,
+    String.raw`比例尺 $1:n$ 是長度比。面積比是 $1:n^2$，先把單位化成一致再計。`,
+    String.raw`混合題：總成本 $\div$ 總重量 $=$ 混合後的單位成本。`
   ],
-  3: [
-    String.raw`百分變化 $= \dfrac{\text{新值} - \text{舊值}}{\text{舊值}} \times 100\%$。減去的是舊值，不是新值。`,
-    String.raw`盈虧百分率以成本做分母；售價 $=$ 標價 $\times$（$1 -$ 折扣率）。`,
-    String.raw`複利 $A = P(1+r)^n$，$r$ 是每一期的利率，$n$ 是期數。`,
-    String.raw`連比與速率：先通一公共項再求比；平均速率 $=$ 總路程 $\div$ 總時間。`,
-    String.raw`比例尺是圖上距離 : 實際距離，面積比為長度比的平方，先把單位化成一致。`,
-    String.raw`近似與誤差：最大絕對誤差 $=$ 準確度單位的一半，實際值滿足下限 $\le x <$ 上限。`
+  'j-03': [
+    String.raw`主項變換：先去分母、展開，把含主項的項移到同一邊，抽出主項後再除。`,
+    String.raw`$(a \pm b)^2 = a^2 \pm 2ab + b^2$，$(a+b)(a-b) = a^2 - b^2$。`,
+    String.raw`恆等式（$\equiv$）對所有 $x$ 成立：兩邊展開後比較同類項的係數。`,
+    String.raw`亦可代入方便的數（例如 $0$、$1$、$-1$）直接求未知常數。`
   ],
-  4: [
-    String.raw`正變 $y = kx$，反變 $y = \dfrac{k}{x}$，聯變 $y = kxz$。`,
-    String.raw`部分變：$y = kx + c$，或 $y = \dfrac{k}{x} + c$。常數部分不隨變數改變。`,
-    String.raw`先用一組已知值求 $k$（和 $c$），再代入要求的一組。`,
-    String.raw`正變的圖像是過原點的直線；反變的圖像是雙曲線，不過原點。`
+  'j-04': [
+    String.raw`代入法：由一式寫出一個未知數，代入另一式。`,
+    String.raw`消元法：把兩式乘成某未知數的係數相同，再相加或相減。`,
+    String.raw`連等式 $A = B = C$ 可拆成 $A = C$ 和 $B = C$ 兩條方程。`,
+    String.raw`應用題先設未知數、列兩條方程，解後記得回答題目所問的量。`
   ],
-  5: [
-    String.raw`二次方程 $ax^2 + bx + c = 0$：$x = \dfrac{-b \pm \sqrt{b^2 - 4ac}}{2a}$；判別式 $\Delta = b^2 - 4ac$。`,
+  'j-05': [
+    String.raw`點子圖案：逐個圖案寫出數目，找出每次增加多少。`,
+    String.raw`遞推數列（例如 $a_{n+2} = a_{n+1} + a_n$）：由已知項順推，或設未知項列方程反推。`,
+    String.raw`已知相隔的兩項時，設中間一項為 $x$，按遞推式寫出其他項再解 $x$。`
+  ],
+  'j-06': [
+    String.raw`三角形內角和 $180^\circ$；外角等於兩個內對角之和。平行線：同位角、內錯角相等，同旁內角互補。`,
+    String.raw`$n$ 邊形內角和 $(n-2)\times 180^\circ$，外角和 $360^\circ$。正 $n$ 邊形每個外角 $\dfrac{360^\circ}{n}$。`,
+    String.raw`正 $n$ 邊形有 $n$ 條反射對稱軸，旋轉對稱的折式數目為 $n$；對角線數目 $\dfrac{n(n-3)}{2}$。`,
+    String.raw`畢氏定理 $a^2 + b^2 = c^2$。常見組合：$3,4,5$；$5,12,13$；$8,15,17$；$7,24,25$；$9,40,41$。`,
+    String.raw`相似三角形對應邊成比例；面積比是邊長比的平方。同高的三角形，面積比等於底邊比。`
+  ],
+  'j-07': [
+    String.raw`極坐標 $(r,\theta)$ 對應直角坐標 $(r\cos\theta, r\sin\theta)$；$r = \sqrt{x^2+y^2}$，$\theta$ 由象限決定。`,
+    String.raw`繞原點逆時針旋轉 $90^\circ$：$(x,y) \to (-y,x)$。順時針旋轉 $90^\circ$：$(x,y) \to (y,-x)$。旋轉 $180^\circ$：$(-x,-y)$。`,
+    String.raw`對 $x$ 軸反射：$(x,-y)$。對 $y$ 軸反射：$(-x,y)$。對直線 $x = a$ 反射：$(2a-x, y)$。`,
+    String.raw`極坐標中旋轉只改 $\theta$；兩點的 $\theta$ 相差 $90^\circ$ 時可用畢氏定理求距離。`
+  ],
+  'j-08': [
+    String.raw`弧長 $= 2\pi r \times \dfrac{\theta}{360^\circ}$，扇形面積 $= \pi r^2 \times \dfrac{\theta}{360^\circ} = \dfrac{1}{2} \times$ 弧長 $\times r$。`,
+    String.raw`扇形周界 $=$ 弧長 $+ 2r$。弓形面積 $=$ 扇形面積 $-$ 三角形面積。`,
+    String.raw`角柱體積 $=$ 底面積 $\times$ 高；總表面面積 $=$ 兩個底 $+$ 各側面。`,
+    String.raw`圓柱體積 $\pi r^2 h$，曲面面積 $2\pi r h$，總表面面積 $2\pi r h + 2\pi r^2$。`
+  ],
+  'f3-01': [
+    String.raw`先提公因式，再看項數：兩項試平方差，三項試完全平方或十字相乘，四項以上試分組。`,
+    String.raw`$a^2 - b^2 = (a-b)(a+b)$；$a^2 \pm 2ab + b^2 = (a \pm b)^2$。`,
+    String.raw`分組後要出現相同的括號，才能再提公因式。`,
+    String.raw`立方和差：$a^3 \pm b^3 = (a \pm b)(a^2 \mp ab + b^2)$。`
+  ],
+  'f3-02': [
+    String.raw`$a^m \cdot a^n = a^{m+n}$，$\dfrac{a^m}{a^n} = a^{m-n}$，$(a^m)^n = a^{mn}$，$(ab)^n = a^n b^n$。`,
+    String.raw`$a^0 = 1$（$a \ne 0$），$a^{-n} = \dfrac{1}{a^n}$。`,
+    String.raw`底數不同時先化成同底，例如 $9 = 3^2$、$27 = 3^3$、$8 = 2^3$。`,
+    String.raw`二進制和十六進制按位值展開成 $2^n$ 或 $16^n$ 之和（$\mathrm{A}=10,\dots,\mathrm{F}=15$）。`
+  ],
+  'f3-03': [
+    String.raw`百分變化 $= \dfrac{\text{新值} - \text{舊值}}{\text{舊值}} \times 100\%$。`,
+    String.raw`盈利或虧蝕百分率以成本做分母；售價 $=$ 標價 $\times (1 -$ 折扣率$)$。`,
+    String.raw`複利息 $A = P(1 + r)^n$：$r$ 是每一期的利率，$n$ 是期數。每月一結即 $r = \dfrac{\text{年利率}}{12}$。`,
+    String.raw`連續變化要相乘：先升 $20\%$ 再降 $20\%$ 是 $1.2 \times 0.8 = 0.96$，不是不變。`
+  ],
+  'f3-04': [
+    String.raw`不等式兩邊同加或同減一個數，不等號方向不變。`,
+    String.raw`兩邊同乘或同除以正數，方向不變；同乘或同除以負數，不等號要轉向。`,
+    String.raw`$a > b$ 不能推出 $a^2 > b^2$（例如 $1 > -2$）。`,
+    String.raw`解一元一次不等式的步驟與解方程相同，只是除以負數時轉向。`
+  ],
+  'f3-05': [
+    String.raw`概率 $= \dfrac{\text{合乎條件的結果數目}}{\text{所有可能結果的數目}}$，數值在 $0$ 與 $1$ 之間。`,
+    String.raw`同時抽出兩個：用列表或樹形圖列出所有組合，不計次序。`,
+    String.raw`$P(\text{不發生}) = 1 - P(\text{發生})$。`,
+    String.raw`期望值 $=$ 各結果的值 $\times$ 該結果的概率，再全部相加。`
+  ],
+  'f3-06': [
+    String.raw`平均值 $= \dfrac{\text{總和}}{\text{數據數目}}$；已知平均值可反求總和。`,
+    String.raw`中位數：先由小至大排列，取中間一個；數據數目是偶數時取中間兩個的平均。`,
+    String.raw`眾數是出現次數最多的數據，可以多於一個。`,
+    String.raw`合併兩組：整體平均值 $= \dfrac{n_1 \bar{x}_1 + n_2 \bar{x}_2}{n_1 + n_2}$。`
+  ],
+  'f3-07': [
+    String.raw`外心：三邊垂直平分線的交點，與三個頂點等距。直角三角形的外心是斜邊的中點。`,
+    String.raw`內心：三條角平分線的交點，與三邊等距。`,
+    String.raw`垂心：三條高的交點。形心：三條中線的交點。`,
+    String.raw`坐標題：垂心用「高垂直於對邊」（$m_1 m_2 = -1$）列式；內心到兩軸的距離相等。`
+  ],
+  'f3-08': [
+    String.raw`平行四邊形：對邊平行且相等，對角相等，對角線互相平分。`,
+    String.raw`菱形的對角線互相垂直並平分各內角；長方形的對角線相等；正方形兼有兩者的性質。`,
+    String.raw`中點定理：連接三角形兩邊中點的線段平行於第三邊，長度是它的一半。`,
+    String.raw`平行線造成相似三角形：先找對應邊的比，面積比是邊長比的平方。`,
+    String.raw`同高的三角形，面積比等於底邊比。`
+  ],
+  'f3-09': [
+    String.raw`正方體有 $9$ 個反射對稱平面和 $13$ 條旋轉對稱軸；正四面體有 $6$ 個反射對稱平面和 $7$ 條旋轉對稱軸。`,
+    String.raw`歐拉公式：凸多面體的頂點數 $V$、棱數 $E$ 和面數 $F$ 滿足 $V - E + F = 2$。`,
+    String.raw`直線與平面的交角，是直線與它在該平面上的投影之間的角。`,
+    String.raw`兩平面的交角：在交線上取一點，兩平面內各作一條垂直於交線的直線，兩線的夾角便是。`
+  ],
+  'f3-10': [
+    String.raw`角錐和圓錐的體積 $= \dfrac{1}{3} \times$ 底面積 $\times$ 高。圓錐曲面面積 $= \pi r \ell$，$\ell$ 是斜高。`,
+    String.raw`球體體積 $\dfrac{4}{3}\pi r^3$，表面面積 $4\pi r^2$。半球體的總表面面積是 $3\pi r^2$。`,
+    String.raw`相似立體：長度比 $k$，面積比 $k^2$，體積比 $k^3$。`,
+    String.raw`平截頭體的體積 $=$ 大錐體 $-$ 小錐體；兩個錐體相似。`
+  ],
+  'f3-11': [
+    String.raw`$\tan\theta = \dfrac{\sin\theta}{\cos\theta}$，$\sin^2\theta + \cos^2\theta = 1$。`,
+    String.raw`餘角關係：$\sin(90^\circ - \theta) = \cos\theta$，$\cos(90^\circ - \theta) = \sin\theta$，$\tan(90^\circ - \theta) = \dfrac{1}{\tan\theta}$。`,
+    String.raw`特殊角：$\sin 30^\circ = \dfrac{1}{2}$，$\sin 45^\circ = \dfrac{\sqrt{2}}{2}$，$\sin 60^\circ = \dfrac{\sqrt{3}}{2}$，$\tan 45^\circ = 1$。`,
+    String.raw`已知三邊之比的直角三角形，先認出直角所在，再寫各角的三角比。`
+  ],
+  'f3-12': [
+    String.raw`直角三角形：對邊 $=$ 斜邊 $\times \sin\theta$，鄰邊 $=$ 斜邊 $\times \cos\theta$，對邊 $=$ 鄰邊 $\times \tan\theta$。`,
+    String.raw`兩個直角三角形共用一邊時，先用一個三角形寫出公共邊，再代入另一個。`,
+    String.raw`羅盤方位由南北方向起量，例如 N$32^\circ$E；真方位角由正北順時針量。`,
+    String.raw`與 $O$ 等距的兩點和 $O$ 組成等腰三角形，底角相等。`
+  ],
+  'f3-13': [
+    String.raw`距離 $= \sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}$；中點 $\left(\dfrac{x_1+x_2}{2}, \dfrac{y_1+y_2}{2}\right)$。`,
+    String.raw`斜率 $m = \dfrac{y_2 - y_1}{x_2 - x_1}$。直線 $Ax + By + C = 0$ 的斜率是 $-\dfrac{A}{B}$。`,
+    String.raw`兩線平行（不相交）：斜率相等。兩線垂直：$m_1 m_2 = -1$。`,
+    String.raw`$AP = PB$ 即 $P$ 在 $AB$ 的垂直平分線上，亦可直接用距離公式列式。`
+  ],
+  'f4-01': [
+    String.raw`$i^2 = -1$，$i^3 = -i$，$i^4 = 1$，每四個一循環。`,
+    String.raw`分母有 $a + bi$：上下同乘共軛複數 $a - bi$，分母變成 $a^2 + b^2$。`,
+    String.raw`複數 $a + bi$ 的實部是 $a$，虛部是 $b$。複數為實數即虛部等於 $0$。`,
+    String.raw`連續四個 $i$ 的冪相加等於 $0$，求長和時先分組。`
+  ],
+  'f4-02': [
+    String.raw`斜截式 $y = mx + c$：$m$ 是斜率，$c$ 是 $y$ 截距。點斜式 $y - y_1 = m(x - x_1)$。`,
+    String.raw`$Ax + By + C = 0$：斜率 $-\dfrac{A}{B}$，$x$ 截距 $-\dfrac{C}{A}$，$y$ 截距 $-\dfrac{C}{B}$。`,
+    String.raw`看圖判斷係數：先看斜率正負，再看兩個截距的正負。`,
+    String.raw`兩線交於 $y$ 軸上，即 $y$ 截距相同；交於 $x$ 軸上，即 $x$ 截距相同。`,
+    String.raw`若 $Y$ 與 $X$ 成線性關係，先由圖求 $Y = mX + c$，再代回原來的變數。`
+  ],
+  'f4-03': [
+    String.raw`$ax^2 + bx + c = 0$ 的解：$x = \dfrac{-b \pm \sqrt{b^2 - 4ac}}{2a}$。`,
+    String.raw`判別式 $\Delta = b^2 - 4ac$：$\Delta > 0$ 兩個不等實根，$\Delta = 0$ 等根，$\Delta < 0$ 沒有實根。`,
     String.raw`兩根之和 $= -\dfrac{b}{a}$，兩根之積 $= \dfrac{c}{a}$。`,
-    String.raw`聯立方程用代入法或加減消元法；應用題先設未知數再列式。`,
-    String.raw`不等式兩邊乘或除以負數，不等號要轉向。複合不等式分清「及」取交集、「或」取聯集。`,
-    String.raw`線性規劃先畫可行域並求各頂點坐標，再代入目標函數找最大或最小值。`
+    String.raw`$\alpha$、$\beta$ 滿足同一條二次方程時，它們就是該方程的兩個根。`,
+    String.raw`含常數的方程：移項成一邊為 $0$ 再因式分解，或兩邊開方。`
   ],
-  6: [
-    String.raw`函數求值：$f(g(m))$ 是把 $f(x)$ 中的每個 $x$ 整體代換成 $(g(m))$。`,
-    String.raw`$y = a(x-h)^2 + k$ 的頂點是 $(h,k)$，對稱軸是 $x = h$。`,
-    String.raw`$y = ax^2 + bx + c$ 的對稱軸是 $x = -\dfrac{b}{2a}$。$a > 0$ 開口向上，$a < 0$ 開口向下。`,
-    String.raw`$y$ 截距：令 $x = 0$。$x$ 截距：令 $y = 0$ 再解方程。`,
-    String.raw`看圖像先找開口、頂點或對稱軸、截距，再判斷圖像平移或反射後的方程。`
+  'f4-04': [
+    String.raw`$f(a)$ 是把 $f(x)$ 中每個 $x$ 換成 $a$；代入代數式時要整個加括號。`,
+    String.raw`$f(2m-1)$：把 $(2m-1)$ 代入後再展開化簡。`,
+    String.raw`由 $f(a) = f(b)$ 或 $f(a) = 0$ 列方程，可求函數中的未知常數。`,
+    String.raw`每個 $x$ 只對應一個 $y$，才是函數。`
   ],
-  7: [
-    String.raw`等差通項 $T_n = a + (n-1)d$。和 $S_n = \dfrac{n}{2}\big(2a + (n-1)d\big) = \dfrac{n}{2}(a+l)$。`,
-    String.raw`等比通項 $T_n = ar^{n-1}$。$r \ne 1$ 時，$S_n = \dfrac{a(r^n - 1)}{r-1}$。`,
-    String.raw`遞歸數列與點子圖案按遞推式逐步順推或反推各項。`,
-    String.raw`由 $S_n$ 求 $T_n$：$T_1 = S_1$，$n \ge 2$ 時 $T_n = S_n - S_{n-1}$。`
+  'f4-05': [
+    String.raw`$y = a(x-h)^2 + k$：頂點 $(h,k)$，對稱軸 $x = h$。$a > 0$ 開口向上，$a < 0$ 開口向下。`,
+    String.raw`$y = ax^2 + bx + c$：對稱軸 $x = -\dfrac{b}{2a}$，$y$ 截距是 $c$。`,
+    String.raw`$x$ 截距是 $ax^2 + bx + c = 0$ 的根；$\Delta > 0$ 有兩個，$\Delta = 0$ 一個，$\Delta < 0$ 沒有。`,
+    String.raw`對稱軸在兩個 $x$ 截距的正中間。`,
+    String.raw`開口向上時頂點給出極小值，開口向下時頂點給出極大值。`
   ],
-  8: [
-    String.raw`斜率 $m = \dfrac{y_2 - y_1}{x_2 - x_1}$。平行則斜率相等；垂直則 $m_1 m_2 = -1$。`,
-    String.raw`中點 $\left(\dfrac{x_1+x_2}{2}, \dfrac{y_1+y_2}{2}\right)$。距離 $\sqrt{(x_2-x_1)^2 + (y_2-y_1)^2}$。`,
-    String.raw`極坐標 $(r,\theta)$ 與直角坐標 $(r\cos\theta, r\sin\theta)$ 互化；旋轉與反射先畫草圖定象限。`,
-    String.raw`圓：$(x-h)^2 + (y-k)^2 = r^2$。一般式 $x^2 + y^2 + Dx + Ey + F = 0$，圓心 $\left(-\dfrac{D}{2}, -\dfrac{E}{2}\right)$。`,
-    String.raw`到兩點等距的軌跡是垂直平分線；到一定點距離不變的軌跡是圓；外心、垂心與內心善用幾何性質與斜率。`
+  'f4-06': [
+    String.raw`餘式定理：$f(x)$ 除以 $x - a$ 的餘數是 $f(a)$；除以 $ax - b$ 的餘數是 $f\!\left(\dfrac{b}{a}\right)$。`,
+    String.raw`因式定理：$f(a) = 0$ 即 $x - a$ 是 $f(x)$ 的因式（$f(x)$ 可被 $x - a$ 整除）。`,
+    String.raw`先用「可被整除」求出未知常數，再代入求另一個餘數。`,
+    String.raw`除以二次式時餘式最多是一次式，可設為 $ax + b$ 再代入兩個根。`
   ],
-  9: [
-    String.raw`三角形內角和是 $180^\circ$。外角等於兩個內對角之和。`,
-    String.raw`全等與相似：由相似三角形求邊長比、面積比（邊長比的平方）。`,
-    String.raw`同弧上的圓周角相等，圓心角是圓周角的兩倍。直徑所對的圓周角是直角。`,
-    String.raw`切線垂直於過切點的半徑；交錯弓形：切線與弦的夾角等於弦所對的圓周角。`,
-    String.raw`多邊形內角和 $(n-2)\times 180^\circ$，外角和 $360^\circ$；弧長 $= 2\pi r \cdot \dfrac{\theta}{360^\circ}$，扇形面積 $= \pi r^2 \cdot \dfrac{\theta}{360^\circ}$。`
+  'f4-07': [
+    String.raw`$a^{\frac{m}{n}} = \sqrt[n]{a^m}$；指數律對有理指數同樣適用。`,
+    String.raw`$y = a^x$：$a > 1$ 時遞增，$0 < a < 1$ 時遞減；圖像必過 $(0,1)$，全在 $x$ 軸上方。`,
+    String.raw`$a > 1$ 時，底數愈大，圖像在 $x > 0$ 的一邊升得愈快。`,
+    String.raw`指數方程：兩邊化成同底後比較指數。`
   ],
-  10: [
-    String.raw`$\sin$、$\cos$、$\tan$ 先對好斜邊、對邊、鄰邊。$\tan \theta = \dfrac{\sin \theta}{\cos \theta}$。`,
-    String.raw`正弦公式 $\dfrac{a}{\sin A} = \dfrac{b}{\sin B} = 2R$；餘弦公式 $c^2 = a^2 + b^2 - 2ab\cos C$；面積 $= \dfrac{1}{2}ab\sin C$。`,
-    String.raw`三角方程先解基礎三角比再按象限與區間數根的個數；圖像留意週期與振幅。`,
-    String.raw`三維三角先找線面角或兩面角的直角三角形；方位角從正北順時針量。`
+  'f4-08': [
+    String.raw`$\log_a (xy) = \log_a x + \log_a y$，$\log_a \dfrac{x}{y} = \log_a x - \log_a y$，$\log_a x^n = n\log_a x$。`,
+    String.raw`換底：$\log_a b = \dfrac{\log_c b}{\log_c a}$。`,
+    String.raw`$y = \log_a x$ 必過 $(1,0)$；$a > 1$ 時遞增，$0 < a < 1$ 時遞減。它與 $y = a^x$ 關於 $y = x$ 對稱。`,
+    String.raw`$y = ab^x$ 取對數得 $\log y = \log a + x\log b$；$y = kx^n$ 取對數得 $\log y = \log k + n\log x$，都是直線。`,
+    String.raw`比較很大的冪時，取 $\log$ 後比較「指數 $\times \log$ 底數」。`
   ],
-  11: [
-    String.raw`棱柱體積 $=$ 底面積 $\times$ 高。圓柱 $\pi r^2 h$。錐和棱錐是同底同高棱柱的 $\dfrac{1}{3}$。`,
-    String.raw`球體積 $\dfrac{4}{3}\pi r^3$，球表面積 $4\pi r^2$。`,
-    String.raw`相似立體：長度比 $k$，表面積比 $k^2$，體積比 $k^3$；平截頭體用大錐減小錐。`,
-    String.raw`求積先確認底和對應的高，表面面積留意有否蓋面，單位先化成一致。`
+  'f4-09': [
+    String.raw`H.C.F. 取各式共有的因式，冪次取最低；L.C.M. 取所有出現過的因式，冪次取最高。`,
+    String.raw`多項式要先因式分解，才找 H.C.F. 和 L.C.M.。`,
+    String.raw`分式相加減：先通分成 L.C.M. 作分母，分子相加減後再約簡。`,
+    String.raw`留意 $a - b = -(b - a)$，通分時可統一符號。`
   ],
-  12: [
-    String.raw`平均、中位數、眾數量度集中趨勢；分佈域 $=$ 最大 $-$ 最小，四分位數間距 $= Q_3 - Q_1$。`,
-    String.raw`標準分 $z = \dfrac{x - \mu}{\sigma}$；每個數據加常數時方差不變，乘 $k$ 時標準差乘 $|k|$、方差乘 $k^2$。`,
-    String.raw`幹葉圖、框線圖及棒形圖先數總頻數再定 $Q_1$、中位數與 $Q_3$。`,
-    String.raw`排列 $P^n_r$ 計較次序，組合 $C^n_r$ 不計次序；「不相鄰」用插空法，「至少」常用補集計算。`,
-    String.raw`概率在 $0$ 與 $1$ 之間，互斥相加、獨立相乘，$P(A') = 1 - P(A)$。`
+  'f4-10': [
+    String.raw`各象限的正負：第一象限全正，第二象限只有 $\sin$ 為正，第三象限只有 $\tan$，第四象限只有 $\cos$。`,
+    String.raw`$\sin(180^\circ - \theta) = \sin\theta$，$\cos(180^\circ - \theta) = -\cos\theta$，$\sin(360^\circ - \theta) = -\sin\theta$。`,
+    String.raw`$\cos(90^\circ + \theta) = -\sin\theta$，$\cos(270^\circ - \theta) = -\sin\theta$；$90^\circ$ 和 $270^\circ$ 會把 $\sin$ 與 $\cos$ 互換。`,
+    String.raw`$y = a\sin bx$ 的最大值是 $|a|$，週期是 $\dfrac{360^\circ}{b}$；$\tan$ 的週期是 $180^\circ$。`,
+    String.raw`解三角方程：先求出三角比的值，再按象限和題目的範圍數根。`
+  ],
+  'f4-11': [
+    String.raw`圓心角是同弧所對圓周角的兩倍；同弧（或等弧）所對的圓周角相等。`,
+    String.raw`直徑所對的圓周角是 $90^\circ$。`,
+    String.raw`圓內接四邊形：對角互補，外角等於內對角。`,
+    String.raw`由圓心至弦的垂線平分該弦；等弦對等弧、等圓心角，與圓心等距。`,
+    String.raw`弧長與所對的圓周角成正比。`
+  ],
+  'f4-12': [
+    String.raw`切線垂直於過切點的半徑。`,
+    String.raw`由圓外一點引兩條切線：切線長相等，該點與圓心的連線平分兩切線的夾角。`,
+    String.raw`交錯弓形的圓周角：切線與弦的夾角，等於該弦在交錯弓形所對的圓周角。`,
+    String.raw`證共圓：對角互補、外角等於內對角，或同一線段在同側所張的角相等。`
+  ],
+  'f5-01': [
+    String.raw`可化為二次方程：把重複出現的部分設為 $u$（例如 $u = \log_2 y$、$u = \cos\theta$、$u = \sin^2\theta$）。`,
+    String.raw`解出 $u$ 後要代回原來的變數，並檢查是否合乎範圍（例如 $-1 \le \sin\theta \le 1$）。`,
+    String.raw`聯立一條一次和一條二次方程：由一次方程代入二次方程。`,
+    String.raw`數三角方程的根時，逐個 $u$ 值在指定範圍內數，留意端點是否包括在內。`
+  ],
+  'f5-02': [
+    String.raw`「及」取兩個解的共同部分；「或」把兩個解合起來。先在數線上畫出再判斷。`,
+    String.raw`$a < b < c$ 形式的連不等式，等於「$a < b$ 及 $b < c$」。`,
+    String.raw`二次不等式：先求 $ax^2 + bx + c = 0$ 的根，再按開口方向取根之間或根之外。`,
+    String.raw`對所有實數 $x$，$ax^2 + bx + c \ge 0$（$a > 0$）成立的條件是 $\Delta \le 0$。`
+  ],
+  'f5-03': [
+    String.raw`$y = f(x) + k$ 向上平移 $k$ 單位；$y = f(x - h)$ 向右平移 $h$ 單位。`,
+    String.raw`$y = -f(x)$ 沿 $x$ 軸反射；$y = f(-x)$ 沿 $y$ 軸反射。`,
+    String.raw`$y = kf(x)$ 沿 $y$ 軸方向放大至 $k$ 倍，$x$ 截距不變；$y = f(kx)$ 沿 $x$ 軸方向縮小至 $\dfrac{1}{k}$ 倍，$y$ 截距不變。`,
+    String.raw`比較兩個圖像時，先看頂點和截距有沒有移動，再看開口有沒有反轉。`
+  ],
+  'f5-04': [
+    String.raw`正變 $y = kx$，反變 $y = \dfrac{k}{x}$，聯變例如 $z = \dfrac{kx}{\sqrt{y}}$。`,
+    String.raw`部分變：$y = k_1 x^2 + \dfrac{k_2}{x}$ 之類，用兩組已知值解出 $k_1$ 和 $k_2$。`,
+    String.raw`「何者必為常數」：把關係式寫成 $k = \cdots$，再對照選項。`,
+    String.raw`百分變化：把新值寫成原值的倍數代入，例如增加 $44\%$ 即 $\times 1.44$，$\sqrt{1.44} = 1.2$。`
+  ],
+  'f5-05': [
+    String.raw`排列計較次序：$P^n_r = \dfrac{n!}{(n-r)!}$。組合不計次序：$C^n_r = \dfrac{n!}{r!\,(n-r)!}$。`,
+    String.raw`分步完成用乘法，分類完成用加法。`,
+    String.raw`「至少一個」：全部的數目減去「一個也沒有」的數目。`,
+    String.raw`「不相鄰」：先排好其他人，再把不相鄰的人插入空位。`,
+    String.raw`有指定職位（例如主席）時，先選該職位，再選其餘的人。`
+  ],
+  'f5-06': [
+    String.raw`互斥事件：$P(A \text{ 或 } B) = P(A) + P(B)$。獨立事件：$P(A \text{ 及 } B) = P(A) \times P(B)$。`,
+    String.raw`不放回地抽取，每抽一次後總數和餘下的數目都要更新。`,
+    String.raw`「至少一次」用 $1 - P(\text{一次也沒有})$。`,
+    String.raw`用組合求概率：$\dfrac{\text{合乎條件的組合數目}}{\text{所有組合數目}}$。`,
+    String.raw`輪流進行直至某人成功：概率是一個無限等比數列之和 $\dfrac{a}{1-r}$。`
+  ],
+  'f5-07': [
+    String.raw`與一定點保持固定距離的軌跡是圓。`,
+    String.raw`與兩定點等距（$AP = BP$）的軌跡是該兩點連線的垂直平分線。`,
+    String.raw`與兩條平行線等距的軌跡是在它們正中間的平行線；與兩條相交直線等距的軌跡是一對角平分線。`,
+    String.raw`求軌跡方程：設 $P(x,y)$，把條件寫成等式，再化簡。`
+  ],
+  'f5-08': [
+    String.raw`標準式 $(x-h)^2 + (y-k)^2 = r^2$：圓心 $(h,k)$，半徑 $r$。`,
+    String.raw`一般式 $x^2 + y^2 + Dx + Ey + F = 0$：圓心 $\left(-\dfrac{D}{2}, -\dfrac{E}{2}\right)$，半徑 $\sqrt{\dfrac{D^2}{4} + \dfrac{E^2}{4} - F}$。$x^2$、$y^2$ 的係數要先化為 $1$。`,
+    String.raw`點與圓心的距離小於半徑則在圓內，大於半徑則在圓外。`,
+    String.raw`直線與圓：代入後得二次方程，$\Delta > 0$ 交於兩點，$\Delta = 0$ 相切，$\Delta < 0$ 不相交。`,
+    String.raw`弦的中點與圓心的連線垂直於該弦；兩交點的中點可由二次方程的兩根之和求得。`
+  ],
+  'f5-09': [
+    String.raw`正弦公式：$\dfrac{a}{\sin A} = \dfrac{b}{\sin B} = \dfrac{c}{\sin C}$。`,
+    String.raw`餘弦公式：$c^2 = a^2 + b^2 - 2ab\cos C$，$\cos C = \dfrac{a^2 + b^2 - c^2}{2ab}$。`,
+    String.raw`三角形面積 $= \dfrac{1}{2}ab\sin C$；已知三邊可用希羅公式。`,
+    String.raw`已知兩邊和夾角、或三邊，用餘弦公式；已知兩角一邊，用正弦公式。`
+  ],
+  'f5-10': [
+    String.raw`直線與平面的交角：找出直線在平面上的投影，兩者的夾角便是。`,
+    String.raw`兩平面的交角：在交線上取一點，在兩平面上各作一條垂直於交線的直線。`,
+    String.raw`先在立體中找出含所求角的三角形，再用畢氏定理、正弦或餘弦公式。`,
+    String.raw`正四面體各棱等長，可設棱長為 $2$ 再計算。`
+  ],
+  'f5-11': [
+    String.raw`分佈域 $=$ 最大值 $-$ 最小值；四分位數間距 $= Q_3 - Q_1$。`,
+    String.raw`框線圖由左至右是最小值、$Q_1$、中位數、$Q_3$ 和最大值，不能讀出平均值。`,
+    String.raw`每個數據加上常數：標準差和方差不變。每個數據乘 $k$：標準差乘 $|k|$，方差乘 $k^2$。`,
+    String.raw`標準分 $z = \dfrac{x - \bar{x}}{\sigma}$。已知兩人的得分和標準分，可聯立求 $\bar{x}$ 和 $\sigma$。`,
+    String.raw`等差數列中任意連續若干項，只要項數相同，方差便相同。`
+  ],
+  'f6-01': [
+    String.raw`通項 $T(n) = a + (n-1)d$。`,
+    String.raw`首 $n$ 項之和 $S(n) = \dfrac{n}{2}\big[2a + (n-1)d\big] = \dfrac{n}{2}(a + \ell)$。`,
+    String.raw`由 $S(n)$ 求通項：$T(1) = S(1)$，$n \ge 2$ 時 $T(n) = S(n) - S(n-1)$。`,
+    String.raw`$S(n)$ 是沒有常數項的二次式時，數列是等差數列。`
+  ],
+  'f6-02': [
+    String.raw`通項 $T(n) = ar^{n-1}$。`,
+    String.raw`首 $n$ 項之和 $S(n) = \dfrac{a(r^n - 1)}{r - 1}$（$r \ne 1$）；$-1 < r < 1$ 時無限項之和 $= \dfrac{a}{1-r}$。`,
+    String.raw`判斷等比數列：檢查相鄰兩項的比是否相同。`,
+    String.raw`若 $p, q, r$ 成等差數列，則 $k^p, k^q, k^r$ 成等比數列；等比數列取對數後成等差數列。`
+  ],
+  'f6-03': [
+    String.raw`畫出每條不等式的邊界線，再定出合乎所有不等式的區域（可行域）。`,
+    String.raw`目標函數 $ax + by + c$ 的最大值和最小值出現在可行域的頂點。`,
+    String.raw`求出每個頂點（兩條邊界線的交點）的坐標，逐一代入比較。`,
+    String.raw`用原點等測試點，判斷不等式表示邊界線的哪一邊。`
+  ],
+  'f6-04': [
+    String.raw`圓形圖只顯示各項所佔的比例；兩個圓形圖的總數不同時，不能直接比較實際數量。`,
+    String.raw`圓形圖中各項的角度之和是 $360^\circ$，數量與角度成正比。`,
+    String.raw`散點圖顯示兩個變數的趨勢：點子向右上升是正相關，向右下降是負相關。`,
+    String.raw`留意誤導的做法：縱軸不由零開始、刻度不均、樣本偏頗或以圖像大小誇大差異。`
   ]
 };
 
@@ -110,7 +329,8 @@ let notesFlash = '';
 
 // 全域狀態
 let gymData = null;
-let selectedMode = 'quick'; // 'quick' (9 題隨機) | 'all' (58 題順序)
+let selectedMode = 'quick'; // 'quick'（精選 5 題）| 'all'（本館全部題目）
+let selectedLevel = loadLevel();
 let progress = loadProgress();
 let resetConfirmTimer = null;
 let typewriterTimer = null;
@@ -315,6 +535,9 @@ function normalizeGymData(raw) {
   const allQuestions = Array.isArray(raw.questions) ? raw.questions : [];
   const stages = (raw.stages || []).map((st) => {
     const stageNum = st.stage;
+    const formLabel = st.formLabel || '';
+    const chapter = st.chapter || `第 ${stageNum} 道館`;
+    const gymLabel = formLabel ? `${formLabel} ${chapter}` : chapter;
     const visual = STAGE_VISUAL_META[stageNum] || STAGE_VISUAL_META[3];
     const stageQs = Array.isArray(st.questions)
       ? st.questions
@@ -336,7 +559,7 @@ function normalizeGymData(raw) {
         id: q.id,
         stage: stageNum,
         section: q.section || st.category || '',
-        tag: q.tag || `第 ${stageNum} 關・${q.section || st.category || ''}`,
+        tag: q.tag || `${gymLabel}・${q.section || st.category || ''}`,
         question: q.question,
         figure: q.figure || '',
         options: optsArray,
@@ -347,6 +570,11 @@ function normalizeGymData(raw) {
 
     return {
       stage: stageNum,
+      id: st.id || `gym-${stageNum}`,
+      form: st.form || 'all',
+      formLabel,
+      chapter,
+      label: gymLabel,
       description: st.description || '',
       isBoss: Boolean(st.isBoss ?? visual.isBoss),
       enemy: {
@@ -356,16 +584,25 @@ function normalizeGymData(raw) {
         spriteId: st.spriteId || st.enemy?.spriteId || `gym${stageNum}`,
         attackName: st.enemy?.attackName || visual.attackName
       },
-      topic: (st.sections && st.sections[0]) || st.description || `第 ${stageNum} 道館`,
+      topic: st.topic || (st.sections && st.sections[0]) || st.description || `第 ${stageNum} 道館`,
       questions: normalizedQs
     };
   });
 
   const totalQuestions = stages.reduce((sum, s) => sum + s.questions.length, 0);
 
+  const forms = Array.isArray(raw.forms) && raw.forms.length
+    ? raw.forms
+    : [{ key: 'all', label: '全部課題', note: '' }];
+  const levels = Array.isArray(raw.levels) && raw.levels.length
+    ? raw.levels
+    : [{ id: DEFAULT_LEVEL, name: '全部', label: '全部課題', forms: forms.map((f) => f.key) }];
+
   return {
     id: gymId,
-    totalGyms: raw.totalGyms || TOTAL_GYMS,
+    forms,
+    levels,
+    totalGyms: raw.totalGyms || stages.length,
     title: raw.title || '《數學核心》（節錄）',
     author: raw.author || '荀子',
     source: raw.source || 'HKDSE Mathematics',
@@ -430,6 +667,44 @@ function saveProgress() {
   }
 }
 
+// ==================== 級別（Level）與課題範圍 ====================
+function loadLevel() {
+  try {
+    const n = Number(localStorage.getItem(LEVEL_STORAGE_KEY));
+    return Number.isInteger(n) && n > 0 ? n : DEFAULT_LEVEL;
+  } catch {
+    return DEFAULT_LEVEL;
+  }
+}
+
+function saveLevel() {
+  try {
+    localStorage.setItem(LEVEL_STORAGE_KEY, String(selectedLevel));
+  } catch {
+    // ignore storage errors
+  }
+}
+
+function currentLevel() {
+  if (!gymData) return null;
+  return gymData.levels.find((lv) => lv.id === selectedLevel) || gymData.levels[gymData.levels.length - 1];
+}
+
+// 目前級別可見的道館，按年級、章次排列。
+function levelStages() {
+  const level = currentLevel();
+  if (!level) return [];
+  return gymData.stages.filter((st) => level.forms.includes(st.form));
+}
+
+function badgeIdOf(st) {
+  return `ch-${st.id}`;
+}
+
+function hasBadge(st) {
+  return progress.badges.includes(badgeIdOf(st));
+}
+
 // ==================== 畫面切換與頂部列 ====================
 const SCREEN_LABELS = {
   home: '道館主頁',
@@ -476,27 +751,57 @@ function syncModeButtons() {
 }
 
 // ==================== 畫面 A：主頁渲染 ====================
+function syncLevelButtons() {
+  const wrap = document.getElementById('level-options');
+  if (!wrap || !gymData) return;
+  const active = currentLevel();
+  wrap.innerHTML = gymData.levels.map((lv) => {
+    const on = active && lv.id === active.id;
+    const count = gymData.stages.filter((st) => lv.forms.includes(st.form)).length;
+    return `<button class="mode-pill level-pill${on ? ' active' : ''}" type="button" role="radio" data-level="${lv.id}" aria-checked="${on}">
+      <strong>${escapeHtml(lv.name)}</strong>
+      <span>${escapeHtml(lv.label)}</span>
+      <em>${count} 個課題</em>
+    </button>`;
+  }).join('');
+}
+
+// 主頁頂部只放 12 隻算靈，從目前級別有題目的道館中平均抽出。
+function rosterStages(stages) {
+  const playable = stages.filter((st) => st.questions.length);
+  if (playable.length <= ROSTER_SIZE) return playable;
+  const picked = [];
+  for (let i = 0; i < ROSTER_SIZE; i++) {
+    picked.push(playable[Math.floor((i * playable.length) / ROSTER_SIZE)]);
+  }
+  return picked;
+}
+
 function renderHome() {
+  const stages = levelStages();
+  const level = currentLevel();
   el.homePlayerSprite.innerHTML = getPlayerSprite();
   const roster = document.getElementById('home-roster');
   if (roster) {
-    roster.innerHTML = gymData.stages.map((st) =>
-      `<button class="roster-mon" type="button" data-stage="${st.stage}" aria-label="${escapeHtml(st.enemy.name)}">${getEnemySprite(st.enemy.spriteId)}</button>`
+    roster.innerHTML = rosterStages(stages).map((st) =>
+      `<button class="roster-mon" type="button" data-stage="${st.stage}" aria-label="${escapeHtml(`${st.label} ${st.topic}`)}" title="${escapeHtml(`${st.label} ${st.topic}`)}">${getEnemySprite(st.enemy.spriteId, st.enemy.name)}</button>`
     ).join('');
   }
   el.homeBadgeIcon.innerHTML = getBadgeSprite();
 
-  const owned = progress.badges.filter((id) => String(id).startsWith('gym-')).length;
-  el.homeBadgeCount.textContent = `${owned} / ${gymData.totalGyms}`;
+  const owned = stages.filter((st) => hasBadge(st)).length;
+  el.homeBadgeCount.textContent = `${owned} / ${stages.length}`;
   el.homeBestAccuracy.textContent =
     progress.bestAccuracy !== null ? `${progress.bestAccuracy}%` : '--%';
 
   if (el.homeBankInfo) {
-    el.homeBankInfo.textContent = `十二道館，共 ${gymData.totalQuestions} 題`;
+    const total = stages.reduce((sum, st) => sum + st.questions.length, 0);
+    el.homeBankInfo.textContent = `${level ? level.name : ''}：${stages.length} 個課題，共 ${total} 題`;
   }
   if (el.modeQuick) el.modeQuick.textContent = '⚡ 精選 5 題';
   if (el.modeAll) el.modeAll.textContent = '📚 本館全部題目';
   syncModeButtons();
+  syncLevelButtons();
   renderGymList();
 
   // 還原重置按鈕文字
@@ -507,20 +812,37 @@ function renderHome() {
 }
 
 // ==================== 畫面 B：回合制戰鬥 ====================
+function gymCardHtml(st) {
+  const owned = hasBadge(st);
+  const count = st.questions.length;
+  const meta = count ? `${escapeHtml(st.enemy.name)}・${count} 題` : '暫未有歷屆題目';
+  return `<button class="gym-card${owned ? ' owned' : ''}${count ? '' : ' is-empty'}" type="button" data-stage="${st.stage}" ${count ? '' : 'disabled'}>
+      <span class="gym-sprite">${getEnemySprite(st.enemy.spriteId, st.enemy.name)}</span>
+      <span class="gym-copy">
+        <span class="gym-no">${escapeHtml(st.chapter)}${owned ? '・已過關' : ''}</span>
+        <strong class="gym-topic">${escapeHtml(st.topic)}</strong>
+        <span class="gym-meta">${meta}</span>
+      </span>
+    </button>`;
+}
+
+// 道館按年級分組：初中基礎、中三、中四、中五、中六。
 function renderGymList() {
   const list = document.getElementById('gym-list');
   if (!list || !gymData) return;
-  list.innerHTML = gymData.stages.map((st) => {
-    const owned = progress.badges.includes(`gym-${st.stage}`);
-    const count = st.questions.length;
-    return `<button class="gym-card${owned ? ' owned' : ''}" type="button" data-stage="${st.stage}" ${count ? '' : 'disabled'}>
-      <span class="gym-sprite">${getEnemySprite(st.enemy.spriteId)}</span>
-      <span class="gym-copy">
-        <span class="gym-no">第 ${st.stage} 道館${owned ? '・已過關' : ''}</span>
-        <strong class="gym-topic">${escapeHtml(st.topic)}</strong>
-        <span class="gym-meta">${escapeHtml(st.enemy.name)}・${count} 題</span>
-      </span>
-    </button>`;
+  const stages = levelStages();
+  list.innerHTML = gymData.forms.map((form) => {
+    const group = stages.filter((st) => st.form === form.key);
+    if (!group.length) return '';
+    const owned = group.filter((st) => hasBadge(st)).length;
+    return `<section class="gym-group" aria-label="${escapeHtml(form.label)}">
+      <header class="gym-group-head">
+        <h2 class="gym-group-title">${escapeHtml(form.label)}</h2>
+        ${form.note ? `<span class="gym-group-note">${escapeHtml(form.note)}</span>` : ''}
+        <span class="gym-group-count pixel-num">${owned} / ${group.length}</span>
+      </header>
+      <div class="gym-grid">${group.map(gymCardHtml).join('')}</div>
+    </section>`;
   }).join('');
 }
 
@@ -618,10 +940,10 @@ function loadStageEnemy() {
   el.enemyLevel.textContent = `LV.${enemy.level}`;
   el.enemyElement.textContent = enemy.element;
   el.stageIndicator.textContent = battle.mode === 'redo'
-    ? `錯題訂正・第 ${stage.stage} 館`
-    : `第 ${stage.stage} 道館・${stage.topic || ''}`;
+    ? `錯題訂正・${stage.label}`
+    : stage.label;
 
-  el.enemySpriteBox.innerHTML = getEnemySprite(enemy.spriteId);
+  el.enemySpriteBox.innerHTML = getEnemySprite(enemy.spriteId, enemy.name);
   el.enemySpriteBox.classList.toggle('boss-size', Boolean(stage.isBoss));
   el.enemySpriteBox.classList.add('enemy-idle');
 
@@ -968,8 +1290,8 @@ function enterCaptureScreen() {
   }
 
   const stage = battle.runStages[0];
-  el.captureTitle.textContent = `擊敗第 ${stage.stage} 道館「${stage.enemy.name}」！`;
-  el.captureTargetSprite.innerHTML = getEnemySprite(stage.enemy.spriteId);
+  el.captureTitle.textContent = `擊敗${stage.label}「${stage.enemy.name}」！`;
+  el.captureTargetSprite.innerHTML = getEnemySprite(stage.enemy.spriteId, stage.enemy.name);
   el.captureTargetSprite.classList.remove('absorbed');
   el.captureBallWrap.innerHTML = getSpiritBallSprite();
   el.captureBallWrap.className = 'capture-ball-wrap hidden';
@@ -1008,7 +1330,7 @@ function handleThrowSpiritBall() {
     const stage = battle.runStages[0];
     el.captureMessage.textContent = `太好了！成功收服「${stage.enemy.name}」，解鎖「${stage.topic}」徽章！`;
 
-    const badgeId = `gym-${stage.stage}`;
+    const badgeId = badgeIdOf(stage);
     if (!progress.badges.includes(badgeId)) {
       progress.badges.push(badgeId);
     }
@@ -1026,23 +1348,29 @@ function handleThrowSpiritBall() {
 function renderDexRoster() {
   const lineup = document.getElementById('dex-lineup');
   if (!gymData || !lineup) return;
-  lineup.innerHTML = gymData.stages.map((st) => {
-    const owned = progress.badges.includes(`gym-${st.stage}`);
-    const selected = st.stage === notesStage;
-    const wrongCount = stageWrongQuestions(st.stage).length;
-    return `<button class="dex-mon${owned ? '' : ' is-locked'}${selected ? ' is-selected' : ''}" type="button" data-stage="${st.stage}" aria-pressed="${selected}">
-      ${getEnemySprite(st.enemy.spriteId)}
-      <span>第 ${st.stage} 館</span>
-      <strong>${escapeHtml(st.enemy.name)}</strong>
+  const stages = levelStages();
+  lineup.innerHTML = gymData.forms.map((form) => {
+    const group = stages.filter((st) => st.form === form.key);
+    if (!group.length) return '';
+    const cards = group.map((st) => {
+      const owned = hasBadge(st);
+      const selected = st.stage === notesStage;
+      const wrongCount = stageWrongQuestions(st.stage).length;
+      return `<button class="dex-mon${owned ? '' : ' is-locked'}${selected ? ' is-selected' : ''}" type="button" data-stage="${st.stage}" aria-pressed="${selected}">
+      ${getEnemySprite(st.enemy.spriteId, st.enemy.name)}
+      <span>${escapeHtml(st.chapter)}</span>
+      <strong>${escapeHtml(st.topic)}</strong>
       ${wrongCount ? `<em class="dex-wrong-count">${wrongCount} 錯</em>` : ''}
     </button>`;
+    }).join('');
+    return `<h4 class="dex-group-title">${escapeHtml(form.label)}</h4><div class="dex-roster">${cards}</div>`;
   }).join('');
 }
 
 function renderSectionNotes(st) {
-  const notes = SECTION_NOTES[st.stage] || [];
-  if (el.dexStageNo) el.dexStageNo.textContent = `No.${String(st.stage).padStart(2, '0')}`;
-  el.dexNoteTitle.textContent = `◆ 第 ${st.stage} 館　${st.topic}`;
+  const notes = SECTION_NOTES[st.id] || [];
+  if (el.dexStageNo) el.dexStageNo.textContent = st.label;
+  el.dexNoteTitle.textContent = `◆ ${st.label}　${st.topic}`;
   el.dexNoteLead.textContent = `${st.enemy.name}・${st.description || ''}`;
   el.dexNoteList.innerHTML = notes.map((item) => `<li>${formatRichText(item)}</li>`).join('');
 
@@ -1089,10 +1417,17 @@ function renderSectionNotes(st) {
 
 function renderPokedex() {
   if (!gymData) return;
-  if (!gymData.stages.some((st) => st.stage === notesStage)) notesStage = gymData.stages[0].stage;
+  const visible = levelStages();
+  if (!visible.some((st) => st.stage === notesStage)) notesStage = visible[0].stage;
   const st = gymData.stages.find((item) => item.stage === notesStage);
-  const owned = progress.badges.includes(`gym-${st.stage}`);
+  const owned = hasBadge(st);
   renderDexRoster();
+  const picked = document.querySelector('#dex-lineup .dex-mon.is-selected');
+  const lineup = document.getElementById('dex-lineup');
+  if (picked && lineup) {
+    // 只捲動課題清單本身，不要連整頁一起捲。
+    lineup.scrollTop = Math.max(0, picked.offsetTop - lineup.offsetTop - 60);
+  }
 
   el.pokedexStatusPill.textContent = owned ? '本館已收服' : '本館未收服';
   el.pokedexStatusPill.style.background = owned ? '#2e7d5b' : '#64748b';
@@ -1164,6 +1499,18 @@ function bindEvents() {
     selectedMode = 'all';
     syncModeButtons();
   });
+
+  const levelOptions = document.getElementById('level-options');
+  if (levelOptions) {
+    levelOptions.addEventListener('click', (event) => {
+      const pill = event.target.closest('[data-level]');
+      if (!pill) return;
+      audio.playClick();
+      selectedLevel = Number(pill.dataset.level);
+      saveLevel();
+      renderHome();
+    });
+  }
 
   const gymList = document.getElementById('gym-list');
   const homeRoster = document.getElementById('home-roster');
@@ -1413,7 +1760,7 @@ async function init() {
   bindEvents();
 
   try {
-    const res = await fetch('./data/math.json?v=14');
+    const res = await fetch('./data/math.json?v=15');
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     const raw = await res.json();
     gymData = normalizeGymData(raw);

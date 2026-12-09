@@ -1827,3 +1827,139 @@ body.figure-open {
     font-size: 1rem;
   }
 }
+
+/* ==================== 級別選擇與按年級分組的道館 ==================== */
+.level-options {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+.level-pill {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  padding: 8px 4px;
+  line-height: 1.25;
+}
+
+.level-pill strong {
+  font-family: var(--font-pixel-en);
+  font-size: 0.86rem;
+  letter-spacing: 0.02em;
+}
+
+.level-pill span {
+  font-size: 0.8rem;
+}
+
+.level-pill em {
+  font-style: normal;
+  font-size: 0.7rem;
+  font-weight: 500;
+  opacity: 0.85;
+}
+
+.gym-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.gym-group-head {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  margin: 0 0 6px;
+  padding-bottom: 4px;
+  border-bottom: 3px solid var(--ink);
+}
+
+.gym-group-title {
+  margin: 0;
+  font-size: 1.02rem;
+  color: var(--ink);
+}
+
+.gym-group-note {
+  flex: 1;
+  min-width: 0;
+  font-size: 0.74rem;
+  color: var(--ink-soft);
+}
+
+.gym-group-count {
+  margin-left: auto;
+  font-size: 0.8rem;
+  color: var(--primary);
+}
+
+.gym-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.gym-card.is-empty {
+  cursor: not-allowed;
+  background: #eef0f3;
+  color: var(--ink-soft);
+  box-shadow: none;
+  border-style: dashed;
+}
+
+.gym-card.is-empty .gym-sprite {
+  filter: grayscale(1);
+  opacity: 0.5;
+}
+
+.gym-card.is-empty .gym-no {
+  color: var(--ink-soft);
+}
+
+.gym-topic {
+  overflow-wrap: anywhere;
+}
+
+.dex-groups {
+  max-height: 320px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding-right: 4px;
+  margin-bottom: 4px;
+}
+
+.dex-group-title {
+  margin: 8px 0 6px;
+  font-size: 0.86rem;
+  color: var(--primary);
+}
+
+.dex-group-title:first-child {
+  margin-top: 0;
+}
+
+.dex-mon strong {
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+}
+
+.pokedex-id {
+  font-weight: 700;
+}
+
+@media (max-width: 540px) {
+  .gym-list {
+    display: flex;
+    gap: 12px;
+  }
+
+  .gym-grid {
+    gap: 6px;
+  }
+
+  .level-pill span {
+    font-size: 0.74rem;
+  }
+}

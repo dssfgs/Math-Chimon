@@ -1,55 +1,697 @@
 {
   "gymId": "dse-math",
-  "title": "DSE 數學十二道館",
+  "title": "DSE 數學課題道館",
   "author": "香港中學文憑試",
   "source": "HKDSE 數學必修部分 卷二選擇題",
   "elementType": "數學系",
   "badgeName": "道館徽章",
-  "totalGyms": 12,
+  "totalGyms": 48,
   "spiritFamily": {
     "name": "算靈"
   },
+  "levels": [
+    {
+      "id": 1,
+      "name": "Level 1",
+      "label": "中三至中四",
+      "forms": [
+        "f3",
+        "f4"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Level 2",
+      "label": "中二至中五",
+      "forms": [
+        "j",
+        "f3",
+        "f4",
+        "f5"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Level 3",
+      "label": "中六・全部課題",
+      "forms": [
+        "j",
+        "f3",
+        "f4",
+        "f5",
+        "f6"
+      ]
+    }
+  ],
+  "forms": [
+    {
+      "key": "j",
+      "label": "初中基礎",
+      "note": "中一、中二的基礎課題"
+    },
+    {
+      "key": "f3",
+      "label": "中三",
+      "note": ""
+    },
+    {
+      "key": "f4",
+      "label": "中四",
+      "note": ""
+    },
+    {
+      "key": "f5",
+      "label": "中五",
+      "note": ""
+    },
+    {
+      "key": "f6",
+      "label": "中六",
+      "note": ""
+    }
+  ],
   "stages": [
     {
       "stage": 1,
-      "enemyName": "指數芽",
-      "level": 8,
-      "spriteId": "gym1",
-      "attackName": "指數爆發",
+      "id": "j-01",
+      "form": "j",
+      "formLabel": "初中基礎",
+      "chapter": "基礎 1",
+      "topic": "近似值與誤差",
+      "enemyName": "誤差狐",
+      "level": 5,
+      "spriteId": "gym3@40",
+      "attackName": "捨入突襲",
       "isBoss": false,
       "sections": [
-        "指數與根式"
+        "近似值與誤差"
       ],
-      "description": "指數定律、對數、進制與複數"
+      "description": "有效數字、捨入、量度誤差與數值範圍"
     },
     {
       "stage": 2,
-      "enemyName": "因式蟲",
+      "id": "j-02",
+      "form": "j",
+      "formLabel": "初中基礎",
+      "chapter": "基礎 2",
+      "topic": "比、率與比例",
+      "enemyName": "比例狐",
+      "level": 6,
+      "spriteId": "gym3@300",
+      "attackName": "連比咬擊",
+      "isBoss": false,
+      "sections": [
+        "比、率與比例"
+      ],
+      "description": "比與連比、速率、混合題與地圖比例尺"
+    },
+    {
+      "stage": 3,
+      "id": "j-03",
+      "form": "j",
+      "formLabel": "初中基礎",
+      "chapter": "基礎 3",
+      "topic": "公式與恆等式",
+      "enemyName": "恆等蟲",
+      "level": 7,
+      "spriteId": "gym2@60",
+      "attackName": "主項換位",
+      "isBoss": false,
+      "sections": [
+        "公式與恆等式"
+      ],
+      "description": "主項變換、展開與恆等式比較係數"
+    },
+    {
+      "stage": 4,
+      "id": "j-04",
+      "form": "j",
+      "formLabel": "初中基礎",
+      "chapter": "基礎 4",
+      "topic": "聯立二元一次方程",
+      "enemyName": "聯立狼",
+      "level": 8,
+      "spriteId": "gym5@180",
+      "attackName": "消元撕咬",
+      "isBoss": false,
+      "sections": [
+        "聯立二元一次方程"
+      ],
+      "description": "代入法、消元法與應用題"
+    },
+    {
+      "stage": 5,
+      "id": "j-05",
+      "form": "j",
+      "formLabel": "初中基礎",
+      "chapter": "基礎 5",
+      "topic": "數型與數列",
+      "enemyName": "數型蛇",
+      "level": 9,
+      "spriteId": "gym7@90",
+      "attackName": "遞推纏擊",
+      "isBoss": false,
+      "sections": [
+        "數型與數列"
+      ],
+      "description": "點子圖案與遞推數列"
+    },
+    {
+      "stage": 6,
+      "id": "j-06",
+      "form": "j",
+      "formLabel": "初中基礎",
+      "chapter": "基礎 6",
+      "topic": "角、多邊形與畢氏定理",
+      "enemyName": "多邊獅",
       "level": 10,
+      "spriteId": "gym9@200",
+      "attackName": "內角咆哮",
+      "isBoss": false,
+      "sections": [
+        "角、多邊形與畢氏定理"
+      ],
+      "description": "平行線與角、正多邊形、對稱、相似三角形與畢氏定理"
+    },
+    {
+      "stage": 7,
+      "id": "j-07",
+      "form": "j",
+      "formLabel": "初中基礎",
+      "chapter": "基礎 7",
+      "topic": "坐標與變換",
+      "enemyName": "極標龜",
+      "level": 11,
+      "spriteId": "gym8@270",
+      "attackName": "旋轉衝撞",
+      "isBoss": false,
+      "sections": [
+        "坐標與變換"
+      ],
+      "description": "極坐標、平移、反射與旋轉"
+    },
+    {
+      "stage": 8,
+      "id": "j-08",
+      "form": "j",
+      "formLabel": "初中基礎",
+      "chapter": "基礎 8",
+      "topic": "弧、扇形與柱體",
+      "enemyName": "扇形熊",
+      "level": 12,
+      "spriteId": "gym11@150",
+      "attackName": "弧長重擊",
+      "isBoss": false,
+      "sections": [
+        "弧、扇形與柱體"
+      ],
+      "description": "弧長、扇形面積、角柱與圓柱"
+    },
+    {
+      "stage": 9,
+      "id": "f3-01",
+      "form": "f3",
+      "formLabel": "中三",
+      "chapter": "第1章",
+      "topic": "續因式分解",
+      "enemyName": "因式蟲",
+      "level": 12,
       "spriteId": "gym2",
       "attackName": "因式裂解",
       "isBoss": false,
       "sections": [
-        "公式與因式"
+        "續因式分解"
       ],
-      "description": "公式換主項、恆等式、因式分解與多項式"
+      "description": "分組、平方差、完全平方與十字相乘"
     },
     {
-      "stage": 3,
+      "stage": 10,
+      "id": "f3-02",
+      "form": "f3",
+      "formLabel": "中三",
+      "chapter": "第2章",
+      "topic": "整數指數律",
+      "enemyName": "指數芽",
+      "level": 13,
+      "spriteId": "gym1",
+      "attackName": "指數爆發",
+      "isBoss": false,
+      "sections": [
+        "整數指數律"
+      ],
+      "description": "整數指數律、二進制與十六進制"
+    },
+    {
+      "stage": 11,
+      "id": "f3-03",
+      "form": "f3",
+      "formLabel": "中三",
+      "chapter": "第3章",
+      "topic": "百分法（二）",
       "enemyName": "百分狐",
-      "level": 12,
+      "level": 14,
       "spriteId": "gym3",
       "attackName": "利率咬擊",
       "isBoss": false,
       "sections": [
-        "百分與比率"
+        "百分法（二）"
       ],
-      "description": "百分法、利息、比與率、比例尺與誤差"
+      "description": "百分變化、盈虧、折扣與複利息"
     },
     {
-      "stage": 4,
+      "stage": 12,
+      "id": "f3-04",
+      "form": "f3",
+      "formLabel": "中三",
+      "chapter": "第4章",
+      "topic": "一元一次不等式",
+      "enemyName": "不等狼",
+      "level": 15,
+      "spriteId": "gym5@60",
+      "attackName": "不等號反轉",
+      "isBoss": false,
+      "sections": [
+        "一元一次不等式"
+      ],
+      "description": "不等式的性質與一元一次不等式"
+    },
+    {
+      "stage": 13,
+      "id": "f3-05",
+      "form": "f3",
+      "formLabel": "中三",
+      "chapter": "第5章",
+      "topic": "概率",
+      "enemyName": "概率龍",
+      "level": 16,
+      "spriteId": "gym12@120",
+      "attackName": "骰子風暴",
+      "isBoss": false,
+      "sections": [
+        "概率"
+      ],
+      "description": "列舉法求概率與期望值"
+    },
+    {
+      "stage": 14,
+      "id": "f3-06",
+      "form": "f3",
+      "formLabel": "中三",
+      "chapter": "第6章",
+      "topic": "集中趨勢的度量",
+      "enemyName": "均值龍",
+      "level": 17,
+      "spriteId": "gym12@220",
+      "attackName": "平均值衝擊",
+      "isBoss": false,
+      "sections": [
+        "集中趨勢的度量"
+      ],
+      "description": "平均值、中位數、眾數與加權平均"
+    },
+    {
+      "stage": 15,
+      "id": "f3-07",
+      "form": "f3",
+      "formLabel": "中三",
+      "chapter": "第7章",
+      "topic": "續三角形",
+      "enemyName": "四心獅",
+      "level": 18,
+      "spriteId": "gym9@100",
+      "attackName": "垂心突刺",
+      "isBoss": false,
+      "sections": [
+        "續三角形"
+      ],
+      "description": "中線、高、垂直平分線與三角形的四心"
+    },
+    {
+      "stage": 16,
+      "id": "f3-08",
+      "form": "f3",
+      "formLabel": "中三",
+      "chapter": "第8章",
+      "topic": "四邊形",
+      "enemyName": "菱形獅",
+      "level": 19,
+      "spriteId": "gym9@40",
+      "attackName": "中點截擊",
+      "isBoss": false,
+      "sections": [
+        "四邊形"
+      ],
+      "description": "平行四邊形、長方形、菱形、正方形與梯形"
+    },
+    {
+      "stage": 17,
+      "id": "f3-09",
+      "form": "f3",
+      "formLabel": "中三",
+      "chapter": "第9章",
+      "topic": "續立體圖形",
+      "enemyName": "立體熊",
+      "level": 20,
+      "spriteId": "gym11",
+      "attackName": "展開圖拍擊",
+      "isBoss": false,
+      "sections": [
+        "續立體圖形"
+      ],
+      "description": "立體的對稱、摺紙圖樣與投影"
+    },
+    {
+      "stage": 18,
+      "id": "f3-10",
+      "form": "f3",
+      "formLabel": "中三",
+      "chapter": "第10章",
+      "topic": "求積法（三）",
+      "enemyName": "錐體熊",
+      "level": 21,
+      "spriteId": "gym11@220",
+      "attackName": "體積重擊",
+      "isBoss": false,
+      "sections": [
+        "求積法（三）"
+      ],
+      "description": "角錐、圓錐、球體與相似立體"
+    },
+    {
+      "stage": 19,
+      "id": "f3-11",
+      "form": "f3",
+      "formLabel": "中三",
+      "chapter": "第11章",
+      "topic": "三角比的關係",
+      "enemyName": "恆等鷹",
+      "level": 22,
+      "spriteId": "gym10@60",
+      "attackName": "餘角俯衝",
+      "isBoss": false,
+      "sections": [
+        "三角比的關係"
+      ],
+      "description": "三角恆等式、餘角關係與特殊角"
+    },
+    {
+      "stage": 20,
+      "id": "f3-12",
+      "form": "f3",
+      "formLabel": "中三",
+      "chapter": "第12章",
+      "topic": "三角學的應用",
+      "enemyName": "方位鷹",
+      "level": 23,
+      "spriteId": "gym10",
+      "attackName": "方位俯衝",
+      "isBoss": false,
+      "sections": [
+        "三角學的應用"
+      ],
+      "description": "直角三角形的邊長、斜率、仰角俯角與方位"
+    },
+    {
+      "stage": 21,
+      "id": "f3-13",
+      "form": "f3",
+      "formLabel": "中三",
+      "chapter": "第13章",
+      "topic": "直角坐標系（二）",
+      "enemyName": "坐標龜",
+      "level": 24,
+      "spriteId": "gym8",
+      "attackName": "斜率衝撞",
+      "isBoss": false,
+      "sections": [
+        "直角坐標系（二）"
+      ],
+      "description": "距離公式、斜率、平行與垂直"
+    },
+    {
+      "stage": 22,
+      "id": "f4-01",
+      "form": "f4",
+      "formLabel": "中四",
+      "chapter": "第1章",
+      "topic": "數系",
+      "enemyName": "複數芽",
+      "level": 25,
+      "spriteId": "gym1@260",
+      "attackName": "虛數閃光",
+      "isBoss": false,
+      "sections": [
+        "數系"
+      ],
+      "description": "實數、根式與複數運算"
+    },
+    {
+      "stage": 23,
+      "id": "f4-02",
+      "form": "f4",
+      "formLabel": "中四",
+      "chapter": "第2章",
+      "topic": "直線的方程",
+      "enemyName": "直線龜",
+      "level": 26,
+      "spriteId": "gym8@60",
+      "attackName": "截距衝撞",
+      "isBoss": false,
+      "sections": [
+        "直線的方程"
+      ],
+      "description": "直線方程、斜率與截距、兩線的交點"
+    },
+    {
+      "stage": 24,
+      "id": "f4-03",
+      "form": "f4",
+      "formLabel": "中四",
+      "chapter": "第3章",
+      "topic": "一元二次方程",
+      "enemyName": "方程狼",
+      "level": 27,
+      "spriteId": "gym5",
+      "attackName": "判別式撕咬",
+      "isBoss": false,
+      "sections": [
+        "一元二次方程"
+      ],
+      "description": "解二次方程、判別式與根的關係"
+    },
+    {
+      "stage": 25,
+      "id": "f4-04",
+      "form": "f4",
+      "formLabel": "中四",
+      "chapter": "第4章",
+      "topic": "函數的基本認識",
+      "enemyName": "函數龍",
+      "level": 28,
+      "spriteId": "gym6@120",
+      "attackName": "代入吐息",
+      "isBoss": false,
+      "sections": [
+        "函數的基本認識"
+      ],
+      "description": "函數記法與函數求值"
+    },
+    {
+      "stage": 26,
+      "id": "f4-05",
+      "form": "f4",
+      "formLabel": "中四",
+      "chapter": "第5章",
+      "topic": "二次函數",
+      "enemyName": "圖像龍",
+      "level": 29,
+      "spriteId": "gym6",
+      "attackName": "拋物線吐息",
+      "isBoss": false,
+      "sections": [
+        "二次函數"
+      ],
+      "description": "二次函數圖像、頂點、對稱軸與截距"
+    },
+    {
+      "stage": 27,
+      "id": "f4-06",
+      "form": "f4",
+      "formLabel": "中四",
+      "chapter": "第6章",
+      "topic": "續多項式",
+      "enemyName": "餘式蟲",
+      "level": 30,
+      "spriteId": "gym2@200",
+      "attackName": "餘式重擊",
+      "isBoss": false,
+      "sections": [
+        "續多項式"
+      ],
+      "description": "多項式除法、餘式定理與因式定理"
+    },
+    {
+      "stage": 28,
+      "id": "f4-07",
+      "form": "f4",
+      "formLabel": "中四",
+      "chapter": "第7章",
+      "topic": "指數函數",
+      "enemyName": "增長芽",
+      "level": 31,
+      "spriteId": "gym1@60",
+      "attackName": "指數增長",
+      "isBoss": false,
+      "sections": [
+        "指數函數"
+      ],
+      "description": "有理指數與指數函數圖像"
+    },
+    {
+      "stage": 29,
+      "id": "f4-08",
+      "form": "f4",
+      "formLabel": "中四",
+      "chapter": "第8章",
+      "topic": "對數函數",
+      "enemyName": "對數芽",
+      "level": 32,
+      "spriteId": "gym1@150",
+      "attackName": "對數壓縮",
+      "isBoss": false,
+      "sections": [
+        "對數函數"
+      ],
+      "description": "對數運算、對數圖像與化為直線"
+    },
+    {
+      "stage": 30,
+      "id": "f4-09",
+      "form": "f4",
+      "formLabel": "中四",
+      "chapter": "第9章",
+      "topic": "有理函數",
+      "enemyName": "分式蟲",
+      "level": 33,
+      "spriteId": "gym2@300",
+      "attackName": "通分切割",
+      "isBoss": false,
+      "sections": [
+        "有理函數"
+      ],
+      "description": "多項式的 H.C.F. 與 L.C.M.、代數分式運算"
+    },
+    {
+      "stage": 31,
+      "id": "f4-10",
+      "form": "f4",
+      "formLabel": "中四",
+      "chapter": "第10章",
+      "topic": "基本三角學",
+      "enemyName": "象限鷹",
+      "level": 34,
+      "spriteId": "gym10@200",
+      "attackName": "週期旋風",
+      "isBoss": false,
+      "sections": [
+        "基本三角學"
+      ],
+      "description": "任意角的三角比、三角函數圖像與三角方程"
+    },
+    {
+      "stage": 32,
+      "id": "f4-11",
+      "form": "f4",
+      "formLabel": "中四",
+      "chapter": "第11章",
+      "topic": "圓的基本性質",
+      "enemyName": "圓形獅",
+      "level": 35,
+      "spriteId": "gym9",
+      "attackName": "圓周角咆哮",
+      "isBoss": false,
+      "sections": [
+        "圓的基本性質"
+      ],
+      "description": "弦、圓心角、圓周角與圓內接四邊形"
+    },
+    {
+      "stage": 33,
+      "id": "f4-12",
+      "form": "f4",
+      "formLabel": "中四",
+      "chapter": "第12章",
+      "topic": "續圓的基本性質",
+      "enemyName": "切線獅",
+      "level": 36,
+      "spriteId": "gym9@280",
+      "attackName": "切線咆哮",
+      "isBoss": false,
+      "sections": [
+        "續圓的基本性質"
+      ],
+      "description": "切線性質、交錯弓形的圓周角與共圓點"
+    },
+    {
+      "stage": 34,
+      "id": "f5-01",
+      "form": "f5",
+      "formLabel": "中五",
+      "chapter": "第1章",
+      "topic": "續方程",
+      "enemyName": "代換狼",
+      "level": 37,
+      "spriteId": "gym5@120",
+      "attackName": "代換撕咬",
+      "isBoss": false,
+      "sections": [
+        "續方程"
+      ],
+      "description": "可化為二次方程的指數、對數與三角方程"
+    },
+    {
+      "stage": 35,
+      "id": "f5-02",
+      "form": "f5",
+      "formLabel": "中五",
+      "chapter": "第2章",
+      "topic": "一元不等式",
+      "enemyName": "區間狼",
+      "level": 38,
+      "spriteId": "gym5@240",
+      "attackName": "複合夾擊",
+      "isBoss": false,
+      "sections": [
+        "一元不等式"
+      ],
+      "description": "複合不等式與一元二次不等式"
+    },
+    {
+      "stage": 36,
+      "id": "f5-03",
+      "form": "f5",
+      "formLabel": "中五",
+      "chapter": "第3章",
+      "topic": "函數圖像的進一步認識",
+      "enemyName": "變換龍",
+      "level": 39,
+      "spriteId": "gym6@240",
+      "attackName": "平移吐息",
+      "isBoss": false,
+      "sections": [
+        "函數圖像的進一步認識"
+      ],
+      "description": "函數圖像的平移、反射、放大與縮小"
+    },
+    {
+      "stage": 37,
+      "id": "f5-04",
+      "form": "f5",
+      "formLabel": "中五",
+      "chapter": "第4章",
+      "topic": "變分",
       "enemyName": "變分鳥",
-      "level": 14,
+      "level": 40,
       "spriteId": "gym4",
       "attackName": "正比反撲",
       "isBoss": false,
@@ -59,125 +701,253 @@
       "description": "正變、反變、聯變與部分變"
     },
     {
-      "stage": 5,
-      "enemyName": "方程狼",
-      "level": 16,
-      "spriteId": "gym5",
-      "attackName": "不等式撕咬",
+      "stage": 38,
+      "id": "f5-05",
+      "form": "f5",
+      "formLabel": "中五",
+      "chapter": "第5章",
+      "topic": "排列與組合",
+      "enemyName": "排列鳥",
+      "level": 41,
+      "spriteId": "gym4@140",
+      "attackName": "階乘亂舞",
       "isBoss": false,
       "sections": [
-        "方程與不等式"
+        "排列與組合"
       ],
-      "description": "方程、不等式、判別式與線性規劃"
+      "description": "計數原理、排列與組合"
     },
     {
-      "stage": 6,
-      "enemyName": "圖像龍",
-      "level": 18,
-      "spriteId": "gym6",
-      "attackName": "拋物線吐息",
+      "stage": 39,
+      "id": "f5-06",
+      "form": "f5",
+      "formLabel": "中五",
+      "chapter": "第6章",
+      "topic": "續概率",
+      "enemyName": "獨立龍",
+      "level": 42,
+      "spriteId": "gym12@300",
+      "attackName": "乘法定律",
       "isBoss": false,
       "sections": [
-        "函數與圖像"
+        "續概率"
       ],
-      "description": "函數求值、二次函數圖像、截距與對稱軸"
+      "description": "加法定律、乘法定律與以排列組合求概率"
     },
     {
-      "stage": 7,
-      "enemyName": "數列蛇",
-      "level": 20,
+      "stage": 40,
+      "id": "f5-07",
+      "form": "f5",
+      "formLabel": "中五",
+      "chapter": "第7章",
+      "topic": "軌跡",
+      "enemyName": "軌跡龜",
+      "level": 43,
+      "spriteId": "gym8@140",
+      "attackName": "等距衝撞",
+      "isBoss": false,
+      "sections": [
+        "軌跡"
+      ],
+      "description": "動點的軌跡及其方程"
+    },
+    {
+      "stage": 41,
+      "id": "f5-08",
+      "form": "f5",
+      "formLabel": "中五",
+      "chapter": "第8章",
+      "topic": "圓的方程",
+      "enemyName": "圓心龜",
+      "level": 44,
+      "spriteId": "gym8@200",
+      "attackName": "半徑衝撞",
+      "isBoss": false,
+      "sections": [
+        "圓的方程"
+      ],
+      "description": "圓方程、圓心與半徑、直線與圓的交點"
+    },
+    {
+      "stage": 42,
+      "id": "f5-09",
+      "form": "f5",
+      "formLabel": "中五",
+      "chapter": "第9章",
+      "topic": "三角學的應用：二維空間",
+      "enemyName": "正弦鷹",
+      "level": 45,
+      "spriteId": "gym10@120",
+      "attackName": "餘弦定理",
+      "isBoss": false,
+      "sections": [
+        "三角學的應用：二維空間"
+      ],
+      "description": "正弦公式、餘弦公式與三角形面積"
+    },
+    {
+      "stage": 43,
+      "id": "f5-10",
+      "form": "f5",
+      "formLabel": "中五",
+      "chapter": "第10章",
+      "topic": "三角學的應用：三維空間",
+      "enemyName": "空間鷹",
+      "level": 46,
+      "spriteId": "gym10@280",
+      "attackName": "二面角俯衝",
+      "isBoss": false,
+      "sections": [
+        "三角學的應用：三維空間"
+      ],
+      "description": "線與平面的交角、兩平面的交角"
+    },
+    {
+      "stage": 44,
+      "id": "f5-11",
+      "form": "f5",
+      "formLabel": "中五",
+      "chapter": "第11章",
+      "topic": "離差的度量",
+      "enemyName": "離差龍",
+      "level": 47,
+      "spriteId": "gym12@40",
+      "attackName": "標準差震盪",
+      "isBoss": false,
+      "sections": [
+        "離差的度量"
+      ],
+      "description": "分佈域、四分位數間距、框線圖、標準差與標準分"
+    },
+    {
+      "stage": 45,
+      "id": "f6-01",
+      "form": "f6",
+      "formLabel": "中六",
+      "chapter": "第1章",
+      "topic": "等差數列",
+      "enemyName": "等差蛇",
+      "level": 48,
       "spriteId": "gym7",
       "attackName": "公差纏擊",
       "isBoss": false,
       "sections": [
-        "數列"
+        "等差數列"
       ],
-      "description": "等差數列、等比數列與遞歸數列"
+      "description": "等差數列的通項與求和"
     },
     {
-      "stage": 8,
-      "enemyName": "坐標龜",
-      "level": 22,
-      "spriteId": "gym8",
-      "attackName": "斜率衝撞",
+      "stage": 46,
+      "id": "f6-02",
+      "form": "f6",
+      "formLabel": "中六",
+      "chapter": "第2章",
+      "topic": "等比數列",
+      "enemyName": "等比蛇",
+      "level": 49,
+      "spriteId": "gym7@200",
+      "attackName": "公比纏擊",
       "isBoss": false,
       "sections": [
-        "坐標幾何"
+        "等比數列"
       ],
-      "description": "直線、圓方程、極坐標與軌跡"
+      "description": "等比數列的通項與求和"
     },
     {
-      "stage": 9,
-      "enemyName": "圓形獅",
-      "level": 24,
-      "spriteId": "gym9",
-      "attackName": "切線咆哮",
+      "stage": 47,
+      "id": "f6-03",
+      "form": "f6",
+      "formLabel": "中六",
+      "chapter": "第3章",
+      "topic": "二元一次不等式及線性規畫",
+      "enemyName": "規畫狼",
+      "level": 50,
+      "spriteId": "gym5@300",
+      "attackName": "可行域圍捕",
       "isBoss": false,
       "sections": [
-        "平面幾何"
+        "二元一次不等式及線性規畫"
       ],
-      "description": "三角形、多邊形、扇形與圓的幾何"
+      "description": "不等式組的解區域與目標函數的極值"
     },
     {
-      "stage": 10,
-      "enemyName": "三角鷹",
-      "level": 26,
-      "spriteId": "gym10",
-      "attackName": "方位俯衝",
-      "isBoss": false,
-      "sections": [
-        "三角與方位"
-      ],
-      "description": "三角比、三角方程、方位角與三維三角"
-    },
-    {
-      "stage": 11,
-      "enemyName": "立體熊",
-      "level": 28,
-      "spriteId": "gym11",
-      "attackName": "體積重擊",
-      "isBoss": false,
-      "sections": [
-        "立體與求積"
-      ],
-      "description": "面積、體積與相似立體"
-    },
-    {
-      "stage": 12,
+      "stage": 48,
+      "id": "f6-04",
+      "form": "f6",
+      "formLabel": "中六",
+      "chapter": "第4章",
+      "topic": "統計的應用及誤用",
       "enemyName": "統計龍",
-      "level": 30,
+      "level": 51,
       "spriteId": "gym12",
       "attackName": "數據洪流",
       "isBoss": true,
       "sections": [
-        "統計與概率"
+        "統計的應用及誤用"
       ],
-      "description": "統計圖表、離差、排列組合與概率"
+      "description": "解讀統計圖表與辨別誤導"
     }
   ],
   "pokedex": {
-    "coreThesis": "十二道館各自一個課題，可自由挑戰，不必順序過關。",
-    "structure": "指數與根式 → 公式與因式 → 百分與比率 → 變分 → 方程與不等式 → 函數與圖像 → 數列 → 坐標幾何 → 平面幾何 → 三角與方位 → 立體與求積 → 統計與概率",
+    "coreThesis": "道館按校本「必修部分各級課題」編排，每館一個課題，可自由挑戰。",
+    "structure": "初中基礎基礎 1 近似值與誤差 → 初中基礎基礎 2 比、率與比例 → 初中基礎基礎 3 公式與恆等式 → 初中基礎基礎 4 聯立二元一次方程 → 初中基礎基礎 5 數型與數列 → 初中基礎基礎 6 角、多邊形與畢氏定理 → 初中基礎基礎 7 坐標與變換 → 初中基礎基礎 8 弧、扇形與柱體 → 中三第1章 續因式分解 → 中三第2章 整數指數律 → 中三第3章 百分法（二） → 中三第4章 一元一次不等式 → 中三第5章 概率 → 中三第6章 集中趨勢的度量 → 中三第7章 續三角形 → 中三第8章 四邊形 → 中三第9章 續立體圖形 → 中三第10章 求積法（三） → 中三第11章 三角比的關係 → 中三第12章 三角學的應用 → 中三第13章 直角坐標系（二） → 中四第1章 數系 → 中四第2章 直線的方程 → 中四第3章 一元二次方程 → 中四第4章 函數的基本認識 → 中四第5章 二次函數 → 中四第6章 續多項式 → 中四第7章 指數函數 → 中四第8章 對數函數 → 中四第9章 有理函數 → 中四第10章 基本三角學 → 中四第11章 圓的基本性質 → 中四第12章 續圓的基本性質 → 中五第1章 續方程 → 中五第2章 一元不等式 → 中五第3章 函數圖像的進一步認識 → 中五第4章 變分 → 中五第5章 排列與組合 → 中五第6章 續概率 → 中五第7章 軌跡 → 中五第8章 圓的方程 → 中五第9章 三角學的應用：二維空間 → 中五第10章 三角學的應用：三維空間 → 中五第11章 離差的度量 → 中六第1章 等差數列 → 中六第2章 等比數列 → 中六第3章 二元一次不等式及線性規畫 → 中六第4章 統計的應用及誤用",
     "keyTechniques": [
-      "第 1 館 指數與根式：指數定律、對數、進制與複數",
-      "第 2 館 公式與因式：公式換主項、恆等式、因式分解與多項式",
-      "第 3 館 百分與比率：百分法、利息、比與率、比例尺與誤差",
-      "第 4 館 變分：正變、反變、聯變與部分變",
-      "第 5 館 方程與不等式：方程、不等式、判別式與線性規劃",
-      "第 6 館 函數與圖像：函數求值、二次函數圖像、截距與對稱軸",
-      "第 7 館 數列：等差數列、等比數列與遞歸數列",
-      "第 8 館 坐標幾何：直線、圓方程、極坐標與軌跡",
-      "第 9 館 平面幾何：三角形、多邊形、扇形與圓的幾何",
-      "第 10 館 三角與方位：三角比、三角方程、方位角與三維三角",
-      "第 11 館 立體與求積：面積、體積與相似立體",
-      "第 12 館 統計與概率：統計圖表、離差、排列組合與概率"
+      "初中基礎 基礎 1 近似值與誤差：有效數字、捨入、量度誤差與數值範圍",
+      "初中基礎 基礎 2 比、率與比例：比與連比、速率、混合題與地圖比例尺",
+      "初中基礎 基礎 3 公式與恆等式：主項變換、展開與恆等式比較係數",
+      "初中基礎 基礎 4 聯立二元一次方程：代入法、消元法與應用題",
+      "初中基礎 基礎 5 數型與數列：點子圖案與遞推數列",
+      "初中基礎 基礎 6 角、多邊形與畢氏定理：平行線與角、正多邊形、對稱、相似三角形與畢氏定理",
+      "初中基礎 基礎 7 坐標與變換：極坐標、平移、反射與旋轉",
+      "初中基礎 基礎 8 弧、扇形與柱體：弧長、扇形面積、角柱與圓柱",
+      "中三 第1章 續因式分解：分組、平方差、完全平方與十字相乘",
+      "中三 第2章 整數指數律：整數指數律、二進制與十六進制",
+      "中三 第3章 百分法（二）：百分變化、盈虧、折扣與複利息",
+      "中三 第4章 一元一次不等式：不等式的性質與一元一次不等式",
+      "中三 第5章 概率：列舉法求概率與期望值",
+      "中三 第6章 集中趨勢的度量：平均值、中位數、眾數與加權平均",
+      "中三 第7章 續三角形：中線、高、垂直平分線與三角形的四心",
+      "中三 第8章 四邊形：平行四邊形、長方形、菱形、正方形與梯形",
+      "中三 第9章 續立體圖形：立體的對稱、摺紙圖樣與投影",
+      "中三 第10章 求積法（三）：角錐、圓錐、球體與相似立體",
+      "中三 第11章 三角比的關係：三角恆等式、餘角關係與特殊角",
+      "中三 第12章 三角學的應用：直角三角形的邊長、斜率、仰角俯角與方位",
+      "中三 第13章 直角坐標系（二）：距離公式、斜率、平行與垂直",
+      "中四 第1章 數系：實數、根式與複數運算",
+      "中四 第2章 直線的方程：直線方程、斜率與截距、兩線的交點",
+      "中四 第3章 一元二次方程：解二次方程、判別式與根的關係",
+      "中四 第4章 函數的基本認識：函數記法與函數求值",
+      "中四 第5章 二次函數：二次函數圖像、頂點、對稱軸與截距",
+      "中四 第6章 續多項式：多項式除法、餘式定理與因式定理",
+      "中四 第7章 指數函數：有理指數與指數函數圖像",
+      "中四 第8章 對數函數：對數運算、對數圖像與化為直線",
+      "中四 第9章 有理函數：多項式的 H.C.F. 與 L.C.M.、代數分式運算",
+      "中四 第10章 基本三角學：任意角的三角比、三角函數圖像與三角方程",
+      "中四 第11章 圓的基本性質：弦、圓心角、圓周角與圓內接四邊形",
+      "中四 第12章 續圓的基本性質：切線性質、交錯弓形的圓周角與共圓點",
+      "中五 第1章 續方程：可化為二次方程的指數、對數與三角方程",
+      "中五 第2章 一元不等式：複合不等式與一元二次不等式",
+      "中五 第3章 函數圖像的進一步認識：函數圖像的平移、反射、放大與縮小",
+      "中五 第4章 變分：正變、反變、聯變與部分變",
+      "中五 第5章 排列與組合：計數原理、排列與組合",
+      "中五 第6章 續概率：加法定律、乘法定律與以排列組合求概率",
+      "中五 第7章 軌跡：動點的軌跡及其方程",
+      "中五 第8章 圓的方程：圓方程、圓心與半徑、直線與圓的交點",
+      "中五 第9章 三角學的應用：二維空間：正弦公式、餘弦公式與三角形面積",
+      "中五 第10章 三角學的應用：三維空間：線與平面的交角、兩平面的交角",
+      "中五 第11章 離差的度量：分佈域、四分位數間距、框線圖、標準差與標準分",
+      "中六 第1章 等差數列：等差數列的通項與求和",
+      "中六 第2章 等比數列：等比數列的通項與求和",
+      "中六 第3章 二元一次不等式及線性規畫：不等式組的解區域與目標函數的極值",
+      "中六 第4章 統計的應用及誤用：解讀統計圖表與辨別誤導"
     ]
   },
   "questions": [
     {
       "id": 1,
-      "section": "指數與根式",
-      "stage": 1,
+      "gym": "f3-02",
+      "section": "整數指數律",
+      "stage": 10,
       "question": "$(27\\cdot 9^{n+1})^{3}=$",
       "options": {
         "A": "$3^{6n+12}$。",
@@ -190,8 +960,9 @@
     },
     {
       "id": 2,
-      "section": "公式與因式",
-      "stage": 2,
+      "gym": "j-03",
+      "section": "公式與恆等式",
+      "stage": 3,
       "question": "若 $\\dfrac{y-1}{c}=\\dfrac{y+1}{d}$，則 $y=$",
       "options": {
         "A": "$\\dfrac{c-d}{c+d}$。",
@@ -204,8 +975,9 @@
     },
     {
       "id": 3,
-      "section": "公式與因式",
-      "stage": 2,
+      "gym": "f3-01",
+      "section": "續因式分解",
+      "stage": 9,
       "question": "$h\\ell-k\\ell+hm-km-hn+kn=$",
       "options": {
         "A": "$(h+k)(\\ell-m+n)$。",
@@ -218,8 +990,9 @@
     },
     {
       "id": 4,
-      "section": "百分與比率",
-      "stage": 3,
+      "gym": "j-01",
+      "section": "近似值與誤差",
+      "stage": 1,
       "question": "$0.0504545=$",
       "options": {
         "A": "$0.051$（準確至二位有效數字）。",
@@ -232,8 +1005,9 @@
     },
     {
       "id": 5,
-      "section": "方程與不等式",
-      "stage": 5,
+      "gym": "f5-02",
+      "section": "一元不等式",
+      "stage": 35,
       "question": "$x-\\dfrac{x-1}{2}>5$ 或 $1<x-11$ 的解爲",
       "options": {
         "A": "$x>9$。",
@@ -246,8 +1020,9 @@
     },
     {
       "id": 6,
-      "section": "方程與不等式",
-      "stage": 5,
+      "gym": "f4-03",
+      "section": "一元二次方程",
+      "stage": 24,
       "question": "設 $k$ 爲一常數，解方程 $(x-k)^{2}=4k^{2}$。",
       "options": {
         "A": "$x=3k$",
@@ -260,8 +1035,9 @@
     },
     {
       "id": 7,
-      "section": "函數與圖像",
-      "stage": 6,
+      "gym": "f4-05",
+      "section": "二次函數",
+      "stage": 26,
       "question": "圖中所示爲 $y=-2x^{2}+ax+b$ 的圖像，其中 $a$ 及 $b$ 均爲常數，該圖像的對稱軸的方程爲",
       "options": {
         "A": "$x=2$。",
@@ -275,8 +1051,9 @@
     },
     {
       "id": 8,
-      "section": "公式與因式",
-      "stage": 2,
+      "gym": "j-03",
+      "section": "公式與恆等式",
+      "stage": 3,
       "question": "若 $a$、$b$ 及 $c$ 均爲非零的常數使得 $x(x+3a)+a\\equiv x^{2}+2(bx+c)$，則 $a:b:c=$",
       "options": {
         "A": "$2:3:1$。",
@@ -289,8 +1066,9 @@
     },
     {
       "id": 9,
-      "section": "公式與因式",
-      "stage": 2,
+      "gym": "f4-06",
+      "section": "續多項式",
+      "stage": 27,
       "question": "設 $f(x)=x^{13}-2x+k$，其中 $k$ 爲一常數。若 $f(x)$ 可被 $x+1$ 整除，求當 $f(x)$ 除以 $x-1$ 時的餘數。",
       "options": {
         "A": "$0$",
@@ -303,8 +1081,9 @@
     },
     {
       "id": 10,
-      "section": "百分與比率",
-      "stage": 3,
+      "gym": "f3-03",
+      "section": "百分法（二）",
+      "stage": 11,
       "question": "素珊售出兩輛汽車，每輛汽車的售價均爲 $\\$80\\,080$，其中一輛獲利 $30\\%$，而另一輛則虧蝕 $30\\%$。完成該兩項交易後，素珊",
       "options": {
         "A": "虧蝕 $\\$15\\,840$。",
@@ -317,8 +1096,9 @@
     },
     {
       "id": 11,
-      "section": "百分與比率",
-      "stage": 3,
+      "gym": "f3-03",
+      "section": "百分法（二）",
+      "stage": 11,
       "question": "存款 $\\$50\\,000$，年利率 $8\\%$，年期 $1$ 年，複利計算，每月一結。求利息準確至最接近的元。",
       "options": {
         "A": "$\\$4\\,000$",
@@ -331,8 +1111,9 @@
     },
     {
       "id": 12,
-      "section": "百分與比率",
-      "stage": 3,
+      "gym": "j-02",
+      "section": "比、率與比例",
+      "stage": 2,
       "question": "某遊樂場的實際面積爲 $900\\text{ m}^{2}$。若該遊樂場在某地圖上的面積爲 $36\\text{ cm}^{2}$，則該地圖的比例尺爲",
       "options": {
         "A": "$1:25$。",
@@ -345,8 +1126,9 @@
     },
     {
       "id": 13,
+      "gym": "f5-04",
       "section": "變分",
-      "stage": 4,
+      "stage": 37,
       "question": "已知 $z$ 隨 $x$ 正變且隨 $\\sqrt{y}$ 反變。若 $y$ 減少 $64\\%$ 且 $z$ 增加 $25\\%$，則 $x$",
       "options": {
         "A": "增加 $20\\%$。",
@@ -359,8 +1141,9 @@
     },
     {
       "id": 14,
-      "section": "坐標幾何",
-      "stage": 8,
+      "gym": "f4-02",
+      "section": "直線的方程",
+      "stage": 23,
       "question": "圖中所示爲直線 $x+ay+b=0$ 的圖像。下列何者正確？\nI. $a<0$\nII. $b<0$\nIII. $a<b$",
       "options": {
         "A": "只有 I 及 II",
@@ -374,8 +1157,9 @@
     },
     {
       "id": 15,
-      "section": "平面幾何",
-      "stage": 9,
+      "gym": "j-06",
+      "section": "角、多邊形與畢氏定理",
+      "stage": 6,
       "question": "圖中，正八邊形被分爲八個完全相同的等腰三角形，且其中四個均塗上陰影。該八邊形的反射對稱軸的數目爲",
       "options": {
         "A": "$2$。",
@@ -389,8 +1173,9 @@
     },
     {
       "id": 16,
-      "section": "平面幾何",
-      "stage": 9,
+      "gym": "f4-11",
+      "section": "圓的基本性質",
+      "stage": 32,
       "question": "圖中，半圓 $ABC$ 的直徑爲 $3\\text{ cm}$。若 $AC=2\\text{ cm}$，求陰影區域的面積準確至最接近的 $0.01\\text{ cm}^{2}$。",
       "options": {
         "A": "$0.23\\text{ cm}^{2}$",
@@ -404,8 +1189,9 @@
     },
     {
       "id": 17,
-      "section": "立體與求積",
-      "stage": 11,
+      "gym": "f3-10",
+      "section": "求積法（三）",
+      "stage": 18,
       "question": "圖中的固體由某直立圓錐體及某半球體組成，兩部分的底相同。該圓錐體的底半徑及高分別爲 $3\\text{ cm}$ 及 $4\\text{ cm}$。求該固體的總表面積。",
       "options": {
         "A": "$30\\pi\\text{ cm}^{2}$",
@@ -419,8 +1205,9 @@
     },
     {
       "id": 18,
-      "section": "平面幾何",
-      "stage": 9,
+      "gym": "f3-08",
+      "section": "四邊形",
+      "stage": 16,
       "question": "圖中，$ABCD$ 爲一梯形且 $AD\\parallel BC$ 及 $AD:BC=2:3$。設 $E$ 爲 $BC$ 的中點。$AC$ 與 $DE$ 相交於 $F$。若 $\\triangle CEF$ 的面積爲 $36\\text{ cm}^{2}$，則梯形 $ABCD$ 的面積爲",
       "options": {
         "A": "$216\\text{ cm}^{2}$。",
@@ -434,8 +1221,9 @@
     },
     {
       "id": 19,
-      "section": "平面幾何",
-      "stage": 9,
+      "gym": "f4-11",
+      "section": "圓的基本性質",
+      "stage": 32,
       "question": "圖中，$ABCD$ 爲一圓。$AC$ 與 $BD$ 相交於 $E$。若 $AB=AD$ 及 $AD\\parallel BC$，則 $\\angle BAE=$",
       "options": {
         "A": "$53^{\\circ}$。",
@@ -449,8 +1237,9 @@
     },
     {
       "id": 20,
-      "section": "三角與方位",
-      "stage": 10,
+      "gym": "f3-12",
+      "section": "三角學的應用",
+      "stage": 20,
       "question": "圖中，由 $O$ 測 $P$ 的方位爲 S$86^{\\circ}$E，且由 $O$ 測 $Q$ 的方位爲 N$32^{\\circ}$E。若 $P$ 及 $Q$ 與 $O$ 等距，則由 $Q$ 測 $P$ 的方位爲",
       "options": {
         "A": "N$24^{\\circ}$W。",
@@ -464,8 +1253,9 @@
     },
     {
       "id": 21,
-      "section": "平面幾何",
-      "stage": 9,
+      "gym": "j-06",
+      "section": "角、多邊形與畢氏定理",
+      "stage": 6,
       "question": "若某正 $n$ 邊形的一內角爲該多邊形一外角的 $4$ 倍，則下列何者正確？\nI. $n$ 的值爲 $10$。\nII. 該多邊形的對角線數目爲 $10$。\nIII. 該多邊形的旋轉對稱的折式數目爲 $10$。",
       "options": {
         "A": "只有 I",
@@ -478,8 +1268,9 @@
     },
     {
       "id": 22,
-      "section": "三角與方位",
-      "stage": 10,
+      "gym": "f3-11",
+      "section": "三角比的關係",
+      "stage": 19,
       "question": "$\\triangle ABC$ 中，$AB:BC:AC=8:15:17$。求 $\\cos A:\\cos C$。",
       "options": {
         "A": "$8:15$",
@@ -492,8 +1283,9 @@
     },
     {
       "id": 23,
-      "section": "三角與方位",
-      "stage": 10,
+      "gym": "f3-11",
+      "section": "三角比的關係",
+      "stage": 19,
       "question": "若 $0^{\\circ}<x<90^{\\circ}$，則下列何者必爲正確？\nI. $\\tan x\\tan(90^{\\circ}-x)=1$\nII. $\\sin x-\\sin(90^{\\circ}-x)<0$\nIII. $\\cos x+\\cos(90^{\\circ}-x)>0$",
       "options": {
         "A": "只有 I 及 II",
@@ -506,8 +1298,9 @@
     },
     {
       "id": 24,
-      "section": "坐標幾何",
-      "stage": 8,
+      "gym": "f5-07",
+      "section": "軌跡",
+      "stage": 40,
       "question": "點 $A$ 及點 $B$ 的坐標分別爲 $(2,5)$ 及 $(4,-1)$。設 $P$ 爲直角坐標平面上的一動點使得 $AP=BP$。求 $P$ 的軌跡的方程。",
       "options": {
         "A": "$x-3y+3=0$",
@@ -520,8 +1313,9 @@
     },
     {
       "id": 25,
-      "section": "坐標幾何",
-      "stage": 8,
+      "gym": "f5-08",
+      "section": "圓的方程",
+      "stage": 41,
       "question": "圓 $C$ 的方程爲 $2x^{2}+2y^{2}-4x+8y-5=0$，點 $P$ 及點 $Q$ 的坐標分別爲 $(-1,2)$ 及 $(4,0)$。下列何者正確？\nI. $C$ 的半徑爲 $5$。\nII. $PQ$ 的中點位於 $C$ 以外。\nIII. 若 $G$ 爲 $C$ 的圓心，則 $\\angle PGQ$ 爲一銳角。",
       "options": {
         "A": "只有 I",
@@ -534,8 +1328,9 @@
     },
     {
       "id": 26,
-      "section": "統計與概率",
-      "stage": 12,
+      "gym": "f3-05",
+      "section": "概率",
+      "stage": 13,
       "question": "從七張分別記有數字 $1$、$2$、$3$、$4$、$5$、$6$ 及 $7$ 的紙卡中，隨機同時抽出兩個數字。求抽出數字之積爲奇數的概率。",
       "options": {
         "A": "$\\dfrac{2}{7}$",
@@ -548,8 +1343,9 @@
     },
     {
       "id": 27,
-      "section": "統計與概率",
-      "stage": 12,
+      "gym": "f3-06",
+      "section": "集中趨勢的度量",
+      "stage": 14,
       "question": "若九個數 $14$、$6$、$4$、$5$、$7$、$5$、$x$、$y$ 與 $z$ 的平均值及眾數分別爲 $8$ 及 $14$，則這九個數的中位數爲",
       "options": {
         "A": "$5$。",
@@ -562,8 +1358,9 @@
     },
     {
       "id": 28,
-      "section": "統計與概率",
-      "stage": 12,
+      "gym": "f6-04",
+      "section": "統計的應用及誤用",
+      "stage": 48,
       "question": "下面的散點圖顯示 $x$ 與 $y$ 之間的關係。下列何者可表示 $x$ 與 $y$ 之間的關係？",
       "options": {
         "A": "當 $x$ 增加時，$y$ 增加。",
@@ -577,8 +1374,9 @@
     },
     {
       "id": 30,
-      "section": "統計與概率",
-      "stage": 12,
+      "gym": "f6-04",
+      "section": "統計的應用及誤用",
+      "stage": 48,
       "question": "下面的圓形圖顯示 $X$ 文具店及 $Y$ 文具店在某月從銷售文具所得的盈利的分佈。下列何者必爲正確？",
       "options": {
         "A": "在該月，$X$ 文具店從銷售鉛筆所得的盈利與 $Y$ 文具店相同。",
@@ -592,8 +1390,9 @@
     },
     {
       "id": 31,
-      "section": "公式與因式",
-      "stage": 2,
+      "gym": "f4-09",
+      "section": "有理函數",
+      "stage": 30,
       "question": "$a^{2}+4a+4$、$a^{2}-4$ 及 $a^{3}+8$ 的 L.C.M. 爲",
       "options": {
         "A": "$a+2$。",
@@ -606,8 +1405,9 @@
     },
     {
       "id": 33,
-      "section": "指數與根式",
-      "stage": 1,
+      "gym": "f3-02",
+      "section": "整數指數律",
+      "stage": 10,
       "question": "$\\mathrm{A00000E00011}_{16}=$",
       "options": {
         "A": "$10\\times 16^{11}+14\\times 16^{5}+17$。",
@@ -620,8 +1420,9 @@
     },
     {
       "id": 34,
-      "section": "指數與根式",
-      "stage": 1,
+      "gym": "f5-01",
+      "section": "續方程",
+      "stage": 34,
       "question": "若 $x-\\log y=x^{2}-\\log y^{2}-10=2$，則 $y=$",
       "options": {
         "A": "$100$。",
@@ -634,8 +1435,9 @@
     },
     {
       "id": 35,
-      "section": "方程與不等式",
-      "stage": 5,
+      "gym": "f4-03",
+      "section": "一元二次方程",
+      "stage": 24,
       "question": "若 $\\alpha\\neq\\beta$ 且 $$\\begin{cases} 3\\alpha=\\alpha^{2}-5 \\\\ 3\\beta=\\beta^{2}-5 \\end{cases}$$ ，則 $\\alpha\\beta=$",
       "options": {
         "A": "$3$。",
@@ -648,8 +1450,9 @@
     },
     {
       "id": 36,
-      "section": "指數與根式",
-      "stage": 1,
+      "gym": "f4-01",
+      "section": "數系",
+      "stage": 22,
       "question": "$i+2i^{2}+3i^{3}+4i^{4}$ 的實部爲",
       "options": {
         "A": "$2$。",
@@ -662,8 +1465,9 @@
     },
     {
       "id": 37,
-      "section": "方程與不等式",
-      "stage": 5,
+      "gym": "f6-03",
+      "section": "二元一次不等式及線性規畫",
+      "stage": 47,
       "question": "考慮以下的不等式組：\n$$\\begin{cases} x\\ge 2 \\\\ y\\ge 0 \\\\ x+4y\\le 22 \\\\ 4x-y\\le 20 \\end{cases}$$\n設 $D$ 爲表示以上的不等式組的解之區域。若 $(x,y)$ 爲 $D$ 中的一點，則 $3y-4x+15$ 的最大值爲",
       "options": {
         "A": "$3$。",
@@ -676,8 +1480,9 @@
     },
     {
       "id": 38,
-      "section": "數列",
-      "stage": 7,
+      "gym": "f6-01",
+      "section": "等差數列",
+      "stage": 45,
       "question": "某數列的第 $n$ 項爲 $2n-19$。下列何者正確？\nI. $25$ 爲該數列的其中一項。\nII. 該數列有 $10$ 個負值項。\nIII. 該數列的首 $n$ 項之和爲 $n^{2}-18n$。",
       "options": {
         "A": "只有 I",
@@ -690,8 +1495,9 @@
     },
     {
       "id": 39,
-      "section": "三角與方位",
-      "stage": 10,
+      "gym": "f4-10",
+      "section": "基本三角學",
+      "stage": 31,
       "question": "設 $h$ 及 $k$ 均爲常數。圖中所示爲 $y=h+k\\tan 2x^{\\circ}$ 的圖像，其中 $0\\le x\\le\\alpha$。下列何者正確？\nI. $h>0$\nII. $k<0$\nIII. $\\tan\\alpha^{\\circ}=\\dfrac{1}{k}$",
       "options": {
         "A": "只有 I 及 II",
@@ -705,8 +1511,9 @@
     },
     {
       "id": 40,
-      "section": "立體與求積",
-      "stage": 11,
+      "gym": "f3-10",
+      "section": "求積法（三）",
+      "stage": 18,
       "question": "若一正四面體的高爲 $2\\text{ cm}$，則該四面體的體積爲",
       "options": {
         "A": "$2\\text{ cm}^{3}$。",
@@ -719,8 +1526,9 @@
     },
     {
       "id": 41,
-      "section": "平面幾何",
-      "stage": 9,
+      "gym": "f4-12",
+      "section": "續圓的基本性質",
+      "stage": 33,
       "question": "圖中，$O$ 爲圓 $ABC$ 的圓心。$DE$ 爲該圓在 $A$ 的切線。若 $AB$ 爲 $\\angle CAE$ 的角平分線，則 $\\angle ACO=$",
       "options": {
         "A": "$26^{\\circ}$。",
@@ -734,8 +1542,9 @@
     },
     {
       "id": 42,
-      "section": "坐標幾何",
-      "stage": 8,
+      "gym": "f5-08",
+      "section": "圓的方程",
+      "stage": 41,
       "question": "求 $k$ 值的範圍使得圓 $x^{2}+y^{2}+2x-2y-7=0$ 與直線 $3x-4y+k=0$ 相交。",
       "options": {
         "A": "$-8<k<22$",
@@ -748,8 +1557,9 @@
     },
     {
       "id": 43,
-      "section": "坐標幾何",
-      "stage": 8,
+      "gym": "f3-07",
+      "section": "續三角形",
+      "stage": 15,
       "question": "設 $O$ 爲原點。若點 $A$ 及點 $B$ 的坐標分別爲 $(0,12)$ 及 $(30,12)$，則 $\\triangle OAB$ 的外心的 $y$ 坐標爲",
       "options": {
         "A": "$6$。",
@@ -762,8 +1572,9 @@
     },
     {
       "id": 44,
-      "section": "統計與概率",
-      "stage": 12,
+      "gym": "f5-05",
+      "section": "排列與組合",
+      "stage": 38,
       "question": "若八位電話號碼的首三個位及尾五個位分別由 $5$、$6$、$9$ 的排列及 $2$、$3$、$4$、$7$、$8$ 的排列所組成，則可組成多少個不同的八位電話號碼？",
       "options": {
         "A": "$15$",
@@ -776,8 +1587,9 @@
     },
     {
       "id": 45,
-      "section": "統計與概率",
-      "stage": 12,
+      "gym": "f5-11",
+      "section": "離差的度量",
+      "stage": 44,
       "question": "若五個數 $x_{1}$、$x_{2}$、$x_{3}$、$x_{4}$ 及 $x_{5}$ 的方差爲 $13$，則 $3x_{1}+4$、$3x_{2}+4$、$3x_{3}+4$、$3x_{4}+4$ 及 $3x_{5}+4$ 這五個數的方差爲",
       "options": {
         "A": "$39$。",
@@ -790,8 +1602,9 @@
     },
     {
       "id": 46,
-      "section": "指數與根式",
-      "stage": 1,
+      "gym": "f3-02",
+      "section": "整數指數律",
+      "stage": 10,
       "question": "$\\dfrac{(2x^{4})^{3}}{2x^{5}}=$",
       "options": {
         "A": "$3x^{2}$。",
@@ -804,8 +1617,9 @@
     },
     {
       "id": 47,
-      "section": "公式與因式",
-      "stage": 2,
+      "gym": "j-03",
+      "section": "公式與恆等式",
+      "stage": 3,
       "question": "$(4x+y)^{2}-(4x-y)^{2}=$",
       "options": {
         "A": "$0$。",
@@ -818,8 +1632,9 @@
     },
     {
       "id": 48,
-      "section": "公式與因式",
-      "stage": 2,
+      "gym": "j-03",
+      "section": "公式與恆等式",
+      "stage": 3,
       "question": "若 $p$ 及 $q$ 均爲常數使得 $x^{2}+p\\equiv(x+2)(x+q)+10$，則 $p=$",
       "options": {
         "A": "$-4$。",
@@ -832,8 +1647,9 @@
     },
     {
       "id": 49,
-      "section": "公式與因式",
-      "stage": 2,
+      "gym": "f4-06",
+      "section": "續多項式",
+      "stage": 27,
       "question": "若 $k$ 爲一常數使得 $x^{3}+4x^{2}+kx-12$ 被 $x+3$ 整除，則 $k=$",
       "options": {
         "A": "$-25$。",
@@ -846,8 +1662,9 @@
     },
     {
       "id": 50,
-      "section": "方程與不等式",
-      "stage": 5,
+      "gym": "j-04",
+      "section": "聯立二元一次方程",
+      "stage": 4,
       "question": "若 $m+2n+6=2m-n=7$，則 $n=$",
       "options": {
         "A": "$-4$。",
@@ -860,8 +1677,9 @@
     },
     {
       "id": 51,
-      "section": "函數與圖像",
-      "stage": 6,
+      "gym": "f4-05",
+      "section": "二次函數",
+      "stage": 26,
       "question": "圖中所示爲 $y=a(x+b)^{2}$ 的圖像，其中 $a$ 及 $b$ 均爲常數。下列何者正確？",
       "options": {
         "A": "$a>0$ 及 $b>0$",
@@ -875,8 +1693,9 @@
     },
     {
       "id": 52,
-      "section": "方程與不等式",
-      "stage": 5,
+      "gym": "f5-02",
+      "section": "一元不等式",
+      "stage": 35,
       "question": "$15+4x<3$ 或 $9-2x>1$ 的解爲",
       "options": {
         "A": "$x<-3$。",
@@ -889,8 +1708,9 @@
     },
     {
       "id": 53,
-      "section": "百分與比率",
-      "stage": 3,
+      "gym": "f3-03",
+      "section": "百分法（二）",
+      "stage": 11,
       "question": "在某公司，$37.5\\%$ 的僱員爲女性。若 $60\\%$ 的男僱員及 $80\\%$ 的女僱員均已婚，則該公司中已婚僱員所佔的百分數爲",
       "options": {
         "A": "$32.5\\%$。",
@@ -903,8 +1723,9 @@
     },
     {
       "id": 54,
-      "section": "百分與比率",
-      "stage": 3,
+      "gym": "j-02",
+      "section": "比、率與比例",
+      "stage": 2,
       "question": "若 $x$ 及 $y$ 均爲非零的數使得 $\\dfrac{6x+5y}{3y-2x}=7$，則 $x:y=$",
       "options": {
         "A": "$4:5$。",
@@ -917,8 +1738,9 @@
     },
     {
       "id": 55,
+      "gym": "f5-04",
       "section": "變分",
-      "stage": 4,
+      "stage": 37,
       "question": "已知 $y$ 的一部分隨 $x^{2}$ 正變，而另一部分隨 $x$ 反變。當 $x=1$ 時，$y=-4$；又當 $x=2$ 時，$y=5$。當 $x=-2$ 時，$y=$",
       "options": {
         "A": "$-11$。",
@@ -931,8 +1753,9 @@
     },
     {
       "id": 56,
-      "section": "百分與比率",
-      "stage": 3,
+      "gym": "j-02",
+      "section": "比、率與比例",
+      "stage": 2,
       "question": "小麗執行一項 7 小時的打字工作。她在首 3 小時及最後 4 小時的平均打字速率分別爲每分鐘 63 字及每分鐘 56 字。求她在該 7 小時的平均打字速率。",
       "options": {
         "A": "每分鐘 17 字",
@@ -945,8 +1768,9 @@
     },
     {
       "id": 57,
-      "section": "數列",
-      "stage": 7,
+      "gym": "j-05",
+      "section": "數型與數列",
+      "stage": 5,
       "question": "圖中，第 1 個圖案包含 1 粒點子。對任意正整數 $n$，第 $(n+1)$ 個圖案是由第 $n$ 個圖案加上 $n$ 粒點子所組成。求第 8 個圖案的點子數目。",
       "options": {
         "A": "22",
@@ -960,8 +1784,9 @@
     },
     {
       "id": 58,
-      "section": "百分與比率",
-      "stage": 3,
+      "gym": "j-01",
+      "section": "近似值與誤差",
+      "stage": 1,
       "question": "$0.0322515=$",
       "options": {
         "A": "$0.032$（準確至三位有效數字）。",
@@ -974,8 +1799,9 @@
     },
     {
       "id": 59,
-      "section": "百分與比率",
-      "stage": 3,
+      "gym": "j-01",
+      "section": "近似值與誤差",
+      "stage": 1,
       "question": "一條幼繩的長度量得 25 m 準確至最接近的 m。若將該繩分割爲 $n$ 條使每條均量得 5 cm 準確至最接近的 cm，求 $n$ 的最大可取值。",
       "options": {
         "A": "445",
@@ -988,8 +1814,9 @@
     },
     {
       "id": 60,
-      "section": "平面幾何",
-      "stage": 9,
+      "gym": "j-06",
+      "section": "角、多邊形與畢氏定理",
+      "stage": 6,
       "question": "圖中，四邊形 $ABCD$ 的面積爲",
       "options": {
         "A": "$144\\text{ cm}^{2}$。",
@@ -1003,8 +1830,9 @@
     },
     {
       "id": 61,
-      "section": "平面幾何",
-      "stage": 9,
+      "gym": "j-08",
+      "section": "弧、扇形與柱體",
+      "stage": 8,
       "question": "圖中，扇形 $OAB$ 及扇形 $OCD$ 的圓心均爲 $O$。若 $\\overset{\\frown}{AB}=12\\pi$ cm、$\\overset{\\frown}{CD}=16\\pi$ cm 及 $OA=30$ cm，則 $AC=$",
       "options": {
         "A": "$5$ cm。",
@@ -1018,8 +1846,9 @@
     },
     {
       "id": 62,
-      "section": "平面幾何",
-      "stage": 9,
+      "gym": "f3-08",
+      "section": "四邊形",
+      "stage": 16,
       "question": "圖中，$ABCD$ 爲一平行四邊形，$E$ 及 $F$ 分別爲 $AB$ 及 $CD$ 上的點。$AD$ 的延線與 $EF$ 的延線相交於 $G$。已知 $DF:FC=3:4$ 及 $AD:DG=1:1$。若 $\\triangle DFG$ 的面積爲 $3\\text{ cm}^{2}$，則平行四邊形 $ABCD$ 的面積爲",
       "options": {
         "A": "$12\\text{ cm}^{2}$。",
@@ -1033,8 +1862,9 @@
     },
     {
       "id": 63,
-      "section": "三角與方位",
-      "stage": 10,
+      "gym": "f3-12",
+      "section": "三角學的應用",
+      "stage": 20,
       "question": "圖中，$D$ 爲 $AC$ 上的一點使得 $BD$ 垂直於 $AC$。若 $BC=\\ell$，則 $AB=$",
       "options": {
         "A": "$\\dfrac{\\ell\\sin\\alpha}{\\cos\\beta}$。",
@@ -1048,8 +1878,9 @@
     },
     {
       "id": 64,
-      "section": "三角與方位",
-      "stage": 10,
+      "gym": "f4-10",
+      "section": "基本三角學",
+      "stage": 31,
       "question": "$\\dfrac{\\cos 60^{\\circ}}{1-\\cos(90^{\\circ}-\\theta)}+\\dfrac{\\cos 240^{\\circ}}{1-\\cos(270^{\\circ}-\\theta)}=$",
       "options": {
         "A": "$\\dfrac{1}{\\cos^{2}\\theta}$。",
@@ -1062,8 +1893,9 @@
     },
     {
       "id": 65,
-      "section": "平面幾何",
-      "stage": 9,
+      "gym": "f4-11",
+      "section": "圓的基本性質",
+      "stage": 32,
       "question": "圖中，$O$ 爲圓 $ABCD$ 的圓心。若 $\\angle BAO=28^{\\circ}$、$\\angle BCD=114^{\\circ}$ 及 $\\angle CDO=42^{\\circ}$，則 $\\angle ABC=$",
       "options": {
         "A": "$90^{\\circ}$。",
@@ -1077,8 +1909,9 @@
     },
     {
       "id": 66,
-      "section": "平面幾何",
-      "stage": 9,
+      "gym": "j-08",
+      "section": "弧、扇形與柱體",
+      "stage": 8,
       "question": "圖中，$AB$ 爲圓 $ABCD$ 的一直徑。若 $AB=12$ cm 及 $CD=6$ cm，則陰影區域的面積爲",
       "options": {
         "A": "$(12\\pi-9)\\text{ cm}^{2}$。",
@@ -1092,8 +1925,9 @@
     },
     {
       "id": 68,
-      "section": "坐標幾何",
-      "stage": 8,
+      "gym": "j-07",
+      "section": "坐標與變換",
+      "stage": 7,
       "question": "點 $P$ 的直角坐標爲 $(-3,-3\\sqrt{3})$。若 $P$ 繞原點逆時針方向旋轉 $90^{\\circ}$，則它的像的極坐標爲",
       "options": {
         "A": "$(3,150^{\\circ})$。",
@@ -1106,8 +1940,9 @@
     },
     {
       "id": 69,
-      "section": "坐標幾何",
-      "stage": 8,
+      "gym": "f5-07",
+      "section": "軌跡",
+      "stage": 40,
       "question": "若 $P$ 爲直角坐標平面上的一動點使得 $P$ 與點 $(20,12)$ 間之距離等於 5，則 $P$ 的軌跡爲一",
       "options": {
         "A": "圓。",
@@ -1120,8 +1955,9 @@
     },
     {
       "id": 72,
-      "section": "統計與概率",
-      "stage": 12,
+      "gym": "f3-05",
+      "section": "概率",
+      "stage": 13,
       "question": "$9\\bigstar\\blacklozenge$ 爲三位數，其中 $\\bigstar$ 及 $\\blacklozenge$ 均爲 0 至 9（包括 0 及 9）內的整數。求該三位數可被 5 整除的概率。",
       "options": {
         "A": "$\\dfrac{1}{5}$",
@@ -1134,8 +1970,9 @@
     },
     {
       "id": 73,
-      "section": "統計與概率",
-      "stage": 12,
+      "gym": "f3-05",
+      "section": "概率",
+      "stage": 13,
       "question": "下面的幹葉圖顯示一群文娛中心的會員的年歲的分佈。\n幹（十位） | 葉（個位）\n5 | 0 5 6 6 8\n6 | 1 4 5 5 7 8 8 9\n7 | 3 4 4 6 7 9\n8\n9 | 1\n從該群中隨機選出一名會員。求所選出的會員的年歲不小於 74 的概率。",
       "options": {
         "A": "0.2",
@@ -1148,8 +1985,9 @@
     },
     {
       "id": 74,
-      "section": "統計與概率",
-      "stage": 12,
+      "gym": "f5-11",
+      "section": "離差的度量",
+      "stage": 44,
       "question": "下面的棒形圖顯示一群女生擁有指環的數目的分佈。求該分佈的標準差準確至二位小數。",
       "options": {
         "A": "1.04",
@@ -1163,8 +2001,9 @@
     },
     {
       "id": 76,
-      "section": "公式與因式",
-      "stage": 2,
+      "gym": "f4-09",
+      "section": "有理函數",
+      "stage": 30,
       "question": "三個數式的 H.C.F. 及 L.C.M. 分別爲 $ab^{2}$ 及 $4a^{4}b^{5}c^{6}$。若第一個數式及第二個數式分別爲 $2a^{2}b^{4}c$ 及 $4a^{4}b^{2}c^{6}$，則第三個數式爲",
       "options": {
         "A": "$ab^{2}$。",
@@ -1177,8 +2016,9 @@
     },
     {
       "id": 77,
-      "section": "指數與根式",
-      "stage": 1,
+      "gym": "f4-08",
+      "section": "對數函數",
+      "stage": 29,
       "question": "圖中的圖像顯示 $x$ 與 $\\log_{3} y$ 之間的線性關係。若 $y=mn^{x}$，則 $n=$",
       "options": {
         "A": "$\\dfrac{1}{81}$。",
@@ -1192,8 +2032,9 @@
     },
     {
       "id": 78,
-      "section": "指數與根式",
-      "stage": 1,
+      "gym": "f3-02",
+      "section": "整數指數律",
+      "stage": 10,
       "question": "$\\mathrm{AD}000002012_{16}=$",
       "options": {
         "A": "$(10)16^{11}+(13)16^{10}+8210$。",
@@ -1206,8 +2047,9 @@
     },
     {
       "id": 79,
-      "section": "函數與圖像",
-      "stage": 6,
+      "gym": "f4-05",
+      "section": "二次函數",
+      "stage": 26,
       "question": "設 $f(x)$ 爲二次函數。若 $y=f(x)$ 的圖像的頂點的坐標爲 $(3,-4)$，則下列何者必爲正確？",
       "options": {
         "A": "方程 $f(x)=0$ 的根均爲整數。",
@@ -1220,8 +2062,9 @@
     },
     {
       "id": 80,
-      "section": "指數與根式",
-      "stage": 1,
+      "gym": "f4-01",
+      "section": "數系",
+      "stage": 22,
       "question": "$i^{3}(\\beta i-3)=$",
       "options": {
         "A": "$\\beta+3i$。",
@@ -1234,8 +2077,9 @@
     },
     {
       "id": 84,
-      "section": "三角與方位",
-      "stage": 10,
+      "gym": "f4-10",
+      "section": "基本三角學",
+      "stage": 31,
       "question": "圖中所示爲",
       "options": {
         "A": "$y=1+3\\cos\\dfrac{x^{\\circ}}{2}$ 的圖像。",
@@ -1249,8 +2093,9 @@
     },
     {
       "id": 85,
-      "section": "三角與方位",
-      "stage": 10,
+      "gym": "f5-10",
+      "section": "三角學的應用：三維空間",
+      "stage": 43,
       "question": "圖中所示爲一正四面體 $ABCD$。求平面 $ABC$ 與平面 $BCD$ 間之交角準確至最接近的度。",
       "options": {
         "A": "$48^{\\circ}$",
@@ -1264,8 +2109,9 @@
     },
     {
       "id": 86,
-      "section": "平面幾何",
-      "stage": 9,
+      "gym": "f4-12",
+      "section": "續圓的基本性質",
+      "stage": 33,
       "question": "圖中，$PQ$ 爲圓 $ABC$ 在 $O$ 的切線，其中 $O$ 爲半圓 $PBQ$ 的圓心。已知 $BCP$ 爲一直線。若 $\\angle BPQ=12^{\\circ}$，則 $\\angle BAC=$",
       "options": {
         "A": "$18^{\\circ}$。",
@@ -1279,8 +2125,9 @@
     },
     {
       "id": 87,
-      "section": "坐標幾何",
-      "stage": 8,
+      "gym": "f5-08",
+      "section": "圓的方程",
+      "stage": 41,
       "question": "求 $k$ 值的範圍使得圓 $x^{2}+y^{2}+2x-4y-13=0$ 與直線 $x-y+k=0$ 相交於兩相異點。",
       "options": {
         "A": "$-9<k<3$",
@@ -1293,8 +2140,9 @@
     },
     {
       "id": 88,
-      "section": "統計與概率",
-      "stage": 12,
+      "gym": "f5-05",
+      "section": "排列與組合",
+      "stage": 38,
       "question": "某戲劇學會由 12 名男生及 8 名女生組成。若從該學會中選出 5 名學生爲一隊參加比賽且該隊至少有一名女生，則可組成多少不同的隊？",
       "options": {
         "A": "3960",
@@ -1307,8 +2155,9 @@
     },
     {
       "id": 89,
-      "section": "統計與概率",
-      "stage": 12,
+      "gym": "f5-06",
+      "section": "續概率",
+      "stage": 39,
       "question": "某盒子中有六個球，該六個球分別記有數字 7、8、8、9、9 及 9。偉明從該盒子中隨機重複取球，每次只取出一個且不放回該盒子中，直至取出的數字是 9 爲止。求他需要取球恰好三次的概率。",
       "options": {
         "A": "$\\dfrac{1}{2}$",
@@ -1321,8 +2170,9 @@
     },
     {
       "id": 91,
-      "section": "指數與根式",
-      "stage": 1,
+      "gym": "f3-02",
+      "section": "整數指數律",
+      "stage": 10,
       "question": "$(2n^{3})^{-5}=$",
       "options": {
         "A": "$\\dfrac{1}{32n^{2}}$。",
@@ -1335,8 +2185,9 @@
     },
     {
       "id": 92,
-      "section": "公式與因式",
-      "stage": 2,
+      "gym": "f3-01",
+      "section": "續因式分解",
+      "stage": 9,
       "question": "$u^{2}-v^{2}-5u+5v=$",
       "options": {
         "A": "$(u-v)(u+v-5)$。",
@@ -1349,8 +2200,9 @@
     },
     {
       "id": 93,
-      "section": "公式與因式",
-      "stage": 2,
+      "gym": "j-03",
+      "section": "公式與恆等式",
+      "stage": 3,
       "question": "若 $p$ 及 $q$ 均爲常數使得 $px(x-1)+x^{2}=qx(x-2)+4x$，則 $p=$",
       "options": {
         "A": "$1$。",
@@ -1363,8 +2215,9 @@
     },
     {
       "id": 94,
-      "section": "方程與不等式",
-      "stage": 5,
+      "gym": "f4-03",
+      "section": "一元二次方程",
+      "stage": 24,
       "question": "設 $a$ 爲一常數。若二次方程 $x^{2}+ax+a=1$ 有等根，則 $a=$",
       "options": {
         "A": "$-1$。",
@@ -1377,8 +2230,9 @@
     },
     {
       "id": 95,
-      "section": "函數與圖像",
-      "stage": 6,
+      "gym": "f4-05",
+      "section": "二次函數",
+      "stage": 26,
       "question": "圖中所示爲 $y=mx^{2}+x+n$ 的圖像，其中 $m$ 及 $n$ 均爲常數。下列何者正確？",
       "options": {
         "A": "$m<0$ 及 $n<0$",
@@ -1392,8 +2246,9 @@
     },
     {
       "id": 96,
-      "section": "方程與不等式",
-      "stage": 5,
+      "gym": "f3-04",
+      "section": "一元一次不等式",
+      "stage": 12,
       "question": "若 $a>b$ 及 $k<0$，則下列何者必爲正確？\nI. $a^{2}>b^{2}$\nII. $a+k>b+k$\nIII. $\\dfrac{a}{k^{2}}>\\dfrac{b}{k^{2}}$",
       "options": {
         "A": "只有 I",
@@ -1406,8 +2261,9 @@
     },
     {
       "id": 97,
-      "section": "方程與不等式",
-      "stage": 5,
+      "gym": "f5-02",
+      "section": "一元不等式",
+      "stage": 35,
       "question": "$-3x<6<2x$ 的解爲",
       "options": {
         "A": "$x>-2$。",
@@ -1420,8 +2276,9 @@
     },
     {
       "id": 98,
-      "section": "方程與不等式",
-      "stage": 5,
+      "gym": "j-04",
+      "section": "聯立二元一次方程",
+      "stage": 4,
       "question": "2 個碗和 3 個杯的價錢爲 $\\$506$。若 5 個碗的價錢與 4 個杯的價錢相同，則一個碗的價錢爲",
       "options": {
         "A": "$\\$88$。",
@@ -1434,8 +2291,9 @@
     },
     {
       "id": 99,
-      "section": "百分與比率",
-      "stage": 3,
+      "gym": "f3-03",
+      "section": "百分法（二）",
+      "stage": 11,
       "question": "某工廠有 792 名工人。若男工的人數較女工少 $20\\%$，則男工的人數爲",
       "options": {
         "A": "$352$。",
@@ -1448,8 +2306,9 @@
     },
     {
       "id": 100,
-      "section": "平面幾何",
-      "stage": 9,
+      "gym": "j-08",
+      "section": "弧、扇形與柱體",
+      "stage": 8,
       "question": "若扇形的角及半徑分別減少 $x\\%$ 及 $50\\%$ 使其面積減少 $90\\%$，則 $x=$",
       "options": {
         "A": "$20$。",
@@ -1462,8 +2321,9 @@
     },
     {
       "id": 101,
-      "section": "百分與比率",
-      "stage": 3,
+      "gym": "j-01",
+      "section": "近似值與誤差",
+      "stage": 1,
       "question": "一長方形金屬薄片的闊度及長度分別量得 $8\\text{ cm}$ 及 $10\\text{ cm}$ 準確至最接近的 cm。設 $x\\text{ cm}^{2}$ 爲該金屬片的實際面積。求 $x$ 值的範圍。",
       "options": {
         "A": "$71.25\\le x<89.25$",
@@ -1476,8 +2336,9 @@
     },
     {
       "id": 102,
-      "section": "百分與比率",
-      "stage": 3,
+      "gym": "j-02",
+      "section": "比、率與比例",
+      "stage": 2,
       "question": "已知 $\\dfrac{4}{5a}=\\dfrac{5}{7b}=\\dfrac{7}{9c}$，其中 $a$、$b$ 及 $c$ 均爲正數。下列何者正確？",
       "options": {
         "A": "$a<b<c$",
@@ -1490,8 +2351,9 @@
     },
     {
       "id": 103,
+      "gym": "f5-04",
       "section": "變分",
-      "stage": 4,
+      "stage": 37,
       "question": "若 $z$ 隨 $x$ 反變且隨 $y$ 的立方正變，則下列何者必爲常數？",
       "options": {
         "A": "$xy^{3}z$",
@@ -1504,8 +2366,9 @@
     },
     {
       "id": 104,
-      "section": "數列",
-      "stage": 7,
+      "gym": "j-05",
+      "section": "數型與數列",
+      "stage": 5,
       "question": "設 $a_{n}$ 爲某數列的第 $n$ 項。若 $a_{2}=7$、$a_{4}=63$ 及對任意正整數 $n$，$a_{n+2}=a_{n+1}+a_{n}$，則 $a_{5}=$",
       "options": {
         "A": "$56$。",
@@ -1518,8 +2381,9 @@
     },
     {
       "id": 105,
-      "section": "平面幾何",
-      "stage": 9,
+      "gym": "j-06",
+      "section": "角、多邊形與畢氏定理",
+      "stage": 6,
       "question": "圖中，$AB=AE$ 及 $\\angle BAE=\\angle BCD=\\angle CDE=90^{\\circ}$。若 $BC=CD=DE=16\\text{ cm}$，則五邊形 $ABCDE$ 的面積爲",
       "options": {
         "A": "$71\\text{ cm}^{2}$。",
@@ -1533,8 +2397,9 @@
     },
     {
       "id": 106,
-      "section": "平面幾何",
-      "stage": 9,
+      "gym": "f3-08",
+      "section": "四邊形",
+      "stage": 16,
       "question": "圖中，$ABCD$ 爲一正方形。延長 $BC$ 至 $G$ 使得 $\\angle CDG=25^{\\circ}$。$E$ 爲 $AB$ 上的一點使得 $AE=CG$。若 $F$ 爲 $BC$ 上的一點使得 $\\angle CDF=20^{\\circ}$，則 $\\angle DFE=$",
       "options": {
         "A": "$60^{\\circ}$。",
@@ -1548,8 +2413,9 @@
     },
     {
       "id": 107,
-      "section": "平面幾何",
-      "stage": 9,
+      "gym": "j-06",
+      "section": "角、多邊形與畢氏定理",
+      "stage": 6,
       "question": "圖中，$B$ 爲 $AC$ 上的一點使得 $AB:BC=3:2$。已知 $AE\\parallel BD$。若 $\\triangle BCD$ 的面積及 $\\triangle CDE$ 的面積分別爲 $4\\text{ cm}^{2}$ 及 $8\\text{ cm}^{2}$，則梯形 $ABDE$ 的面積爲",
       "options": {
         "A": "$18\\text{ cm}^{2}$。",
@@ -1563,8 +2429,9 @@
     },
     {
       "id": 108,
-      "section": "三角與方位",
-      "stage": 10,
+      "gym": "f3-12",
+      "section": "三角學的應用",
+      "stage": 20,
       "question": "圖中，$\\angle ABD=\\angle ADC=\\angle BCD=90^{\\circ}$。若 $AB=\\ell$，則 $CD=$",
       "options": {
         "A": "$\\ell\\sin\\theta$。",
@@ -1578,8 +2445,9 @@
     },
     {
       "id": 109,
-      "section": "三角與方位",
-      "stage": 10,
+      "gym": "f4-10",
+      "section": "基本三角學",
+      "stage": 31,
       "question": "$(\\cos(90^{\\circ}+\\theta)+1)(\\sin(360^{\\circ}-\\theta)-1)=$",
       "options": {
         "A": "$-\\cos^{2}\\theta$。",
@@ -1592,8 +2460,9 @@
     },
     {
       "id": 110,
-      "section": "平面幾何",
-      "stage": 9,
+      "gym": "f4-11",
+      "section": "圓的基本性質",
+      "stage": 32,
       "question": "圖中，$AC$ 爲圓 $ABCDE$ 的一直徑。若 $\\angle ADE=28^{\\circ}$，則 $\\angle CBE=$",
       "options": {
         "A": "$56^{\\circ}$。",
@@ -1607,8 +2476,9 @@
     },
     {
       "id": 111,
-      "section": "平面幾何",
-      "stage": 9,
+      "gym": "f4-11",
+      "section": "圓的基本性質",
+      "stage": 32,
       "question": "圖中，$O$ 爲圓 $ABCDEF$ 的圓心。$\\triangle PQR$ 與該圓相交於 $A$、$B$、$C$、$D$、$E$ 及 $F$。若 $\\angle QPR=38^{\\circ}$ 及 $AB=CD=EF$，則 $\\angle QOR=$",
       "options": {
         "A": "$109^{\\circ}$。",
@@ -1622,8 +2492,9 @@
     },
     {
       "id": 112,
-      "section": "平面幾何",
-      "stage": 9,
+      "gym": "j-06",
+      "section": "角、多邊形與畢氏定理",
+      "stage": 6,
       "question": "若一正 $n$ 邊形的內角較外角大 $100^{\\circ}$，則下列何者正確？\nI. $n$ 的值爲 10。\nII. 該多邊形每一外角均爲 $40^{\\circ}$。\nIII. 該多邊形的反射對稱軸的數目爲 9。",
       "options": {
         "A": "只有 I 及 II",
@@ -1636,8 +2507,9 @@
     },
     {
       "id": 113,
-      "section": "坐標幾何",
-      "stage": 8,
+      "gym": "j-07",
+      "section": "坐標與變換",
+      "stage": 7,
       "question": "點 $P$ 的直角坐標爲 $(-1,\\sqrt{3})$。若 $P$ 對 $x$ 軸作反射，則它的像的極坐標爲",
       "options": {
         "A": "$(2,210^{\\circ})$。",
@@ -1650,8 +2522,9 @@
     },
     {
       "id": 114,
-      "section": "坐標幾何",
-      "stage": 8,
+      "gym": "f5-07",
+      "section": "軌跡",
+      "stage": 40,
       "question": "直線 $L_{1}$ 及直線 $L_{2}$ 的方程分別爲 $2x+3y=5$ 及 $4x+6y=7$。若 $P$ 爲直角坐標平面上的一動點使得由 $P$ 至 $L_{1}$ 的垂直距離等於由 $P$ 至 $L_{2}$ 的垂直距離，則 $P$ 的軌跡爲一",
       "options": {
         "A": "圓。",
@@ -1664,8 +2537,9 @@
     },
     {
       "id": 115,
-      "section": "坐標幾何",
-      "stage": 8,
+      "gym": "f4-02",
+      "section": "直線的方程",
+      "stage": 23,
       "question": "圖中，該兩直線相交於正 $y$ 軸上的一點。下列何者正確？\nI. $a<0$\nII. $c>0$\nIII. $b=d$",
       "options": {
         "A": "只有 I 及 II",
@@ -1679,8 +2553,9 @@
     },
     {
       "id": 116,
-      "section": "坐標幾何",
-      "stage": 8,
+      "gym": "f5-08",
+      "section": "圓的方程",
+      "stage": 41,
       "question": "若圓 $x^{2}+y^{2}-8x+ky-214=0$ 的一直徑通過點 $(6,-5)$ 且該直徑的斜率爲 $-4$，則 $k=$",
       "options": {
         "A": "$-6$。",
@@ -1693,8 +2568,9 @@
     },
     {
       "id": 117,
-      "section": "統計與概率",
-      "stage": 12,
+      "gym": "f3-05",
+      "section": "概率",
+      "stage": 13,
       "question": "一盒子中有 $m$ 個黃球及 20 個黑球。若從該盒子中隨機抽出一個球，則抽出黃球的概率爲 $\\dfrac{1}{m}$。求 $m$ 的值。",
       "options": {
         "A": "$4$",
@@ -1707,8 +2583,9 @@
     },
     {
       "id": 118,
-      "section": "統計與概率",
-      "stage": 12,
+      "gym": "f3-06",
+      "section": "集中趨勢的度量",
+      "stage": 14,
       "question": "25 名教師和 140 名學生的平均身高爲 $150\\text{ cm}$。若學生的平均身高爲 $145\\text{ cm}$，則教師的平均身高爲",
       "options": {
         "A": "$151\\text{ cm}$。",
@@ -1721,8 +2598,9 @@
     },
     {
       "id": 119,
-      "section": "統計與概率",
-      "stage": 12,
+      "gym": "f6-04",
+      "section": "統計的應用及誤用",
+      "stage": 48,
       "question": "下面的圓形圖顯示偉明於某星期的支出。偉明於該星期在衣物上的支出爲 $\\$240$。求他於該星期在交通上的支出。",
       "options": {
         "A": "$\\$40$",
@@ -1736,8 +2614,9 @@
     },
     {
       "id": 120,
-      "section": "統計與概率",
-      "stage": 12,
+      "gym": "f5-11",
+      "section": "離差的度量",
+      "stage": 44,
       "question": "下面的幹葉圖顯示某巴士內乘客的年齡的分佈。\n幹（十位） | 葉（個位）\n1 | $h$ 4 6\n2 | 3 3 3 4 6 7 7\n3 | 1 2 2 2 6 8\n4 | 0 $k$\n若上述分佈的分佈域至少爲 33，則下列何者必爲正確？\nI. $0\\le h\\le 3$\nII. $3\\le k\\le 9$\nIII. $3\\le k-h\\le 5$",
       "options": {
         "A": "只有 I",
@@ -1750,8 +2629,9 @@
     },
     {
       "id": 121,
-      "section": "公式與因式",
-      "stage": 2,
+      "gym": "f4-09",
+      "section": "有理函數",
+      "stage": 30,
       "question": "$3x^{4}y^{2}z$、$4xy^{5}z$ 及 $6x^{5}y^{3}$ 的 H.C.F. 爲",
       "options": {
         "A": "$xy^{2}$。",
@@ -1764,8 +2644,9 @@
     },
     {
       "id": 122,
-      "section": "指數與根式",
-      "stage": 1,
+      "gym": "f4-07",
+      "section": "指數函數",
+      "stage": 28,
       "question": "圖中所示爲在同一直角坐標系上 $y=b^{x}$ 的圖像及 $y=c^{x}$ 的圖像，其中 $b$ 及 $c$ 均爲正常數。若一水平線 $L$ 分別與 $y$ 軸、$y=b^{x}$ 的圖像及 $y=c^{x}$ 的圖像相交於 $A$、$B$ 及 $C$，則下列何者正確？\nI. $b<c$\nII. $bc>1$\nIII. $\\dfrac{AB}{AC}=\\log_{b}c$",
       "options": {
         "A": "只有 I 及 II",
@@ -1779,8 +2660,9 @@
     },
     {
       "id": 123,
-      "section": "指數與根式",
-      "stage": 1,
+      "gym": "f4-08",
+      "section": "對數函數",
+      "stage": 29,
       "question": "下列何者最大？",
       "options": {
         "A": "$124^{241}$",
@@ -1793,8 +2675,9 @@
     },
     {
       "id": 124,
-      "section": "指數與根式",
-      "stage": 1,
+      "gym": "f3-02",
+      "section": "整數指數律",
+      "stage": 10,
       "question": "$7\\times 2^{10}+2^{8}+5\\times 2^{3}-2^{3}=$",
       "options": {
         "A": "$111010100000_{2}$。",
@@ -1807,8 +2690,9 @@
     },
     {
       "id": 125,
-      "section": "函數與圖像",
-      "stage": 6,
+      "gym": "f4-05",
+      "section": "二次函數",
+      "stage": 26,
       "question": "設 $\\mathrm{f}(x)=3x^{2}-6x+k$，其中 $k$ 爲一常數。若 $y=\\mathrm{f}(x)$ 的圖像的頂點的 $y$ 坐標爲 7，則 $k=$",
       "options": {
         "A": "$1$。",
@@ -1821,8 +2705,9 @@
     },
     {
       "id": 126,
-      "section": "指數與根式",
-      "stage": 1,
+      "gym": "f4-01",
+      "section": "數系",
+      "stage": 22,
       "question": "若 $\\beta$ 爲一實數，則 $\\dfrac{\\beta^{2}+4}{\\beta+2i}=$",
       "options": {
         "A": "$\\beta-2i$。",
@@ -1835,8 +2720,9 @@
     },
     {
       "id": 127,
-      "section": "數列",
-      "stage": 7,
+      "gym": "f6-02",
+      "section": "等比數列",
+      "stage": 46,
       "question": "若 $m>1$，則下列何者爲等比數列？\nI. $2^{m}$，$2^{2m}$，$2^{3m}$，$2^{4m}$\nII. $m$，$2m^{2}$，$3m^{4}$，$4m^{8}$\nIII. $\\log m$，$\\log m^{2}$，$\\log m^{4}$，$\\log m^{8}$",
       "options": {
         "A": "只有 I 及 II",
@@ -1849,8 +2735,9 @@
     },
     {
       "id": 129,
-      "section": "三角與方位",
-      "stage": 10,
+      "gym": "f4-10",
+      "section": "基本三角學",
+      "stage": 31,
       "question": "當 $0^{\\circ}\\le x\\le 360^{\\circ}$ 時，方程 $7\\sin^{2}x=\\sin x$ 有多少個根？",
       "options": {
         "A": "$2$",
@@ -1863,8 +2750,9 @@
     },
     {
       "id": 130,
-      "section": "三角與方位",
-      "stage": 10,
+      "gym": "f5-10",
+      "section": "三角學的應用：三維空間",
+      "stage": 43,
       "question": "圖中，$AB$ 爲立於水平地面 $BCD$ 上的鉛垂柱，其中 $\\angle CBD=90^{\\circ}$。若平面 $ACD$ 與水平地面間之交角爲 $\\theta$，則 $\\tan\\theta=$",
       "options": {
         "A": "$\\dfrac{8}{15}$。",
@@ -1878,8 +2766,9 @@
     },
     {
       "id": 131,
-      "section": "平面幾何",
-      "stage": 9,
+      "gym": "f4-12",
+      "section": "續圓的基本性質",
+      "stage": 33,
       "question": "圖中，$PQS$ 爲一圓。延長 $PQ$ 至 $R$ 使得 $RS$ 爲圓在 $S$ 的切線。$I$ 爲 $\\triangle QRS$ 的內心。若 $\\angle IRQ=12^{\\circ}$ 及 $\\angle PSQ=70^{\\circ}$，則 $\\angle QPS=$",
       "options": {
         "A": "$24^{\\circ}$。",
@@ -1893,8 +2782,9 @@
     },
     {
       "id": 132,
-      "section": "坐標幾何",
-      "stage": 8,
+      "gym": "f5-08",
+      "section": "圓的方程",
+      "stage": 41,
       "question": "若直線 $x-y=k$ 與圓 $x^{2}+y^{2}+2x-4y-1=0$ 相交於 $A$ 及 $B$，則 $AB$ 的中點的 $x$ 坐標爲",
       "options": {
         "A": "$1+k$。",
@@ -1907,8 +2797,9 @@
     },
     {
       "id": 133,
-      "section": "統計與概率",
-      "stage": 12,
+      "gym": "f5-05",
+      "section": "排列與組合",
+      "stage": 38,
       "question": "某班有 13 名男生及 17 名女生。若從該班中選出 2 名男生及 3 名女生爲一隊參與義工服務，則可組成多少不同的隊？",
       "options": {
         "A": "$38\\ 896$",
@@ -1921,8 +2812,9 @@
     },
     {
       "id": 134,
-      "section": "統計與概率",
-      "stage": 12,
+      "gym": "f5-11",
+      "section": "離差的度量",
+      "stage": 44,
       "question": "在某考試，文俊獲得 55 分且他的標準分爲 $-3$，而小麗獲得 95 分且她的標準分爲 2。求考試分數的平均值。",
       "options": {
         "A": "$8$ 分",
@@ -1935,8 +2827,9 @@
     },
     {
       "id": 135,
-      "section": "統計與概率",
-      "stage": 12,
+      "gym": "f5-11",
+      "section": "離差的度量",
+      "stage": 44,
       "question": "若四個數 $a$、$b$、$c$ 及 $d$ 的方差爲 9，則 $14-a$、$14-b$、$14-c$ 及 $14-d$ 這四個數的方差爲",
       "options": {
         "A": "$5$。",
@@ -1949,8 +2842,9 @@
     },
     {
       "id": 136,
-      "section": "公式與因式",
-      "stage": 2,
+      "gym": "f4-09",
+      "section": "有理函數",
+      "stage": 30,
       "question": "$\\dfrac{1}{k+2}+\\dfrac{3}{5k-6}=$",
       "options": {
         "A": "$\\dfrac{-8k}{(k+2)(5k-6)}$。",
@@ -1963,8 +2857,9 @@
     },
     {
       "id": 137,
-      "section": "指數與根式",
-      "stage": 1,
+      "gym": "f3-02",
+      "section": "整數指數律",
+      "stage": 10,
       "question": "$\\dfrac{9^{3n+1}}{(3^{2n+3})(27^{2n+1})}=$",
       "options": {
         "A": "$9^{-n-2}$。",
@@ -1977,8 +2872,9 @@
     },
     {
       "id": 138,
-      "section": "公式與因式",
-      "stage": 2,
+      "gym": "j-03",
+      "section": "公式與恆等式",
+      "stage": 3,
       "question": "$(2\\alpha-\\beta)^{2}+(\\alpha-2\\beta)^{2}=$",
       "options": {
         "A": "$3\\alpha^{2}-4\\alpha\\beta+3\\beta^{2}$。",
@@ -1991,8 +2887,9 @@
     },
     {
       "id": 139,
-      "section": "百分與比率",
-      "stage": 3,
+      "gym": "j-01",
+      "section": "近似值與誤差",
+      "stage": 1,
       "question": "$230.045678=$",
       "options": {
         "A": "$230.0$（準確至四位有效數字）。",
@@ -2005,8 +2902,9 @@
     },
     {
       "id": 140,
-      "section": "公式與因式",
-      "stage": 2,
+      "gym": "j-03",
+      "section": "公式與恆等式",
+      "stage": 3,
       "question": "若 $m$ 及 $n$ 均為常數使得 $(x-5)(x+m)-4(x+n)\\equiv x(x+6)+1$，則 $n=$",
       "options": {
         "A": "$-19$。",
@@ -2019,8 +2917,9 @@
     },
     {
       "id": 141,
-      "section": "方程與不等式",
-      "stage": 5,
+      "gym": "f4-03",
+      "section": "一元二次方程",
+      "stage": 24,
       "question": "解 $(x+2s)(x+t)=sx+st$，其中 $s$ 及 $t$ 均為常數。",
       "options": {
         "A": "$x=-s$",
@@ -2033,8 +2932,9 @@
     },
     {
       "id": 142,
-      "section": "函數與圖像",
-      "stage": 6,
+      "gym": "f4-04",
+      "section": "函數的基本認識",
+      "stage": 25,
       "question": "設 $f(x)=(x+d)(x-2)+9x$，其中 $d$ 為一常數。若 $f(1+d)=0$，則 $d=$",
       "options": {
         "A": "$-2$。",
@@ -2047,8 +2947,9 @@
     },
     {
       "id": 143,
-      "section": "公式與因式",
-      "stage": 2,
+      "gym": "f4-06",
+      "section": "續多項式",
+      "stage": 27,
       "question": "設 $g(x)=hx^{3}+2x^{2}+kx-5$，其中 $h$ 及 $k$ 均為常數。若 $g(x)$ 可被 $x-4$ 整除，求當 $g(x)$ 除以 $x+4$ 時的餘數。",
       "options": {
         "A": "$-27$",
@@ -2061,8 +2962,9 @@
     },
     {
       "id": 144,
-      "section": "方程與不等式",
-      "stage": 5,
+      "gym": "f5-02",
+      "section": "一元不等式",
+      "stage": 35,
       "question": "$x-1>\\dfrac{2x-9}{3}$ 或 $3x+12\\ge 0$ 的解為",
       "options": {
         "A": "$x\\le -4$。",
@@ -2075,8 +2977,9 @@
     },
     {
       "id": 145,
-      "section": "百分與比率",
-      "stage": 3,
+      "gym": "j-02",
+      "section": "比、率與比例",
+      "stage": 2,
       "question": "$S$ 牌米及 $T$ 牌米的成本分別為 $\\$12/\\mathrm{kg}$ 及 $\\$18/\\mathrm{kg}$。若 $s\\,\\mathrm{kg}$ 的 $S$ 牌米與 $t\\,\\mathrm{kg}$ 的 $T$ 牌米混合使得混合後的米的成本為 $\\$16/\\mathrm{kg}$，則 $s:t=$",
       "options": {
         "A": "$1:2$。",
@@ -2089,8 +2992,9 @@
     },
     {
       "id": 146,
-      "section": "百分與比率",
-      "stage": 3,
+      "gym": "f3-03",
+      "section": "百分法（二）",
+      "stage": 11,
       "question": "存款 $\\$P$，年利率 $4\\%$，年期 $5$ 年，複利計算，每季一結。若本利和為 $\\$80\\,000$，求 $P$ 準確至最接近的整數。",
       "options": {
         "A": "$65\\,520$",
@@ -2103,8 +3007,9 @@
     },
     {
       "id": 147,
+      "gym": "f5-04",
       "section": "變分",
-      "stage": 4,
+      "stage": 37,
       "question": "已知 $w$ 隨 $u$ 的平方根正變且隨 $v$ 反變。若 $u$ 增加 $44\\%$ 且 $v$ 減少 $20\\%$，則 $w$ 增加",
       "options": {
         "A": "$40\\%$。",
@@ -2117,8 +3022,9 @@
     },
     {
       "id": 148,
-      "section": "數列",
-      "stage": 7,
+      "gym": "j-05",
+      "section": "數型與數列",
+      "stage": 5,
       "question": "設 $a_{n}$ 為某數列的第 $n$ 項。若 $a_{2}=7$、$a_{5}=35$ 及對任意正整數 $n$，$a_{n+2}=3a_{n+1}-2a_{n}$，則 $a_{8}=$",
       "options": {
         "A": "$67$。",
@@ -2131,8 +3037,9 @@
     },
     {
       "id": 149,
-      "section": "坐標幾何",
-      "stage": 8,
+      "gym": "f4-02",
+      "section": "直線的方程",
+      "stage": 23,
       "question": "圖中，直線 $L_{1}$ 及直線 $L_{2}$ 的方程分別為 $ax+y=b$ 及 $cx+y=d$。已知 $L_{1}$ 與 $L_{2}$ 相交於正 $x$ 軸上的一點。下列何者正確？\nI. $a<c$\nII. $b>d$\nIII. $ad=bc$",
       "options": {
         "A": "只有 I 及 II",
@@ -2146,8 +3053,9 @@
     },
     {
       "id": 150,
-      "section": "函數與圖像",
-      "stage": 6,
+      "gym": "f4-05",
+      "section": "二次函數",
+      "stage": 26,
       "question": "設 $p$ 及 $q$ 均為實常數使得 $pq<0$。下列有關 $y=(px+1)(qx+2)$ 的圖像之敘述，何者正確？\nI. 該圖像開口向下。\nII. 該圖像有兩個 $x$ 截距。\nIII. 該圖像通過原點。",
       "options": {
         "A": "只有 I 及 II",
@@ -2160,8 +3068,9 @@
     },
     {
       "id": 151,
-      "section": "平面幾何",
-      "stage": 9,
+      "gym": "j-08",
+      "section": "弧、扇形與柱體",
+      "stage": 8,
       "question": "某扇形的周界及面積分別為 $k\\,\\mathrm{cm}$ 及 $3k\\,\\mathrm{cm}^{2}$。若該扇形的半徑為 $14\\,\\mathrm{cm}$，則該扇形的弧長為",
       "options": {
         "A": "$19\\,\\mathrm{cm}$。",
@@ -2174,8 +3083,9 @@
     },
     {
       "id": 152,
-      "section": "立體與求積",
-      "stage": 11,
+      "gym": "f3-10",
+      "section": "求積法（三）",
+      "stage": 18,
       "question": "某直立角錐體的底為一長方形。該底的長及闊分別為 $18\\,\\mathrm{cm}$ 及 $16\\,\\mathrm{cm}$。該角錐體的高為 $12\\,\\mathrm{cm}$。將該角錐體以一平行於其底的平面分成一角錐體 $X$ 及一平截頭體 $Y$。若 $X$ 的底的闊為 $12\\,\\mathrm{cm}$，則 $Y$ 的體積為",
       "options": {
         "A": "$486\\,\\mathrm{cm}^{3}$。",
@@ -2188,8 +3098,9 @@
     },
     {
       "id": 153,
-      "section": "平面幾何",
-      "stage": 9,
+      "gym": "f3-08",
+      "section": "四邊形",
+      "stage": 16,
       "question": "圖中，$ABCD$ 為一梯形且 $AB // DC$ 及 $AB:CD=3:5$，設 $E$ 為 $BD$ 上的一點使得 $BE:ED=2:3$。已知 $AB // EF$ 及 $AD // BF$。若 $\\triangle ABD$ 的面積為 $225\\,\\mathrm{cm}^{2}$，則梯形 $CDEF$ 的面積為",
       "options": {
         "A": "$222\\,\\mathrm{cm}^{2}$。",
@@ -2203,8 +3114,9 @@
     },
     {
       "id": 154,
-      "section": "三角與方位",
-      "stage": 10,
+      "gym": "f3-12",
+      "section": "三角學的應用",
+      "stage": 20,
       "question": "已知 $\\triangle PQR$ 為一直角三角形且 $\\angle QPR=90^{\\circ}$。將 $\\triangle PQR$ 的面積記為 $S$。若 $QR=p$、$PR=q$ 及 $\\angle PQR=\\theta$，則下列何者必為正確？",
       "options": {
         "A": "$S=\\dfrac{1}{2}pq$",
@@ -2217,8 +3129,9 @@
     },
     {
       "id": 155,
-      "section": "平面幾何",
-      "stage": 9,
+      "gym": "f3-08",
+      "section": "四邊形",
+      "stage": 16,
       "question": "圖中，$ABCD$ 為一長方形。設 $E$ 為 $BC$ 上的一點。$AB$ 的延線與 $DE$ 的延線相交於點 $F$。若 $AB=3\\,\\mathrm{cm}$、$BE=12\\,\\mathrm{cm}$ 及 $CE=4\\,\\mathrm{cm}$，則 $EF=$",
       "options": {
         "A": "$13\\,\\mathrm{cm}$。",
@@ -2232,8 +3145,9 @@
     },
     {
       "id": 156,
-      "section": "平面幾何",
-      "stage": 9,
+      "gym": "j-06",
+      "section": "角、多邊形與畢氏定理",
+      "stage": 6,
       "question": "已知 $WXYZ$ 為四邊形，其中 $\\angle WXY=\\angle YWZ$ 及 $\\angle WYX=\\angle WZY$。若 $WX=9\\,\\mathrm{cm}$、$WY=40\\,\\mathrm{cm}$ 及 $XY=41\\,\\mathrm{cm}$，求四邊形 $WXYZ$ 的周界。",
       "options": {
         "A": "$100\\,\\mathrm{cm}$",
@@ -2246,8 +3160,9 @@
     },
     {
       "id": 157,
-      "section": "平面幾何",
-      "stage": 9,
+      "gym": "j-06",
+      "section": "角、多邊形與畢氏定理",
+      "stage": 6,
       "question": "根據圖中所示，下列何者必為正確？",
       "options": {
         "A": "$p=r$",
@@ -2261,8 +3176,9 @@
     },
     {
       "id": 158,
-      "section": "平面幾何",
-      "stage": 9,
+      "gym": "j-06",
+      "section": "角、多邊形與畢氏定理",
+      "stage": 6,
       "question": "已知 $ABCDEF$ 為一正 $6$ 邊形。若 $AC$ 與 $BF$ 相交於點 $G$，則下列何者正確？\nI. $BG // CE$\nII. $\\triangle ABG\\sim\\triangle BDC$\nIII. $\\triangle AGF\\cong\\triangle BGC$",
       "options": {
         "A": "只有 I 及 II",
@@ -2275,8 +3191,9 @@
     },
     {
       "id": 159,
-      "section": "坐標幾何",
-      "stage": 8,
+      "gym": "j-07",
+      "section": "坐標與變換",
+      "stage": 7,
       "question": "點 $(3,1)$ 向左平移 $5$ 單位至點 $U$，然後 $U$ 繞原點逆時針方向旋轉 $270^{\\circ}$ 至點 $V$。求 $V$ 的 $y$ 坐標。",
       "options": {
         "A": "$-2$",
@@ -2289,8 +3206,9 @@
     },
     {
       "id": 160,
-      "section": "平面幾何",
-      "stage": 9,
+      "gym": "f4-11",
+      "section": "圓的基本性質",
+      "stage": 32,
       "question": "圖中，$O$ 為圓 $PQRS$ 的圓心。$PR$ 與 $OQ$ 相交於點 $T$。若 $\\angle POT=82^{\\circ}$ 及 $\\angle PTQ=104^{\\circ}$，則 $\\angle QSR=$",
       "options": {
         "A": "$22^{\\circ}$。",
@@ -2304,8 +3222,9 @@
     },
     {
       "id": 161,
-      "section": "坐標幾何",
-      "stage": 8,
+      "gym": "f5-07",
+      "section": "軌跡",
+      "stage": 40,
       "question": "直線 $L_{1}$ 及直線 $L_{2}$ 的方程分別為 $3x+5y=6$ 及 $6x-10y=13$，設 $P$ 為直角坐標平面上的一動點使得由 $P$ 至 $L_{1}$ 的垂直距離等於由 $P$ 至 $L_{2}$ 的垂直距離。$P$ 的軌跡為",
       "options": {
         "A": "一點。",
@@ -2318,8 +3237,9 @@
     },
     {
       "id": 162,
-      "section": "坐標幾何",
-      "stage": 8,
+      "gym": "f5-08",
+      "section": "圓的方程",
+      "stage": 41,
       "question": "圓 $C$ 的圓心的 $x$ 坐標為 $5$。若 $C$ 通過點 $(5,0)$ 及點 $(11,4)$，則 $C$ 的圓周為",
       "options": {
         "A": "$13\\pi$。",
@@ -2332,8 +3252,9 @@
     },
     {
       "id": 163,
-      "section": "統計與概率",
-      "stage": 12,
+      "gym": "f3-05",
+      "section": "概率",
+      "stage": 13,
       "question": "某袋子內有五張分別記有數字 $2$、$2$、$3$、$4$ 及 $6$ 的紙卡。從該袋子中隨機同時抽出兩張紙卡，求抽出數字之和大於 $7$ 的概率。",
       "options": {
         "A": "$\\dfrac{1}{2}$",
@@ -2346,8 +3267,9 @@
     },
     {
       "id": 164,
-      "section": "統計與概率",
-      "stage": 12,
+      "gym": "f5-11",
+      "section": "離差的度量",
+      "stage": 44,
       "question": "下列何者能從任意一框線圖得出？\nI. 平均值\nII. 下四分位數\nIII. 四分位數間距",
       "options": {
         "A": "只有 I",
@@ -2360,8 +3282,9 @@
     },
     {
       "id": 165,
-      "section": "統計與概率",
-      "stage": 12,
+      "gym": "f5-11",
+      "section": "離差的度量",
+      "stage": 44,
       "question": "考慮以下整數：\n$4\\qquad 7\\qquad 7\\qquad 7\\qquad 8\\qquad 11\\qquad 11\\qquad 13\\qquad x\\qquad y$\n設 $u$、$v$ 及 $w$ 分別為以上整數的方差、中位數及眾數。若以上整數的平均值及分佈域均為 $9$，則下列何者必為正確？\nI. $u<7$\nII. $v>7$\nIII. $w=7$",
       "options": {
         "A": "只有 I",
@@ -2374,8 +3297,9 @@
     },
     {
       "id": 166,
-      "section": "指數與根式",
-      "stage": 1,
+      "gym": "f3-02",
+      "section": "整數指數律",
+      "stage": 10,
       "question": "$1010100000001110_{2}=$",
       "options": {
         "A": "$21\\times 2^{11}+14$。",
@@ -2388,8 +3312,9 @@
     },
     {
       "id": 167,
-      "section": "公式與因式",
-      "stage": 2,
+      "gym": "f4-09",
+      "section": "有理函數",
+      "stage": 30,
       "question": "三個數式的 H.C.F. 及 L.C.M. 分別為 $xy^{2}z^{3}$ 及 $x^{2}y^{4}z^{6}$。若第一個數式及第二個數式分別為 $xy^{3}z^{6}$ 及 $xy^{2}z^{4}$，則第三個數式為",
       "options": {
         "A": "$xy^{2}z^{3}$。",
@@ -2402,8 +3327,9 @@
     },
     {
       "id": 168,
-      "section": "數列",
-      "stage": 7,
+      "gym": "f6-02",
+      "section": "等比數列",
+      "stage": 46,
       "question": "某數列的首 $n$ 項之和為 $3^{n}-1$。下列何者正確？\nI. 該數列的第 $2$ 項為 $8$。\nII. 該數列為一等比數列。\nIII. 該數列的所有項均為偶數。",
       "options": {
         "A": "只有 I 及 II",
@@ -2416,8 +3342,9 @@
     },
     {
       "id": 169,
-      "section": "指數與根式",
-      "stage": 1,
+      "gym": "f4-01",
+      "section": "數系",
+      "stage": 22,
       "question": "若 $\\beta$ 及 $\\dfrac{i^{4}+2i^{3}+3i^{2}+4i}{\\beta i-1}$ 均為實數，則 $\\beta=$",
       "options": {
         "A": "$-2$。",
@@ -2430,8 +3357,9 @@
     },
     {
       "id": 170,
-      "section": "指數與根式",
-      "stage": 1,
+      "gym": "f4-08",
+      "section": "對數函數",
+      "stage": 29,
       "question": "下列有關 $y=2-\\log_{3}(x+4)$ 的圖像之敘述，何者正確？\nI. 當 $x$ 增加時，$y$ 增加。\nII. 該圖像的 $x$ 截距為 $5$。\nIII. 該圖像的 $y$ 截距為 $2$。",
       "options": {
         "A": "只有 I",
@@ -2444,8 +3372,9 @@
     },
     {
       "id": 171,
-      "section": "指數與根式",
-      "stage": 1,
+      "gym": "f4-08",
+      "section": "對數函數",
+      "stage": 29,
       "question": "已知 $\\log y$ 為 $x$ 的線性函數。該線性函數的圖像在垂直軸上的截距及在水平軸上的截距分別為 $2$ 及 $1$。若 $y=ab^{x}$，求 $a$。",
       "options": {
         "A": "$0.01$",
@@ -2458,8 +3387,9 @@
     },
     {
       "id": 172,
-      "section": "方程與不等式",
-      "stage": 5,
+      "gym": "f6-03",
+      "section": "二元一次不等式及線性規畫",
+      "stage": 47,
       "question": "考慮以下的不等式組：\n$$\\begin{cases}\ny\\le 7\\\\\n3x-4y\\le 2\\\\\n6x+13y\\ge 25\n\\end{cases}$$\n設 $R$ 為表示以上的不等式組的解之區域。若 $(x,y)$ 為 $R$ 中的一點，則 $5x+4y+28$ 的最小值為",
       "options": {
         "A": "$1$。",
@@ -2472,8 +3402,9 @@
     },
     {
       "id": 173,
-      "section": "平面幾何",
-      "stage": 9,
+      "gym": "f4-12",
+      "section": "續圓的基本性質",
+      "stage": 33,
       "question": "圖中，$ABCD$ 為一圓。$AC$ 與 $BD$ 相交於點 $E$。延長 $BD$ 至點 $T$ 使得 $TC$ 與該圓相切。已知 $AB // TC$。若 $\\angle AED=85^{\\circ}$ 及 $\\angle CTE=23^{\\circ}$，則 $\\angle ADE=$",
       "options": {
         "A": "$39^{\\circ}$。",
@@ -2487,8 +3418,9 @@
     },
     {
       "id": 174,
-      "section": "平面幾何",
-      "stage": 9,
+      "gym": "f5-09",
+      "section": "三角學的應用：二維空間",
+      "stage": 42,
       "question": "圖中所示為四邊形 $STUV$，其中 $ST=8\\,\\mathrm{cm}$ 及 $SV=5\\,\\mathrm{cm}$。若 $\\angle UTV=30^{\\circ}$ 及 $\\angle TSU=\\angle TVU=90^{\\circ}$，求 $\\angle SUV$ 準確至最接近的度。",
       "options": {
         "A": "$22^{\\circ}$",
@@ -2502,8 +3434,9 @@
     },
     {
       "id": 175,
-      "section": "三角與方位",
-      "stage": 10,
+      "gym": "f5-10",
+      "section": "三角學的應用：三維空間",
+      "stage": 43,
       "question": "圖中所示為直立角柱體 $ABCDEF$，其中 $AB:AC:AE=1:1:2$。設 $\\theta$ 為平面 $ABC$ 與平面 $BCE$ 間之交角。若 $\\angle BAC=90^{\\circ}$，求 $\\sin\\theta$。",
       "options": {
         "A": "$\\dfrac{1}{3}$",
@@ -2517,8 +3450,9 @@
     },
     {
       "id": 176,
-      "section": "三角與方位",
-      "stage": 10,
+      "gym": "f5-01",
+      "section": "續方程",
+      "stage": 34,
       "question": "當 $90^{\\circ}\\le\\theta\\le 360^{\\circ}$ 時，方程 $6\\sin^{4}\\theta-5\\sin^{2}\\theta+1=0$ 有多少個根？",
       "options": {
         "A": "$2$",
@@ -2531,8 +3465,9 @@
     },
     {
       "id": 177,
-      "section": "統計與概率",
-      "stage": 12,
+      "gym": "f5-06",
+      "section": "續概率",
+      "stage": 39,
       "question": "某班有 $3$ 名男生及 $7$ 名女生。若從該班中隨機選出 $5$ 名學生組成一委員會，求選出至多 $2$ 名男生的概率。",
       "options": {
         "A": "$\\dfrac{5}{6}$",
@@ -2545,8 +3480,9 @@
     },
     {
       "id": 178,
-      "section": "統計與概率",
-      "stage": 12,
+      "gym": "f5-05",
+      "section": "排列與組合",
+      "stage": 38,
       "question": "某公司有 $5$ 名全職僱員及 $3$ 名兼職僱員。從該公司中選出 $7$ 名僱員排成一隊。若沒有兼職僱員相鄰而排，則可排成多少不同的隊？",
       "options": {
         "A": "$5\\,040$",
@@ -2559,8 +3495,9 @@
     },
     {
       "id": 179,
-      "section": "統計與概率",
-      "stage": 12,
+      "gym": "f5-11",
+      "section": "離差的度量",
+      "stage": 44,
       "question": "下表顯示四名學生在某測驗的得分（以分為單位）及其對應的標準分。\n得分（分） | $\\alpha$ | $40$ | $58$ | $\\beta$\n標準分 | $-1$ | $0$ | $2$ | $3$\n求 $\\beta-\\alpha$。",
       "options": {
         "A": "$31$",
@@ -2573,8 +3510,9 @@
     },
     {
       "id": 180,
-      "section": "統計與概率",
-      "stage": 12,
+      "gym": "f5-11",
+      "section": "離差的度量",
+      "stage": 44,
       "question": "若五個數 $p$、$q$、$r$、$s$ 及 $t$ 的標準差為 $5$，則 $\\dfrac{p+2}{5}$、$\\dfrac{q+2}{5}$、$\\dfrac{r+2}{5}$、$\\dfrac{s+2}{5}$ 及 $\\dfrac{t+2}{5}$ 這五個數的方差為",
       "options": {
         "A": "$1$。",
@@ -2587,8 +3525,9 @@
     },
     {
       "id": 181,
-      "section": "指數與根式",
-      "stage": 1,
+      "gym": "f3-02",
+      "section": "整數指數律",
+      "stage": 10,
       "question": "$\\dfrac{(27x)^{5}}{(3x^{-2})^{4}}=$",
       "options": {
         "A": "$3^{2}x^{3}$。",
@@ -2601,8 +3540,9 @@
     },
     {
       "id": 182,
-      "section": "公式與因式",
-      "stage": 2,
+      "gym": "f3-01",
+      "section": "續因式分解",
+      "stage": 9,
       "question": "$36-(3m+4n)^{2}=$",
       "options": {
         "A": "$(6+3m+4n)(6-3m+4n)$。",
@@ -2615,8 +3555,9 @@
     },
     {
       "id": 183,
-      "section": "公式與因式",
-      "stage": 2,
+      "gym": "j-03",
+      "section": "公式與恆等式",
+      "stage": 3,
       "question": "若 $a$ 及 $b$ 均為常數使得 $(x+8)(x+a)+b=x^{2}+5a(x+3)$，則 $b=$",
       "options": {
         "A": "$-14$。",
@@ -2629,8 +3570,9 @@
     },
     {
       "id": 184,
-      "section": "公式與因式",
-      "stage": 2,
+      "gym": "j-03",
+      "section": "公式與恆等式",
+      "stage": 3,
       "question": "若 $(3c+1)(d-4)=2d(5c-1)$，則 $c=$",
       "options": {
         "A": "$\\dfrac{3d-4}{7d+12}$。",
@@ -2643,8 +3585,9 @@
     },
     {
       "id": 185,
-      "section": "方程與不等式",
-      "stage": 5,
+      "gym": "f4-03",
+      "section": "一元二次方程",
+      "stage": 24,
       "question": "設 $k$ 為一常數。解方程 $x^{2}+4x=k^{2}-2k-3$。",
       "options": {
         "A": "$x=k-3$ 或 $x=-k-1$",
@@ -2657,8 +3600,9 @@
     },
     {
       "id": 186,
-      "section": "百分與比率",
-      "stage": 3,
+      "gym": "j-01",
+      "section": "近似值與誤差",
+      "stage": 1,
       "question": "若 $x=5.67$（準確至二位小數），求 $x$ 值的範圍。",
       "options": {
         "A": "$5.66<x\\le 5.68$",
@@ -2671,8 +3615,9 @@
     },
     {
       "id": 187,
-      "section": "方程與不等式",
-      "stage": 5,
+      "gym": "f5-02",
+      "section": "一元不等式",
+      "stage": 35,
       "question": "$4y+1<5y-3\\le 8y-9$ 的解為",
       "options": {
         "A": "$y>-4$。",
@@ -2685,8 +3630,9 @@
     },
     {
       "id": 188,
-      "section": "函數與圖像",
-      "stage": 6,
+      "gym": "f4-04",
+      "section": "函數的基本認識",
+      "stage": 25,
       "question": "設 $f(x)=x^{2}+7x+k$，其中 $k$ 為一常數。若 $f(4)+f(-4)=38$，求 $k$。",
       "options": {
         "A": "$-6$",
@@ -2699,8 +3645,9 @@
     },
     {
       "id": 189,
-      "section": "公式與因式",
-      "stage": 2,
+      "gym": "f4-06",
+      "section": "續多項式",
+      "stage": 27,
       "question": "設 $p(x)=nx^{3}-3nx+36$，其中 $n$ 為一常數。若 $x+3$ 為 $p(x)$ 的因式，則 $p(3)=$",
       "options": {
         "A": "$-2$。",
@@ -2713,8 +3660,9 @@
     },
     {
       "id": 190,
-      "section": "百分與比率",
-      "stage": 3,
+      "gym": "f3-03",
+      "section": "百分法（二）",
+      "stage": 11,
       "question": "存款 $\\$40\\,000$，年利率 $3\\%$，年期 $5$ 年，複利計算，每半年一結。求本利和準確至最接近的元。",
       "options": {
         "A": "$\\$46\\,000$",
@@ -2727,8 +3675,9 @@
     },
     {
       "id": 191,
-      "section": "百分與比率",
-      "stage": 3,
+      "gym": "j-02",
+      "section": "比、率與比例",
+      "stage": 2,
       "question": "若 $\\alpha$、$\\beta$ 及 $\\gamma$ 均為非零的常數使得 $(\\alpha+2\\beta):(\\beta+2\\gamma):(\\gamma+2\\alpha)=4:9:5$，則 $\\alpha:\\beta=$",
       "options": {
         "A": "$2:5$。",
@@ -2741,8 +3690,9 @@
     },
     {
       "id": 192,
+      "gym": "f5-04",
       "section": "變分",
-      "stage": 4,
+      "stage": 37,
       "question": "已知 $z$ 隨 $x$ 的立方正變且隨 $y$ 的平方反變。當 $x=3$ 及 $y=6$ 時，$z=3$。當 $x=5$ 及 $y=2$ 時，$z=$",
       "options": {
         "A": "$5$。",
@@ -2755,8 +3705,9 @@
     },
     {
       "id": 193,
-      "section": "數列",
-      "stage": 7,
+      "gym": "j-05",
+      "section": "數型與數列",
+      "stage": 5,
       "question": "設 $a_{n}$ 為某數列的第 $n$ 項。若 $a_{2}=3$、$a_{5}=41$ 及對任意正整數 $n$，$a_{n+2}=2a_{n+1}+a_{n}$，則 $a_{6}=$",
       "options": {
         "A": "$99$。",
@@ -2769,8 +3720,9 @@
     },
     {
       "id": 194,
-      "section": "坐標幾何",
-      "stage": 8,
+      "gym": "f4-02",
+      "section": "直線的方程",
+      "stage": 23,
       "question": "圖中，直線 $L$ 的方程為 $px+qy=7$。下列何者正確？\nI. $p>7$\nII. $q>7$\nIII. $q>p$",
       "options": {
         "A": "只有 I",
@@ -2784,8 +3736,9 @@
     },
     {
       "id": 195,
-      "section": "平面幾何",
-      "stage": 9,
+      "gym": "j-08",
+      "section": "弧、扇形與柱體",
+      "stage": 8,
       "question": "扇形 $OMN$ 的周界為 $12\\pi\\,\\mathrm{cm}$，其中 $O$ 為扇形 $OMN$ 的圓心。若扇形 $OMN$ 的半徑為 $3\\pi\\,\\mathrm{cm}$，則下列何者正確？\nI. 扇形 $OMN$ 的面積為 $9\\pi^{2}\\,\\mathrm{cm}^{2}$。\nII. $\\triangle OMN$ 的周界少於 $35\\,\\mathrm{cm}$。\nIII. 扇形 $OMN$ 的角大於 $100^{\\circ}$。",
       "options": {
         "A": "只有 I 及 II",
@@ -2798,8 +3751,9 @@
     },
     {
       "id": 196,
-      "section": "立體與求積",
-      "stage": 11,
+      "gym": "f3-10",
+      "section": "求積法（三）",
+      "stage": 18,
       "question": "一實心直立圓柱體的高及總表面面積分別為 $35\\,\\mathrm{cm}$ 及 $492\\pi\\,\\mathrm{cm}^{2}$。若一實心球體的半徑等於該圓柱體的底半徑，則該球體的體積為",
       "options": {
         "A": "$144\\pi\\,\\mathrm{cm}^{3}$。",
@@ -2812,8 +3766,9 @@
     },
     {
       "id": 197,
-      "section": "平面幾何",
-      "stage": 9,
+      "gym": "f3-08",
+      "section": "四邊形",
+      "stage": 16,
       "question": "圖中，$ABCD$ 為一平行四邊形。設 $E$、$F$ 及 $G$ 分別為 $AB$、$AD$ 及 $CD$ 上的點使得 $BE=3AE$、$2DF=3AF$ 及 $DG=2CG$。已知 $BC$ 的延線與 $EG$ 的延線相交於點 $H$。若 $\\triangle CGH$ 的面積為 $16\\,\\mathrm{cm}^{2}$，則四邊形 $DFEG$ 的面積為",
       "options": {
         "A": "$46\\,\\mathrm{cm}^{2}$。",
@@ -2827,8 +3782,9 @@
     },
     {
       "id": 198,
-      "section": "平面幾何",
-      "stage": 9,
+      "gym": "j-06",
+      "section": "角、多邊形與畢氏定理",
+      "stage": 6,
       "question": "圖中所示為三角形 $WXY$。設 $Z$ 為 $WY$ 上的一點使得 $WY:XY=XY:YZ$。若 $WX=65\\,\\mathrm{cm}$、$WZ=25\\,\\mathrm{cm}$ 及 $XZ=60\\,\\mathrm{cm}$，則 $XY=$",
       "options": {
         "A": "$131\\,\\mathrm{cm}$。",
@@ -2842,8 +3798,9 @@
     },
     {
       "id": 199,
-      "section": "平面幾何",
-      "stage": 9,
+      "gym": "f3-08",
+      "section": "四邊形",
+      "stage": 16,
       "question": "圖中，$ABCD$ 為一正方形。設 $E$ 為一點使得 $CDEF$ 為一菱形，其中 $F$ 為 $AC$ 的延線上的一點。延長 $DF$ 至點 $G$ 使得 $AF\\parallel BG$。下列何者正確？\nI. $DF=FG$\nII. $\\triangle BFG\\sim\\triangle DEF$\nIII. $\\angle ABG+\\angle BFD=180^{\\circ}$",
       "options": {
         "A": "只有 I 及 II",
@@ -2857,8 +3814,9 @@
     },
     {
       "id": 200,
-      "section": "平面幾何",
-      "stage": 9,
+      "gym": "f3-08",
+      "section": "四邊形",
+      "stage": 16,
       "question": "已知 $PQRS$ 為一梯形且 $PQ\\parallel SR$。若 $PS=41\\,\\mathrm{cm}$、$RS=53\\,\\mathrm{cm}$、$\\angle PSR=120^{\\circ}$ 及 $\\angle QRS=150^{\\circ}$，則 $PQ=$",
       "options": {
         "A": "$82\\,\\mathrm{cm}$。",
@@ -2871,8 +3829,9 @@
     },
     {
       "id": 201,
-      "section": "平面幾何",
-      "stage": 9,
+      "gym": "f3-08",
+      "section": "四邊形",
+      "stage": 16,
       "question": "圖中，$ABCD$ 為一長方形。已知 $AE=20\\,\\mathrm{cm}$ 及 $\\angle AED=90^{\\circ}$。若 $\\triangle ADE$ 的面積為 $150\\,\\mathrm{cm}^{2}$，則由 $E$ 至 $CD$ 的垂直距離為",
       "options": {
         "A": "$8\\,\\mathrm{cm}$。",
@@ -2886,8 +3845,9 @@
     },
     {
       "id": 202,
-      "section": "平面幾何",
-      "stage": 9,
+      "gym": "f4-11",
+      "section": "圓的基本性質",
+      "stage": 32,
       "question": "圖中，$RSTUV$ 為一圓。已知 $RT\\parallel VU$ 及 $RT$ 為 $\\angle SRU$ 的角平分線。若 $\\angle RTS=\\angle URV=33^{\\circ}$，則 $\\angle RUT=$",
       "options": {
         "A": "$36^{\\circ}$。",
@@ -2901,8 +3861,9 @@
     },
     {
       "id": 203,
-      "section": "三角與方位",
-      "stage": 10,
+      "gym": "f3-12",
+      "section": "三角學的應用",
+      "stage": 20,
       "question": "圖中所示為四邊形 $ABCD$，若 $\\angle ABC+\\angle ADC=\\angle ACD=\\angle BAC=90^{\\circ}$，則下列何者必為正確？",
       "options": {
         "A": "$\\tan\\angle ACB=\\dfrac{AB}{AD}$",
@@ -2916,8 +3877,9 @@
     },
     {
       "id": 204,
-      "section": "坐標幾何",
-      "stage": 8,
+      "gym": "j-07",
+      "section": "坐標與變換",
+      "stage": 7,
       "question": "點 $X$、點 $Y$ 及點 $Z$ 的極坐標分別為 $(1,20^{\\circ})$、$(2,80^{\\circ})$ 及 $(r,\\theta)$，其中 $20^{\\circ}<\\theta<80^{\\circ}$。若 $\\triangle XYZ$ 為一等邊三角形，求 $r$。",
       "options": {
         "A": "$\\sqrt{3}$",
@@ -2930,8 +3892,9 @@
     },
     {
       "id": 205,
-      "section": "坐標幾何",
-      "stage": 8,
+      "gym": "f5-07",
+      "section": "軌跡",
+      "stage": 40,
       "question": "將原點記為 $O$。點 $A$ 的坐標為 $(a,2a)$，其中 $a>0$。設 $P$ 為直角坐標平面上的一動點使得 $AP=OA$。$P$ 的軌跡為一",
       "options": {
         "A": "點。",
@@ -2944,8 +3907,9 @@
     },
     {
       "id": 206,
-      "section": "坐標幾何",
-      "stage": 8,
+      "gym": "f4-02",
+      "section": "直線的方程",
+      "stage": 23,
       "question": "直線 $L_{1}$ 與直線 $L_{2}$ 互相垂直。$L_{1}$ 及 $L_{2}$ 的方程分別為 $3x+4y-20=0$ 及 $mx+ny-20=0$，其中 $m$ 及 $n$ 均為常數。假定 $L_{1}$ 及 $L_{2}$ 分別與 $x$ 軸相交於點 $A$ 及點 $B$。設 $C$ 為 $L_{1}$ 與 $L_{2}$ 的交點。已知 $C$ 在 $x$ 軸之上方。若 $\\triangle ABC$ 的面積為 $6$，求 $n$。",
       "options": {
         "A": "$-12$",
@@ -2958,8 +3922,9 @@
     },
     {
       "id": 207,
-      "section": "坐標幾何",
-      "stage": 8,
+      "gym": "f5-08",
+      "section": "圓的方程",
+      "stage": 41,
       "question": "圓 $C$ 的圓心的坐標為 $(7,-5)$。若 $C$ 與 $x$ 軸相交於點 $P$ 及點 $Q$ 使得 $PQ=24$，則 $C$ 的方程為",
       "options": {
         "A": "$x^{2}+y^{2}-14x+10y-95=0$。",
@@ -2972,8 +3937,9 @@
     },
     {
       "id": 208,
-      "section": "統計與概率",
-      "stage": 12,
+      "gym": "f3-05",
+      "section": "概率",
+      "stage": 13,
       "question": "一盒子內有六張分別記有數字 $2$、$2$、$2$、$3$、$4$ 及 $5$ 的紙卡。在一遊戲中，從該盒子內隨機抽出一個數字，並將根據下表獲得若干個代幣：\n所抽出的數字 | $2$ | $3$ | $4$ | $5$\n所獲代幣的數目 | $10$ | $15$ | $25$ | $50$\n求在該遊戲中所獲代幣的數目的期望值。",
       "options": {
         "A": "$3$",
@@ -2986,8 +3952,9 @@
     },
     {
       "id": 209,
-      "section": "統計與概率",
-      "stage": 12,
+      "gym": "f5-11",
+      "section": "離差的度量",
+      "stage": 44,
       "question": "下面的棒形圖顯示一些教師在某月內的閱書數目的分佈。求該分佈的四分位數間距。",
       "options": {
         "A": "$1$",
@@ -3001,8 +3968,9 @@
     },
     {
       "id": 210,
-      "section": "統計與概率",
-      "stage": 12,
+      "gym": "f3-06",
+      "section": "集中趨勢的度量",
+      "stage": 14,
       "question": "考慮以下數據：\n$\\alpha$ $\\beta$ $-4$ $-3$ $1$ $1$ $1$ $4$\n將以上數據的眾數及中位數分別記為 $s$ 及 $t$。若以上數據的平均值及分佈域分別為 $0$ 及 $10$，則下列何者正確？\nI. $s=1$\nII. $t=-1$\nIII. $\\alpha+\\beta=0$",
       "options": {
         "A": "只有 I 及 II",
@@ -3015,8 +3983,9 @@
     },
     {
       "id": 211,
-      "section": "指數與根式",
-      "stage": 1,
+      "gym": "f3-02",
+      "section": "整數指數律",
+      "stage": 10,
       "question": "$\\mathrm{3E}000000000000_{16}=$",
       "options": {
         "A": "$2^{16}+2^{15}+2^{14}+2^{13}+2^{12}$。",
@@ -3029,8 +3998,9 @@
     },
     {
       "id": 212,
-      "section": "公式與因式",
-      "stage": 2,
+      "gym": "f4-09",
+      "section": "有理函數",
+      "stage": 30,
       "question": "$p^{2}-4q^{2}$、$p^{3}-8q^{3}$ 及 $(p+2q)(p^{2}-4q^{2})$ 的 L.C.M. 為",
       "options": {
         "A": "$p-2q$。",
@@ -3043,8 +4013,9 @@
     },
     {
       "id": 213,
-      "section": "指數與根式",
-      "stage": 1,
+      "gym": "f4-08",
+      "section": "對數函數",
+      "stage": 29,
       "question": "已知 $\\log_{5} y$ 為 $\\log_{25} x$ 的線性函數。該線性函數的圖像在垂直軸上的截距及在水平軸上的截距分別為 $12$ 及 $2$。若 $y=mx^{n}$，則 $n=$",
       "options": {
         "A": "$-12$。",
@@ -3057,8 +4028,9 @@
     },
     {
       "id": 214,
-      "section": "指數與根式",
-      "stage": 1,
+      "gym": "f4-08",
+      "section": "對數函數",
+      "stage": 29,
       "question": "在同一直角坐標系上，$y=\\log_{a} x$ 的圖像分別與 $y=a^{x}$ 的圖像及 $x$ 軸相交於點 $P$ 及點 $Q$，其中 $a$ 為一正常數。將原點記為 $O$。下列何者正確？\nI. $a<1$\nII. $OQ>a$\nIII. $\\angle POQ=45^{\\circ}$",
       "options": {
         "A": "只有 I 及 II",
@@ -3071,8 +4043,9 @@
     },
     {
       "id": 215,
-      "section": "指數與根式",
-      "stage": 1,
+      "gym": "f4-01",
+      "section": "數系",
+      "stage": 22,
       "question": "$i^{9}+i^{10}+i^{11}+\\cdots+i^{999}=$",
       "options": {
         "A": "$-1$。",
@@ -3085,8 +4058,9 @@
     },
     {
       "id": 216,
-      "section": "方程與不等式",
-      "stage": 5,
+      "gym": "f6-03",
+      "section": "二元一次不等式及線性規畫",
+      "stage": 47,
       "question": "考慮以下的不等式組：\n$$\\begin{cases}\nx\\le 11\\\\\n4x+5y-19\\ge 0\\\\\n7x-6y+11\\le 0\n\\end{cases}$$\n設 $D$ 為表示以上的不等式組的解之區域。若 $(x,y)$ 為 $D$ 中的一點，則 $8x-6y+11$ 的最大值為",
       "options": {
         "A": "$1$。",
@@ -3099,8 +4073,9 @@
     },
     {
       "id": 217,
-      "section": "數列",
-      "stage": 7,
+      "gym": "f6-02",
+      "section": "等比數列",
+      "stage": 46,
       "question": "設 $p$、$q$ 及 $r$ 均為非零的實數。若 $p,q,r$ 為一等差數列，則下列何者必為正確？\nI. $3^{p},3^{q},3^{r}$ 為一等比數列。\nII. $\\dfrac{5}{p},\\dfrac{5}{q},\\dfrac{5}{r}$ 為一等比數列。\nIII. $p-q,q-r,r-p$ 為一等差數列。",
       "options": {
         "A": "只有 I",
@@ -3113,8 +4088,9 @@
     },
     {
       "id": 218,
-      "section": "平面幾何",
-      "stage": 9,
+      "gym": "f4-12",
+      "section": "續圓的基本性質",
+      "stage": 33,
       "question": "圖中，$AC$ 為圓 $ABCD$ 的一直徑。將 $AC$ 與 $BD$ 的交點記為 $E$。已知 $TD$ 為該圓在 $D$ 的切線。若 $\\angle BEC=96^{\\circ}$ 及 $\\angle CDT=41^{\\circ}$，則 $\\angle CDE=$",
       "options": {
         "A": "$47^{\\circ}$。",
@@ -3128,8 +4104,9 @@
     },
     {
       "id": 219,
-      "section": "三角與方位",
-      "stage": 10,
+      "gym": "f4-10",
+      "section": "基本三角學",
+      "stage": 31,
       "question": "當 $90^{\\circ}<\\theta<270^{\\circ}$ 時，方程 $\\tan^{3}\\theta=2\\tan\\theta$ 有多少個根？",
       "options": {
         "A": "$2$",
@@ -3142,8 +4119,9 @@
     },
     {
       "id": 220,
-      "section": "三角與方位",
-      "stage": 10,
+      "gym": "f5-10",
+      "section": "三角學的應用：三維空間",
+      "stage": 43,
       "question": "$PQRS$ 為一正四面體。求 $PQ$ 與 $\\triangle QRS$ 間的交角準確至最接近的度。",
       "options": {
         "A": "$35^{\\circ}$",
@@ -3156,8 +4134,9 @@
     },
     {
       "id": 221,
-      "section": "坐標幾何",
-      "stage": 8,
+      "gym": "f3-07",
+      "section": "續三角形",
+      "stage": 15,
       "question": "將原點記為 $O$。點 $U$ 的坐標為 $(20,0)$。設 $V$ 為正 $y$ 軸上的一點使得 $\\triangle OUV$ 的內心的 $x$ 坐標為 $6$。求 $\\triangle OUV$ 的面積。",
       "options": {
         "A": "$70$",
@@ -3170,8 +4149,9 @@
     },
     {
       "id": 222,
-      "section": "統計與概率",
-      "stage": 12,
+      "gym": "f5-05",
+      "section": "排列與組合",
+      "stage": 38,
       "question": "某委員會由 $2$ 名經理、$4$ 名主任及 $12$ 名文員組成。若從該委員會中選出 $7$ 名委員組成一個有至少 $1$ 名經理的工作小組，則可組成多少個不同的工作小組？",
       "options": {
         "A": "$16\\,016$",
@@ -3184,8 +4164,9 @@
     },
     {
       "id": 223,
-      "section": "統計與概率",
-      "stage": 12,
+      "gym": "f5-06",
+      "section": "續概率",
+      "stage": 39,
       "question": "某袋子內有 $9$ 罐蘋果汁及 $4$ 罐提子汁。若從該袋子中隨機同時取出 $6$ 罐，求取出至多 $3$ 罐提子汁的概率。",
       "options": {
         "A": "$\\dfrac{9}{13}$",
@@ -3198,8 +4179,9 @@
     },
     {
       "id": 224,
-      "section": "統計與概率",
-      "stage": 12,
+      "gym": "f5-11",
+      "section": "離差的度量",
+      "stage": 44,
       "question": "某男生及某女生在數學測驗的標準分分別為 $-2$ 及 $z$。數學測驗的得分的標準差為 $2$ 分。若該男生的測驗得分與該女生的測驗得分之差為 $6$ 分，求 $z$。",
       "options": {
         "A": "$-5$ 或 $1$",
@@ -3212,8 +4194,9 @@
     },
     {
       "id": 225,
-      "section": "統計與概率",
-      "stage": 12,
+      "gym": "f5-11",
+      "section": "離差的度量",
+      "stage": 44,
       "question": "已知 $a$、$b$、$c$ 及 $d$ 為四個相異的實數。設 $m_{1}$、$r_{1}$ 及 $v_{1}$ 分別為 $\\{a,b,c,d\\}$ 這組數的平均值、分佈域及方差，而 $m_{2}$、$r_{2}$ 及 $v_{2}$ 分別為 $\\{2a,2b,2c,2d\\}$ 這組數的平均值、分佈域及方差。將 $\\{a+3,b+3,c+3,d+3\\}$ 這組數的平均值、分佈域及方差分別記為 $m_{3}$、$r_{3}$ 及 $v_{3}$。下列何者正確？\nI. $m_{1}+m_{3}>m_{2}$\nII. $r_{1}+r_{3}=r_{2}$\nIII. $v_{1}+v_{3}<v_{2}$",
       "options": {
         "A": "只有 I 及 II",
@@ -3226,8 +4209,9 @@
     },
     {
       "id": 226,
-      "section": "指數與根式",
-      "stage": 1,
+      "gym": "f3-02",
+      "section": "整數指數律",
+      "stage": 10,
       "question": "$\\dfrac{8^{2n+1}}{4^{3n+1}}=$",
       "options": {
         "A": "$1$ 。",
@@ -3240,8 +4224,9 @@
     },
     {
       "id": 227,
-      "section": "公式與因式",
-      "stage": 2,
+      "gym": "j-03",
+      "section": "公式與恆等式",
+      "stage": 3,
       "question": "若 $\\dfrac{\\alpha}{1-x}=\\dfrac{\\beta}{x}$ ，則 $x=$",
       "options": {
         "A": "$\\dfrac{\\alpha}{\\alpha-\\beta}$ 。",
@@ -3254,8 +4239,9 @@
     },
     {
       "id": 228,
-      "section": "公式與因式",
-      "stage": 2,
+      "gym": "f3-01",
+      "section": "續因式分解",
+      "stage": 9,
       "question": "$h^{2}-6h-4k^{2}-12k=$",
       "options": {
         "A": "$(h-2k)(h-2k+6)$ 。",
@@ -3268,8 +4254,9 @@
     },
     {
       "id": 229,
-      "section": "公式與因式",
-      "stage": 2,
+      "gym": "f4-09",
+      "section": "有理函數",
+      "stage": 30,
       "question": "$\\dfrac{1}{3x+7}-\\dfrac{1}{3x-7}=$",
       "options": {
         "A": "$\\dfrac{14}{49-9x^{2}}$ 。",
@@ -3282,8 +4269,9 @@
     },
     {
       "id": 230,
-      "section": "函數與圖像",
-      "stage": 6,
+      "gym": "f4-05",
+      "section": "二次函數",
+      "stage": 26,
       "question": "下列有關 $y=16-(x-6)^{2}$ 的圖像之敍述，何者正確？",
       "options": {
         "A": "該圖像與 $x$ 軸相交。",
@@ -3296,8 +4284,9 @@
     },
     {
       "id": 231,
-      "section": "坐標幾何",
-      "stage": 8,
+      "gym": "f4-02",
+      "section": "直線的方程",
+      "stage": 23,
       "question": "圖中，直線 $L_{1}$ 及直線 $L_{2}$ 的方程分別為 $3x+ay=b$ 及 $cx+y=d$ 。下列何者正確？\nI. $ac<3$\nII. $ad<b$\nIII. $bc<3d$",
       "options": {
         "A": "只有 II",
@@ -3311,8 +4300,9 @@
     },
     {
       "id": 232,
-      "section": "函數與圖像",
-      "stage": 6,
+      "gym": "f4-04",
+      "section": "函數的基本認識",
+      "stage": 25,
       "question": "若 $f(x)=3x^{2}-2x+1$ ，則 $f(2m-1)=$",
       "options": {
         "A": "$6m^{2}-4m+2$ 。",
@@ -3325,8 +4315,9 @@
     },
     {
       "id": 233,
-      "section": "公式與因式",
-      "stage": 2,
+      "gym": "f4-06",
+      "section": "續多項式",
+      "stage": 27,
       "question": "設 $g(x)=x^{8}+ax^{7}+b$ ，其中 $a$ 及 $b$ 均為常數。若 $g(x)$ 可被 $x-1$ 整除，求當 $g(x)$ 除以 $x+1$ 時的餘數。",
       "options": {
         "A": "$0$",
@@ -3339,8 +4330,9 @@
     },
     {
       "id": 234,
-      "section": "百分與比率",
-      "stage": 3,
+      "gym": "f3-03",
+      "section": "百分法（二）",
+      "stage": 11,
       "question": "存款 $\\$100\\,000$ ，年利率 $2\\%$ ，年期 $3$ 年，複利計算，每月一結。求利息準確至最接近的元。",
       "options": {
         "A": "$\\$6\\,000$",
@@ -3353,8 +4345,9 @@
     },
     {
       "id": 235,
-      "section": "百分與比率",
-      "stage": 3,
+      "gym": "j-02",
+      "section": "比、率與比例",
+      "stage": 2,
       "question": "設 $a$ 、$b$ 及 $c$ 均為非零的數。若 $3a=4b$ 及 $a:c=2:5$ ，則 $\\dfrac{a+3b}{b+3c}=$",
       "options": {
         "A": "$\\dfrac{5}{3}$ 。",
@@ -3367,8 +4360,9 @@
     },
     {
       "id": 236,
+      "gym": "f5-04",
       "section": "變分",
-      "stage": 4,
+      "stage": 37,
       "question": "若 $w$ 隨 $u$ 的平方根正變且隨 $v$ 的平方反變，則下列何者必為常數？",
       "options": {
         "A": "$u^{4}vw^{2}$",
@@ -3381,8 +4375,9 @@
     },
     {
       "id": 237,
-      "section": "數列",
-      "stage": 7,
+      "gym": "j-05",
+      "section": "數型與數列",
+      "stage": 5,
       "question": "設 $a_{n}$ 為某數列的第 $n$ 項。若 $a_{3}=21$ 、$a_{6}=89$ 及對任意正整數 $n$ ，$a_{n+2}=a_{n}+a_{n+1}$ ，則 $a_{1}=$",
       "options": {
         "A": "$8$ 。",
@@ -3395,8 +4390,9 @@
     },
     {
       "id": 238,
-      "section": "方程與不等式",
-      "stage": 5,
+      "gym": "f5-02",
+      "section": "一元不等式",
+      "stage": 35,
       "question": "$\\dfrac{1-2x}{3}\\ge x-3$ 或 $4x+9<1$ 的解為",
       "options": {
         "A": "$x<-2$ 。",
@@ -3409,8 +4405,9 @@
     },
     {
       "id": 239,
-      "section": "百分與比率",
-      "stage": 3,
+      "gym": "j-01",
+      "section": "近似值與誤差",
+      "stage": 1,
       "question": "圖中，$ABCDEFGH$ 為八邊形，其中所有的量度均準確至最接近的 cm 。設 $x$ cm$^{2}$ 為該八邊形的實際面積。求 $x$ 值的範圍。",
       "options": {
         "A": "$13<x<23$",
@@ -3424,8 +4421,9 @@
     },
     {
       "id": 240,
-      "section": "立體與求積",
-      "stage": 11,
+      "gym": "j-08",
+      "section": "弧、扇形與柱體",
+      "stage": 8,
       "question": "圖中，實心直立三角柱體的體積為",
       "options": {
         "A": "$544$ cm$^{3}$ 。",
@@ -3439,8 +4437,9 @@
     },
     {
       "id": 241,
-      "section": "平面幾何",
-      "stage": 9,
+      "gym": "f3-08",
+      "section": "四邊形",
+      "stage": 16,
       "question": "圖中，$ABCD$ 為一平行四邊形。$E$ 為 $BC$ 上的一點使得 $BE:EC=5:3$ 。$AE$ 與 $BD$ 相交於點 $F$ 。若 $\\triangle ABF$ 的面積為 $120$ cm$^{2}$ ，則四邊形 $CDFE$ 的面積為",
       "options": {
         "A": "$237$ cm$^{2}$ 。",
@@ -3454,8 +4453,9 @@
     },
     {
       "id": 242,
-      "section": "平面幾何",
-      "stage": 9,
+      "gym": "f4-11",
+      "section": "圓的基本性質",
+      "stage": 32,
       "question": "圖中，$O$ 為扇形 $OABCD$ 的圓心。$AD$ 與 $OC$ 互相垂直且相交於點 $E$ 。$F$ 為 $AD$ 上的一點使得 $BF$ 垂直於 $AD$ 。若 $AF=9$ cm 、$DF=39$ cm 及 $OE=18$ cm ，則扇形 $OBC$ 的面積為",
       "options": {
         "A": "$48\\pi$ cm$^{2}$ 。",
@@ -3469,8 +4469,9 @@
     },
     {
       "id": 243,
-      "section": "平面幾何",
-      "stage": 9,
+      "gym": "f3-08",
+      "section": "四邊形",
+      "stage": 16,
       "question": "圖中，$ABCD$ 為一菱形。$E$ 及 $F$ 分別為 $AB$ 及 $AD$ 上的點使得 $AE=AF$ 及 $\\angle ECF=42^{\\circ}$ 。若 $\\angle BAD=110^{\\circ}$ ，則 $\\angle BEC=$",
       "options": {
         "A": "$70^{\\circ}$ 。",
@@ -3484,8 +4485,9 @@
     },
     {
       "id": 244,
-      "section": "平面幾何",
-      "stage": 9,
+      "gym": "j-06",
+      "section": "角、多邊形與畢氏定理",
+      "stage": 6,
       "question": "圖中，$ABCDE$ 為一正五邊形。$AD$ 與 $CE$ 相交於點 $F$ 。下列何者正確？\nI. $CD=CF$\nII. $\\triangle ABF\\cong\\triangle CBF$\nIII. $\\angle AFB+\\angle EAF=90^{\\circ}$",
       "options": {
         "A": "只有 I 及 II",
@@ -3499,8 +4501,9 @@
     },
     {
       "id": 245,
-      "section": "平面幾何",
-      "stage": 9,
+      "gym": "f3-08",
+      "section": "四邊形",
+      "stage": 16,
       "question": "圖中，$ABCD$ 為一正方形。$E$ 為 $AB$ 的延線上的一點使得 $BE=4$ cm 。$BC$ 與 $DE$ 相交於點 $F$ 。若 $EF=5$ cm ，則 $DF=$",
       "options": {
         "A": "$12$ cm 。",
@@ -3514,8 +4517,9 @@
     },
     {
       "id": 246,
-      "section": "三角與方位",
-      "stage": 10,
+      "gym": "f3-12",
+      "section": "三角學的應用",
+      "stage": 20,
       "question": "圖中，$ABCD$ 為一梯形且 $\\angle ABC=\\angle BAD=90^{\\circ}$ 。$E$ 及 $F$ 均為 $AB$ 上的點使得 $E$ 與 $F$ 將 $AB$ 分成三等分。下列何者必為正確？\nI. $AF\\sin\\alpha=BE\\sin\\beta$\nII. $CE\\cos\\alpha=DF\\cos\\beta$\nIII. $AD\\tan\\alpha=BC\\tan\\beta$",
       "options": {
         "A": "只有 I 及 II",
@@ -3529,8 +4533,9 @@
     },
     {
       "id": 247,
-      "section": "平面幾何",
-      "stage": 9,
+      "gym": "f4-11",
+      "section": "圓的基本性質",
+      "stage": 32,
       "question": "圖中，$ABCD$ 為一圓。$AD$ 的延線與 $BC$ 的延線相交於點 $E$ 。已知 $BD=DE$ 、$\\angle BAC=66^{\\circ}$ 及 $\\angle ABD=30^{\\circ}$ 。求 $\\angle CED$ 。",
       "options": {
         "A": "$20^{\\circ}$",
@@ -3544,8 +4549,9 @@
     },
     {
       "id": 248,
-      "section": "平面幾何",
-      "stage": 9,
+      "gym": "j-06",
+      "section": "角、多邊形與畢氏定理",
+      "stage": 6,
       "question": "下面的圖形包含八個完全相同的正方形。該圖形的旋轉對稱的折式數目為",
       "options": {
         "A": "$2$ 。",
@@ -3559,8 +4565,9 @@
     },
     {
       "id": 249,
-      "section": "坐標幾何",
-      "stage": 8,
+      "gym": "j-07",
+      "section": "坐標與變換",
+      "stage": 7,
       "question": "點 $C$ 、點 $D$ 及點 $E$ 的極坐標分別為 $(16,127^{\\circ})$ 、$(12,217^{\\circ})$ 及 $(5,307^{\\circ})$ 。求 $\\triangle CDE$ 的周界。",
       "options": {
         "A": "$54$",
@@ -3573,8 +4580,9 @@
     },
     {
       "id": 250,
-      "section": "坐標幾何",
-      "stage": 8,
+      "gym": "f5-07",
+      "section": "軌跡",
+      "stage": 40,
       "question": "直線 $L_{1}$ 及直線 $L_{2}$ 的方程分別為 $3x-y+7=0$ 及 $12x-4y-11=0$ 。設 $P$ 為直角坐標平面上的一動點使得由 $P$ 至 $L_{1}$ 的垂直距離等於由 $P$ 至 $L_{2}$ 的垂直距離。求 $P$ 的軌跡的方程。",
       "options": {
         "A": "$8x-24y-17=0$",
@@ -3587,8 +4595,9 @@
     },
     {
       "id": 251,
-      "section": "坐標幾何",
-      "stage": 8,
+      "gym": "f4-02",
+      "section": "直線的方程",
+      "stage": 23,
       "question": "直線 $L_{1}$ 的方程為 $4x+3y-36=0$ 。直線 $L_{2}$ 垂直於 $L_{1}$ 且與 $L_{1}$ 相交於 $y$ 軸上的一點。求 $L_{1}$ 、$L_{2}$ 與 $x$ 軸圍成的區域的面積。",
       "options": {
         "A": "$96$",
@@ -3601,8 +4610,9 @@
     },
     {
       "id": 252,
-      "section": "坐標幾何",
-      "stage": 8,
+      "gym": "f5-08",
+      "section": "圓的方程",
+      "stage": 41,
       "question": "圓 $C$ 的方程為 $5x^{2}+5y^{2}-30x+10y+6=0$ 。下列何者正確？",
       "options": {
         "A": "原點位於 $C$ 以內。",
@@ -3615,8 +4625,9 @@
     },
     {
       "id": 253,
-      "section": "統計與概率",
-      "stage": 12,
+      "gym": "f3-05",
+      "section": "概率",
+      "stage": 13,
       "question": "從七張分別記有數字 $1$ 、$1$ 、$1$ 、$2$ 、$2$ 、$3$ 及 $4$ 的紙卡中，隨機同時抽出兩個數字。求抽出數字之和為 $5$ 的概率。",
       "options": {
         "A": "$\\dfrac{5}{21}$",
@@ -3629,8 +4640,9 @@
     },
     {
       "id": 254,
-      "section": "統計與概率",
-      "stage": 12,
+      "gym": "f3-06",
+      "section": "集中趨勢的度量",
+      "stage": 14,
       "question": "某 $10$ 本雜誌的頁數的平均值為 $132$ 。若這 $10$ 本雜誌其中 $6$ 本的頁數的平均值為 $108$ ，則餘下 $4$ 本雜誌的頁數的平均值為",
       "options": {
         "A": "$148$ 。",
@@ -3643,8 +4655,9 @@
     },
     {
       "id": 255,
-      "section": "統計與概率",
-      "stage": 12,
+      "gym": "f5-11",
+      "section": "離差的度量",
+      "stage": 44,
       "question": "下面的幹葉圖顯示 $20$ 名學生在一年內閱書數目的分佈。\n幹（十位） | 葉（個位）\n$2$ | $1$ $2$ $2$ $8$\n$3$ | $a$ $a$\n$4$ | $0$ $2$ $4$ $5$ $5$ $7$ $8$\n$5$ | $3$\n$6$ | $b$ $b$ $9$ $9$\n$7$ | $0$ $8$\n若上述分佈的四分位數間距至多為 $25$ ，則下列何者必為正確？\nI. $5\\le a\\le 9$\nII. $0\\le b\\le 4$\nIII. $1\\le a-b\\le 6$",
       "options": {
         "A": "只有 I 及 II",
@@ -3657,8 +4670,9 @@
     },
     {
       "id": 256,
-      "section": "函數與圖像",
-      "stage": 6,
+      "gym": "f5-03",
+      "section": "函數圖像的進一步認識",
+      "stage": 36,
       "question": "設 $f(x)$ 為二次函數。下圖可表示 $y=f(x)$ 的圖像及",
       "options": {
         "A": "$y=-3f(x)$ 的圖像。",
@@ -3672,8 +4686,9 @@
     },
     {
       "id": 257,
-      "section": "指數與根式",
-      "stage": 1,
+      "gym": "f4-08",
+      "section": "對數函數",
+      "stage": 29,
       "question": "圖中所示為在同一直角坐標系上 $y=\\log_{a}x$ 的圖像及 $y=\\log_{b}x$ 的圖像，其中 $a$ 及 $b$ 均為正常數。若一垂直線分別與 $y=\\log_{a}x$ 的圖像、$y=\\log_{b}x$ 的圖像及 $x$ 軸相交於點 $A$ 、點 $B$ 及點 $C$ ，則下列何者正確？\nI. $a>1$\nII. $a>b$\nIII. $\\dfrac{AB}{BC}=\\log_{a}\\dfrac{b}{a}$",
       "options": {
         "A": "只有 I",
@@ -3687,8 +4702,9 @@
     },
     {
       "id": 258,
-      "section": "指數與根式",
-      "stage": 1,
+      "gym": "f4-08",
+      "section": "對數函數",
+      "stage": 29,
       "question": "圖中，直線 $L$ 顯示 $\\log_{4}x$ 與 $\\log_{4}y$ 之間的關係。已知 $L$ 通過點 $(1,2)$ 及點 $(9,6)$ 。若 $y=kx^{a}$ ，則 $k=$",
       "options": {
         "A": "$\\dfrac{1}{2}$ 。",
@@ -3702,8 +4718,9 @@
     },
     {
       "id": 259,
-      "section": "方程與不等式",
-      "stage": 5,
+      "gym": "f6-03",
+      "section": "二元一次不等式及線性規畫",
+      "stage": 47,
       "question": "考慮以下的不等式組：\n$\\begin{cases}\nx-21\\le 0 \\\\\nx-y-35\\le 0 \\\\\nx+5y-91\\le 0 \\\\\n3x+2y\\ge 0\n\\end{cases}$\n設 $D$ 為表示以上的不等式組的解之區域。若 $(x,y)$ 為 $D$ 中的一點，則 $5x+6y+234$ 的最小值為",
       "options": {
         "A": "$45$ 。",
@@ -3716,8 +4733,9 @@
     },
     {
       "id": 260,
-      "section": "數列",
-      "stage": 7,
+      "gym": "f6-01",
+      "section": "等差數列",
+      "stage": 45,
       "question": "若某數列的首 $n$ 項之和為 $6n^{2}-n$ ，則下列何者正確？\nI. $22$ 為該數列的其中一項。\nII. 該數列的第 $1$ 項為 $5$ 。\nIII. 該數列為一等比數列。",
       "options": {
         "A": "只有 I",
@@ -3730,8 +4748,9 @@
     },
     {
       "id": 261,
-      "section": "方程與不等式",
-      "stage": 5,
+      "gym": "f4-03",
+      "section": "一元二次方程",
+      "stage": 24,
       "question": "若 $m\\neq n$ 且 $2m^{2}+5m=2n^{2}+5n=14$ ，則 $(m+2)(n+2)=$",
       "options": {
         "A": "$-8$ 。",
@@ -3744,8 +4763,9 @@
     },
     {
       "id": 262,
-      "section": "指數與根式",
-      "stage": 1,
+      "gym": "f4-01",
+      "section": "數系",
+      "stage": 22,
       "question": "$\\dfrac{2i^{12}+3i^{13}+4i^{14}+5i^{15}+6i^{16}}{1-i}$ 的實部為",
       "options": {
         "A": "$-3$ 。",
@@ -3758,8 +4778,9 @@
     },
     {
       "id": 263,
-      "section": "三角與方位",
-      "stage": 10,
+      "gym": "f5-01",
+      "section": "續方程",
+      "stage": 34,
       "question": "當 $0^{\\circ}\\le x<360^{\\circ}$ 時，方程 $6\\cos^{2}x=\\cos x+5$ 有多少個根？",
       "options": {
         "A": "$2$",
@@ -3772,8 +4793,9 @@
     },
     {
       "id": 264,
-      "section": "平面幾何",
-      "stage": 9,
+      "gym": "f4-12",
+      "section": "續圓的基本性質",
+      "stage": 33,
       "question": "圖中，$TA$ 為圓 $ABCD$ 在點 $A$ 的切線。$CD$ 的延線與 $TA$ 的延線相交於點 $E$ 。已知 $AB=CD$ 、$\\angle BAT=24^{\\circ}$ 及 $\\angle AED=72^{\\circ}$ 。求 $\\angle ABC$ 。",
       "options": {
         "A": "$60^{\\circ}$",
@@ -3787,8 +4809,9 @@
     },
     {
       "id": 265,
-      "section": "坐標幾何",
-      "stage": 8,
+      "gym": "f3-07",
+      "section": "續三角形",
+      "stage": 15,
       "question": "已知 $a$ 為一正常數。直線 $2x+5y=a$ 分別與 $x$ 軸及 $y$ 軸相交於點 $P$ 及點 $Q$ 。設 $R$ 為 $y$ 軸上的一點使得 $\\triangle PQR$ 的垂心的 $x$ 坐標為 $10$ 。求 $R$ 的 $y$ 坐標。",
       "options": {
         "A": "$-25$",
@@ -3801,8 +4824,9 @@
     },
     {
       "id": 266,
-      "section": "三角與方位",
-      "stage": 10,
+      "gym": "f5-10",
+      "section": "三角學的應用：三維空間",
+      "stage": 43,
       "question": "圖中，$ABCDEFGH$ 為一長方體。設 $X$ 為 $DE$ 上的一點使得 $DX=9$ cm 及 $EX=4$ cm 。將 $BX$ 與平面 $ABGF$ 間的交角記為 $\\theta$ 。求 $\\cos\\theta$ 。",
       "options": {
         "A": "$\\dfrac{3}{5}$",
@@ -3816,8 +4840,9 @@
     },
     {
       "id": 267,
-      "section": "統計與概率",
-      "stage": 12,
+      "gym": "f5-05",
+      "section": "排列與組合",
+      "stage": 38,
       "question": "某班有 $14$ 名男生及 $15$ 名女生。若從該班中選出 $3$ 名相同性別的學生組成一隊，則可組成多少不同的隊？",
       "options": {
         "A": "$819$",
@@ -3830,8 +4855,9 @@
     },
     {
       "id": 268,
-      "section": "統計與概率",
-      "stage": 12,
+      "gym": "f5-06",
+      "section": "續概率",
+      "stage": 39,
       "question": "偉明及小麗輪流投擲一枚勻稱骰子，直至其中一人擲得點數「$1$」或「$6$」為止。偉明首先投擲該骰子。求偉明擲得點數「$6$」的概率。",
       "options": {
         "A": "$\\dfrac{1}{2}$",
@@ -3844,8 +4870,9 @@
     },
     {
       "id": 269,
-      "section": "統計與概率",
-      "stage": 12,
+      "gym": "f5-11",
+      "section": "離差的度量",
+      "stage": 44,
       "question": "在某測驗，測驗得分的平均值為 $68$ 分。文俊在該測驗得 $46$ 分且他的標準分為 $-2.2$ 。若素珊在該測驗得 $52$ 分，則她的標準分為",
       "options": {
         "A": "$-2.5$ 。",
@@ -3858,8 +4885,9 @@
     },
     {
       "id": 270,
-      "section": "統計與概率",
-      "stage": 12,
+      "gym": "f5-11",
+      "section": "離差的度量",
+      "stage": 44,
       "question": "某等差數列有 $49$ 項。若該數列首 $7$ 項的方差為 $9$ ，則該數列最後 $7$ 項的方差為",
       "options": {
         "A": "$9$ 。",
@@ -3872,8 +4900,9 @@
     },
     {
       "id": 271,
-      "section": "公式與因式",
-      "stage": 2,
+      "gym": "j-03",
+      "section": "公式與恆等式",
+      "stage": 3,
       "question": "$(x+3y)^{2}-(x-3y)^{2}=$",
       "options": {
         "A": "$2x^{2}$。",
@@ -3886,8 +4915,9 @@
     },
     {
       "id": 272,
-      "section": "指數與根式",
-      "stage": 1,
+      "gym": "f3-02",
+      "section": "整數指數律",
+      "stage": 10,
       "question": "$\\dfrac{(2a)^{3}}{(4a^{-5})^{-1}}=$",
       "options": {
         "A": "$2a^{8}$。",
@@ -3900,8 +4930,9 @@
     },
     {
       "id": 273,
-      "section": "公式與因式",
-      "stage": 2,
+      "gym": "j-03",
+      "section": "公式與恆等式",
+      "stage": 3,
       "question": "若 $k=\\dfrac{5}{2m}+n$，則 $m=$",
       "options": {
         "A": "$\\dfrac{5}{2(k-n)}$。",
@@ -3914,8 +4945,9 @@
     },
     {
       "id": 274,
-      "section": "百分與比率",
-      "stage": 3,
+      "gym": "j-01",
+      "section": "近似值與誤差",
+      "stage": 1,
       "question": "$\\sqrt{333}=$",
       "options": {
         "A": "$18$（準確至最接近的整數）。",
@@ -3928,8 +4960,9 @@
     },
     {
       "id": 275,
-      "section": "方程與不等式",
-      "stage": 5,
+      "gym": "j-04",
+      "section": "聯立二元一次方程",
+      "stage": 4,
       "question": "$2$ 個蘋果和 $3$ 個檸檬的價錢為 $\\$38$。若 $3$ 個蘋果和 $2$ 個檸檬的價錢為 $\\$47$，則 $4$ 個蘋果和 $7$ 個檸檬的價錢為",
       "options": {
         "A": "$\\$78$。",
@@ -3942,8 +4975,9 @@
     },
     {
       "id": 276,
-      "section": "公式與因式",
-      "stage": 2,
+      "gym": "j-03",
+      "section": "公式與恆等式",
+      "stage": 3,
       "question": "若 $a$、$b$ 及 $c$ 均為非零的常數使得 $4x^{2}+2ax+3a=x(4x+b)+2c$，則 $a:b:c=$",
       "options": {
         "A": "$2:4:3$。",
@@ -3956,8 +4990,9 @@
     },
     {
       "id": 277,
-      "section": "方程與不等式",
-      "stage": 5,
+      "gym": "f4-03",
+      "section": "一元二次方程",
+      "stage": 24,
       "question": "設 $m$ 為一常數。解方程 $x^{2}-3x=(m-1)^{2}-3(m-1)$。",
       "options": {
         "A": "$x=m-1$ 或 $x=m-4$",
@@ -3970,8 +5005,9 @@
     },
     {
       "id": 278,
-      "section": "函數與圖像",
-      "stage": 6,
+      "gym": "f4-04",
+      "section": "函數的基本認識",
+      "stage": 25,
       "question": "設 $g(x)=(x+1)(x+a)$，其中 $a$ 為一常數。若 $g(1)=g(2)$，則 $g(a)=$",
       "options": {
         "A": "$-4$。",
@@ -3984,8 +5020,9 @@
     },
     {
       "id": 279,
-      "section": "公式與因式",
-      "stage": 2,
+      "gym": "f4-06",
+      "section": "續多項式",
+      "stage": 27,
       "question": "設 $f(x)=x^{3}+kx^{2}+5x+10$，其中 $k$ 為一常數。若 $f(x)$ 可被 $x+k$ 整除，求當 $f(x)$ 除以 $x+1$ 時的餘數。",
       "options": {
         "A": "$-2$",
@@ -3998,8 +5035,9 @@
     },
     {
       "id": 280,
-      "section": "方程與不等式",
-      "stage": 5,
+      "gym": "f5-02",
+      "section": "一元不等式",
+      "stage": 35,
       "question": "$\\dfrac{1-x}{2}\\ge 4$ 或 $7+5x\\le -3$ 的解為",
       "options": {
         "A": "$x\\le -7$。",
@@ -4012,8 +5050,9 @@
     },
     {
       "id": 281,
-      "section": "百分與比率",
-      "stage": 3,
+      "gym": "f3-03",
+      "section": "百分法（二）",
+      "stage": 11,
       "question": "在某校，$40\\%$ 學生為女生且 $\\beta\\%$ 女生為外地生。已知該校中 $30\\%$ 男生為外地生。在該校，外地生人數與女生人數相等。求 $\\beta$。",
       "options": {
         "A": "$20$",
@@ -4026,8 +5065,9 @@
     },
     {
       "id": 282,
-      "section": "百分與比率",
-      "stage": 3,
+      "gym": "j-02",
+      "section": "比、率與比例",
+      "stage": 2,
       "question": "某汽車以平均速率 $60\\,\\mathrm{km/h}$ 行駛 $18$ 分鐘，該汽車然後以平均速率 $40\\,\\mathrm{km/h}$ 行駛 $27$ 分鐘。該汽車在整段行程的平均速率為",
       "options": {
         "A": "$48\\,\\mathrm{km/h}$。",
@@ -4040,8 +5080,9 @@
     },
     {
       "id": 283,
+      "gym": "f5-04",
       "section": "變分",
-      "stage": 4,
+      "stage": 37,
       "question": "已知 $z$ 隨 $x$ 的平方正變且隨 $y$ 反變。若 $x$ 增加 $20\\%$ 且 $y$ 減少 $20\\%$，則 $z$",
       "options": {
         "A": "增加 $20\\%$。",
@@ -4054,8 +5095,9 @@
     },
     {
       "id": 284,
-      "section": "函數與圖像",
-      "stage": 6,
+      "gym": "f4-05",
+      "section": "二次函數",
+      "stage": 26,
       "question": "下列有關 $y=2(6-x)^{2}-7$ 的圖像之敘述，何者正確？",
       "options": {
         "A": "該圖像開口向上。",
@@ -4068,8 +5110,9 @@
     },
     {
       "id": 285,
-      "section": "平面幾何",
-      "stage": 9,
+      "gym": "j-08",
+      "section": "弧、扇形與柱體",
+      "stage": 8,
       "question": "若某扇形的弧長及面積分別為 $8\\pi\\,\\mathrm{cm}$ 及 $80\\pi\\,\\mathrm{cm}^{2}$，則該扇形的角為",
       "options": {
         "A": "$36^{\\circ}$。",
@@ -4082,8 +5125,9 @@
     },
     {
       "id": 286,
-      "section": "立體與求積",
-      "stage": 11,
+      "gym": "f3-10",
+      "section": "求積法（三）",
+      "stage": 18,
       "question": "一直立圓柱體的高與一直立圓錐體的高之比為 $32:15$，而該圓柱體的體積與該圓錐體的體積之比為 $10:9$。若該圓柱體的底半徑為 $25\\,\\mathrm{cm}$，則該圓錐體的底半徑為",
       "options": {
         "A": "$20\\,\\mathrm{cm}$。",
@@ -4096,8 +5140,9 @@
     },
     {
       "id": 287,
-      "section": "平面幾何",
-      "stage": 9,
+      "gym": "f3-08",
+      "section": "四邊形",
+      "stage": 16,
       "question": "圖中，$ABCD$ 為一正方形。設 $M$ 為 $BC$ 的中點，$E$ 為 $AD$ 上的一點使得 $AE:ED=3:1$。$F$ 為 $BC$ 的延線上的一點使得 $EF\\parallel AM$，$CD$ 與 $EF$ 相交於點 $G$ 而 $AM$ 與 $BG$ 相交於點 $H$。若 $\\triangle BMH$ 的面積為 $4\\,\\mathrm{cm}^{2}$，則梯形 $AEGH$ 的面積為",
       "options": {
         "A": "$12\\,\\mathrm{cm}^{2}$。",
@@ -4111,8 +5156,9 @@
     },
     {
       "id": 288,
-      "section": "平面幾何",
-      "stage": 9,
+      "gym": "j-06",
+      "section": "角、多邊形與畢氏定理",
+      "stage": 6,
       "question": "圖中，$ABC$ 為一直線。已知 $AD=37\\,\\mathrm{cm}$、$BC=5\\,\\mathrm{cm}$、$BD=12\\,\\mathrm{cm}$、$CD=13\\,\\mathrm{cm}$ 及 $CE=9\\,\\mathrm{cm}$。若 $\\angle ACE=90^{\\circ}$，求四邊形 $ADCE$ 的周界。",
       "options": {
         "A": "$76\\,\\mathrm{cm}$",
@@ -4126,8 +5172,9 @@
     },
     {
       "id": 289,
-      "section": "平面幾何",
-      "stage": 9,
+      "gym": "j-06",
+      "section": "角、多邊形與畢氏定理",
+      "stage": 6,
       "question": "根據圖中所示，下列何者必為正確？",
       "options": {
         "A": "$p+q-r=90^{\\circ}$",
@@ -4141,8 +5188,9 @@
     },
     {
       "id": 292,
-      "section": "平面幾何",
-      "stage": 9,
+      "gym": "f4-11",
+      "section": "圓的基本性質",
+      "stage": 32,
       "question": "圖中，$ABCDE$ 為一圓。$AC$ 及 $BE$ 均為該圓的直徑。設 $P$ 為 $AC$ 與 $BD$ 的交點。若 $\\angle ABE=46^{\\circ}$ 及 $\\angle DBE=16^{\\circ}$，則 $\\angle APD=$",
       "options": {
         "A": "$104^{\\circ}$。",
@@ -4156,8 +5204,9 @@
     },
     {
       "id": 293,
-      "section": "三角與方位",
-      "stage": 10,
+      "gym": "f3-12",
+      "section": "三角學的應用",
+      "stage": 20,
       "question": "圖中，$ABC$ 為一直線。$\\dfrac{BC}{AD}=$",
       "options": {
         "A": "$\\dfrac{\\sin\\theta}{\\tan\\phi}$。",
@@ -4171,8 +5220,9 @@
     },
     {
       "id": 294,
-      "section": "坐標幾何",
-      "stage": 8,
+      "gym": "j-07",
+      "section": "坐標與變換",
+      "stage": 7,
       "question": "點 $U$ 的坐標為 $(-3,-8)$。$U$ 繞原點逆時針方向旋轉 $90^{\\circ}$ 至點 $V$，然後 $V$ 對直線 $x=2$ 作反射至點 $W$。求 $W$ 的 $x$ 坐標。",
       "options": {
         "A": "$-4$",
@@ -4185,8 +5235,9 @@
     },
     {
       "id": 295,
-      "section": "坐標幾何",
-      "stage": 8,
+      "gym": "f3-13",
+      "section": "直角坐標系（二）",
+      "stage": 21,
       "question": "點 $A$ 及點 $B$ 的坐標分別為 $(-3,1)$ 及 $(-7,-5)$。若 $P$ 為直線 $x-y+13=0$ 上的一點使得 $AP=PB$，則 $P$ 的 $y$ 坐標為",
       "options": {
         "A": "$-11$。",
@@ -4199,8 +5250,9 @@
     },
     {
       "id": 296,
-      "section": "坐標幾何",
-      "stage": 8,
+      "gym": "f3-13",
+      "section": "直角坐標系（二）",
+      "stage": 21,
       "question": "求常數 $k$ 使得直線 $6x-8y=7k$ 與直線 $kx+12y=5$ 互不相交。",
       "options": {
         "A": "$-16$",
@@ -4213,8 +5265,9 @@
     },
     {
       "id": 298,
-      "section": "統計與概率",
-      "stage": 12,
+      "gym": "f3-05",
+      "section": "概率",
+      "stage": 13,
       "question": "從六張分別記有數字 $1$、$2$、$3$、$4$、$5$ 及 $6$ 的紙卡中，隨機同時抽出兩個數字，求抽出數字之積不小於 $12$ 的概率。",
       "options": {
         "A": "$\\dfrac{1}{3}$",
@@ -4227,8 +5280,9 @@
     },
     {
       "id": 299,
-      "section": "統計與概率",
-      "stage": 12,
+      "gym": "f5-11",
+      "section": "離差的度量",
+      "stage": 44,
       "question": "下面的框線圖顯示一群小童在某遊戲中所獲代幣的數目的分佈。若該分佈的分佈域為其四分位數間距的三倍，求 $m$。",
       "options": {
         "A": "$248$",
@@ -4242,8 +5296,9 @@
     },
     {
       "id": 301,
-      "section": "公式與因式",
-      "stage": 2,
+      "gym": "f4-09",
+      "section": "有理函數",
+      "stage": 30,
       "question": "$u^{2}v^{3}w$、$u^{3}vw^{2}$ 及 $u^{2}v^{3}w^{4}$ 的 H.C.F. 為",
       "options": {
         "A": "$uvw$。",
@@ -4256,8 +5311,9 @@
     },
     {
       "id": 302,
-      "section": "指數與根式",
-      "stage": 1,
+      "gym": "f3-02",
+      "section": "整數指數律",
+      "stage": 10,
       "question": "$\\mathrm{AF000000000BC}_{16}=$",
       "options": {
         "A": "$175\\times 16^{11}+188$。",
@@ -4270,8 +5326,9 @@
     },
     {
       "id": 303,
-      "section": "指數與根式",
-      "stage": 1,
+      "gym": "f5-01",
+      "section": "續方程",
+      "stage": 34,
       "question": "若 $x=\\log_{2} y-2$ 及 $(\\log_{2} y)^{2}=5\\log_{2} y+x-7$，則 $y=$",
       "options": {
         "A": "$1$。",
@@ -4284,8 +5341,9 @@
     },
     {
       "id": 304,
-      "section": "函數與圖像",
-      "stage": 6,
+      "gym": "f4-02",
+      "section": "直線的方程",
+      "stage": 23,
       "question": "圖中的圖像顯示 $y^{3}$ 與 $\\sqrt{x}$ 之間的線性關係。若 $x=36$，則 $y=$",
       "options": {
         "A": "$-64$。",
@@ -4299,8 +5357,9 @@
     },
     {
       "id": 305,
-      "section": "指數與根式",
-      "stage": 1,
+      "gym": "f4-01",
+      "section": "數系",
+      "stage": 22,
       "question": "設 $z=(a-5)i+\\dfrac{(a+2)i}{2+i}$。若 $a$ 及 $z$ 均為實數，則 $a-z=$",
       "options": {
         "A": "$2$。",
@@ -4313,8 +5372,9 @@
     },
     {
       "id": 307,
-      "section": "方程與不等式",
-      "stage": 5,
+      "gym": "f6-03",
+      "section": "二元一次不等式及線性規畫",
+      "stage": 47,
       "question": "考慮以下的不等式組：\n$$\\begin{cases}\nx-2y\\le 1\\\\\nx+4y\\le 13\\\\\n2x-y\\ge -1\n\\end{cases}$$\n設 $R$ 為表示以上的不等式組的解之區域。求常數 $c$ 使得 $5x-2y+c$ 的最小值為 $22$，其中 $(x,y)$ 為 $R$ 中的一點。",
       "options": {
         "A": "$1$",
@@ -4327,8 +5387,9 @@
     },
     {
       "id": 308,
-      "section": "平面幾何",
-      "stage": 9,
+      "gym": "f4-12",
+      "section": "續圓的基本性質",
+      "stage": 33,
       "question": "圖中，$TA$ 為圓 $ABCDE$ 在點 $A$ 的切線。$BC$ 的延線與 $ED$ 的延線相交於點 $P$。若 $\\angle ACB=43^{\\circ}$、$\\angle DAT=55^{\\circ}$ 及 $\\angle CPD=29^{\\circ}$，則 $\\angle CBE=$",
       "options": {
         "A": "$64^{\\circ}$。",
@@ -4342,8 +5403,9 @@
     },
     {
       "id": 309,
-      "section": "三角與方位",
-      "stage": 10,
+      "gym": "f5-01",
+      "section": "續方程",
+      "stage": 34,
       "question": "當 $0^{\\circ}<\\theta\\le 360^{\\circ}$ 時，方程 $4\\cos^{2}\\theta-3\\cos\\theta-1=0$ 有多少個根？",
       "options": {
         "A": "$3$",
@@ -4356,8 +5418,9 @@
     },
     {
       "id": 310,
-      "section": "三角與方位",
-      "stage": 10,
+      "gym": "f5-10",
+      "section": "三角學的應用：三維空間",
+      "stage": 43,
       "question": "圖中，四面體 $PQRS$ 的底 $PQR$ 在水平地面上。已知 $Q$ 鉛直於 $S$ 之下。若 $\\angle PQR=90^{\\circ}$、$\\angle QPS=30^{\\circ}$ 及 $\\angle QRS=45^{\\circ}$，則 $\\cos\\angle PRS=$",
       "options": {
         "A": "$\\dfrac{1}{2}$。",
@@ -4371,8 +5434,9 @@
     },
     {
       "id": 312,
-      "section": "統計與概率",
-      "stage": 12,
+      "gym": "f5-05",
+      "section": "排列與組合",
+      "stage": 38,
       "question": "$2$ 名經理與 $7$ 名主任排成一隊。若沒有經理相鄰而排，則可排成多少不同的隊？",
       "options": {
         "A": "$80\\,640$",
@@ -4385,8 +5449,9 @@
     },
     {
       "id": 313,
-      "section": "統計與概率",
-      "stage": 12,
+      "gym": "f5-06",
+      "section": "續概率",
+      "stage": 39,
       "question": "某測驗共設三題。某學生答對第一題、答對第二題及答對第三題的概率分別為 $0.6$、$0.7$ 及 $0.8$。求該學生在這測驗中答對至少 $1$ 題的概率。",
       "options": {
         "A": "$0.024$",
@@ -4399,8 +5464,9 @@
     },
     {
       "id": 315,
-      "section": "統計與概率",
-      "stage": 12,
+      "gym": "f5-11",
+      "section": "離差的度量",
+      "stage": 44,
       "question": "若七個數 $x_{1}$、$x_{2}$、$x_{3}$、$x_{4}$、$x_{5}$、$x_{6}$ 及 $x_{7}$ 的方差為 $16$，則 $9x_{1}-5$、$9x_{2}-5$、$9x_{3}-5$、$9x_{4}-5$、$9x_{5}-5$、$9x_{6}-5$ 及 $9x_{7}-5$ 這七個數的標準差為",
       "options": {
         "A": "$31$。",
@@ -4413,8 +5479,9 @@
     },
     {
       "id": 316,
-      "section": "公式與因式",
-      "stage": 2,
+      "gym": "j-03",
+      "section": "公式與恆等式",
+      "stage": 3,
       "question": "若 $\\dfrac{a+5b}{7a+2b}=\\dfrac{1}{b+3}$，則 $a=$",
       "options": {
         "A": "$\\dfrac{4-b}{5b^{2}+13b}$。",
@@ -4427,8 +5494,9 @@
     },
     {
       "id": 317,
-      "section": "公式與因式",
-      "stage": 2,
+      "gym": "f4-09",
+      "section": "有理函數",
+      "stage": 30,
       "question": "$\\dfrac{2}{5-4x}-\\dfrac{1}{5+4x}=$",
       "options": {
         "A": "$\\dfrac{5+4x}{25-16x^{2}}$。",
@@ -4441,8 +5509,9 @@
     },
     {
       "id": 318,
-      "section": "指數與根式",
-      "stage": 1,
+      "gym": "f3-02",
+      "section": "整數指數律",
+      "stage": 10,
       "question": "$4^{n+2}3^{2n+4}=$",
       "options": {
         "A": "$6^{2n+4}$。",
@@ -4455,8 +5524,9 @@
     },
     {
       "id": 319,
-      "section": "公式與因式",
-      "stage": 2,
+      "gym": "f3-01",
+      "section": "續因式分解",
+      "stage": 9,
       "question": "$2x^{2}+xy-y^{2}+4x+4y=$",
       "options": {
         "A": "$(x+y)(2x+y-4)$。",
@@ -4469,8 +5539,9 @@
     },
     {
       "id": 320,
-      "section": "公式與因式",
-      "stage": 2,
+      "gym": "j-03",
+      "section": "公式與恆等式",
+      "stage": 3,
       "question": "若 $c$ 及 $d$ 均為常數使得 $(x+2)(x+c)+12\\equiv x(x+d)+6c(x+1)$，則 $d=$",
       "options": {
         "A": "$-13$。",
@@ -4483,8 +5554,9 @@
     },
     {
       "id": 321,
-      "section": "方程與不等式",
-      "stage": 5,
+      "gym": "f5-02",
+      "section": "一元不等式",
+      "stage": 35,
       "question": "$x-3<-5$ 或 $\\dfrac{6-x}{4}<2$ 的解為",
       "options": {
         "A": "$x<-2$。",
@@ -4497,8 +5569,9 @@
     },
     {
       "id": 322,
-      "section": "百分與比率",
-      "stage": 3,
+      "gym": "j-01",
+      "section": "近似值與誤差",
+      "stage": 1,
       "question": "若 $y=73.8$（準確至三位有效數字），求 $y$ 值的範圍。",
       "options": {
         "A": "$73.7\\le y<73.9$",
@@ -4511,8 +5584,9 @@
     },
     {
       "id": 323,
-      "section": "函數與圖像",
-      "stage": 6,
+      "gym": "f4-04",
+      "section": "函數的基本認識",
+      "stage": 25,
       "question": "設 $g(x)=13-5x^{2}$。若 $\\alpha$ 為一常數，求 $g(1-3\\alpha)$。",
       "options": {
         "A": "$8-45\\alpha^{2}$",
@@ -4525,8 +5599,9 @@
     },
     {
       "id": 324,
-      "section": "公式與因式",
-      "stage": 2,
+      "gym": "f4-06",
+      "section": "續多項式",
+      "stage": 27,
       "question": "設 $h(x)=ax^{6}+16x^{3}+b$，其中 $a$ 及 $b$ 均為常數。若 $h(x)$ 可被 $2x-3$ 整除，求當 $h(x)$ 除以 $2x+3$ 時的餘數。",
       "options": {
         "A": "$-108$",
@@ -4539,8 +5614,9 @@
     },
     {
       "id": 325,
-      "section": "函數與圖像",
-      "stage": 6,
+      "gym": "f4-05",
+      "section": "二次函數",
+      "stage": 26,
       "question": "下列有關 $y=5+(x-3)^{2}$ 的圖像之敍述，何者正確？",
       "options": {
         "A": "該圖像開口向下。",
@@ -4553,8 +5629,9 @@
     },
     {
       "id": 326,
-      "section": "百分與比率",
-      "stage": 3,
+      "gym": "f3-03",
+      "section": "百分法（二）",
+      "stage": 11,
       "question": "某外套的標價較其成本高 $60\\%$。該外套以其標價七五折售出並獲利 $\\$104$。求該外套的成本。",
       "options": {
         "A": "$\\$416$",
@@ -4567,8 +5644,9 @@
     },
     {
       "id": 327,
-      "section": "百分與比率",
-      "stage": 3,
+      "gym": "j-02",
+      "section": "比、率與比例",
+      "stage": 2,
       "question": "某地圖的比例尺為 $1:50\\,000$。若一機場的實際面積為 $10\\,\\mathrm{km}^{2}$，則這機場在該地圖上的面積為",
       "options": {
         "A": "$2\\,\\mathrm{cm}^{2}$。",
@@ -4581,8 +5659,9 @@
     },
     {
       "id": 328,
+      "gym": "f5-04",
       "section": "變分",
-      "stage": 4,
+      "stage": 37,
       "question": "已知 $z$ 隨 $x$ 的平方及 $y$ 的立方根正變。當 $x=12$ 及 $y=64$ 時，$z=36$。當 $x=16$ 及 $y=729$ 時，$z=$",
       "options": {
         "A": "$108$。",
@@ -4595,8 +5674,9 @@
     },
     {
       "id": 329,
-      "section": "數列",
-      "stage": 7,
+      "gym": "j-05",
+      "section": "數型與數列",
+      "stage": 5,
       "question": "設 $a_{n}$ 為某數列的第 $n$ 項。若 $a_{6}=23$、$a_{8}=60$ 及對任意正整數 $n$，$a_{n+2}=a_{n+1}+a_{n}$，則 $a_{3}=$",
       "options": {
         "A": "$4$。",
@@ -4609,8 +5689,9 @@
     },
     {
       "id": 330,
-      "section": "立體與求積",
-      "stage": 11,
+      "gym": "j-08",
+      "section": "弧、扇形與柱體",
+      "stage": 8,
       "question": "某實心正方體的邊長為 $60\\,\\mathrm{cm}$。一實心直立圓柱體的體積等於該正方體的體積，而該圓柱體的曲面面積等於該正方體的總表面面積。求該圓柱體的底半徑。",
       "options": {
         "A": "$20\\,\\mathrm{cm}$",
@@ -4623,8 +5704,9 @@
     },
     {
       "id": 331,
-      "section": "平面幾何",
-      "stage": 9,
+      "gym": "f4-11",
+      "section": "圓的基本性質",
+      "stage": 32,
       "question": "圖中，$AC$ 為圓 $ABCD$ 的一直徑而 $BD$ 及 $EF$ 均為圓 $BEDF$ 的直徑。已知 $C$ 及 $E$ 均在 $AF$ 上。設 $G$ 為 $AF$ 與 $BD$ 的交點。若 $AG=30\\,\\mathrm{cm}$ 及 $CG=10\\,\\mathrm{cm}$，求陰影區域的面積準確至最接近的 $\\mathrm{cm}^{2}$。",
       "options": {
         "A": "$209\\,\\mathrm{cm}^{2}$",
@@ -4638,8 +5720,9 @@
     },
     {
       "id": 332,
-      "section": "平面幾何",
-      "stage": 9,
+      "gym": "f3-08",
+      "section": "四邊形",
+      "stage": 16,
       "question": "圖中，$PQRS$ 為一平行四邊形。設 $X$ 為 $PQ$ 上的一點。將 $PR$ 與 $SX$ 的交點記為 $Y$。若 $\\triangle PXY$ 的面積及四邊形 $QRYX$ 的面積分別為 $32\\,\\mathrm{cm}^{2}$ 及 $58\\,\\mathrm{cm}^{2}$，則 $\\triangle RSY$ 的面積為",
       "options": {
         "A": "$40\\,\\mathrm{cm}^{2}$。",
@@ -4653,8 +5736,9 @@
     },
     {
       "id": 335,
-      "section": "平面幾何",
-      "stage": 9,
+      "gym": "j-06",
+      "section": "角、多邊形與畢氏定理",
+      "stage": 6,
       "question": "圖中所示為正方形 $ABCD$、正五邊形 $ADEFG$ 及正六邊形 $AGHIJK$。求 $\\angle ABK$。",
       "options": {
         "A": "$69^{\\circ}$",
@@ -4668,8 +5752,9 @@
     },
     {
       "id": 336,
-      "section": "平面幾何",
-      "stage": 9,
+      "gym": "f3-08",
+      "section": "四邊形",
+      "stage": 16,
       "question": "圖中，$PQRS$ 為一長方形。設 $T$ 為 $QR$ 上的一點使得 $\\angle PTS=90^{\\circ}$。$PQ$ 的延線與 $ST$ 的延線相交於點 $U$。延長 $PT$ 至點 $V$ 使得 $RT=RV$。下列何者必為正確？",
       "options": {
         "A": "$RV\\parallel ST$",
@@ -4683,8 +5768,9 @@
     },
     {
       "id": 337,
-      "section": "平面幾何",
-      "stage": 9,
+      "gym": "f4-11",
+      "section": "圓的基本性質",
+      "stage": 32,
       "question": "圖中所示為圓內接四邊形 $RSTU$，其中 $ST=TU$。$RS$ 的延線與 $UT$ 的延線相交於點 $V$ 而 $RU$ 的延線與 $ST$ 的延線相交於點 $W$。若 $\\angle RWS=32^{\\circ}$ 及 $\\angle RVU=48^{\\circ}$，則 $\\angle RSU=$",
       "options": {
         "A": "$65^{\\circ}$。",
@@ -4698,8 +5784,9 @@
     },
     {
       "id": 338,
-      "section": "三角與方位",
-      "stage": 10,
+      "gym": "f3-12",
+      "section": "三角學的應用",
+      "stage": 20,
       "question": "圖中，$ABCD$ 為一梯形且 $AD\\parallel BC$。設 $E$ 為 $AD$ 的中點。已知 $\\angle ABE=\\angle BCE=90^{\\circ}$。求 $\\dfrac{CE}{DE}$。",
       "options": {
         "A": "$\\dfrac{1}{2}$",
@@ -4713,8 +5800,9 @@
     },
     {
       "id": 339,
-      "section": "坐標幾何",
-      "stage": 8,
+      "gym": "j-07",
+      "section": "坐標與變換",
+      "stage": 7,
       "question": "點 $P$ 的直角坐標為 $(\\sqrt{2},-\\sqrt{2})$。若 $P$ 繞原點逆時針方向旋轉 $90^{\\circ}$，則它的像的極坐標為",
       "options": {
         "A": "$(\\sqrt{2},45^{\\circ})$。",
@@ -4727,8 +5815,9 @@
     },
     {
       "id": 340,
-      "section": "坐標幾何",
-      "stage": 8,
+      "gym": "f3-13",
+      "section": "直角坐標系（二）",
+      "stage": 21,
       "question": "求常數 $a$ 使得直線 $2x+(a+3)y-5=0$ 與直線 $ax-4y+1=0$ 互相垂直。",
       "options": {
         "A": "$-6$",
@@ -4741,8 +5830,9 @@
     },
     {
       "id": 343,
-      "section": "統計與概率",
-      "stage": 12,
+      "gym": "f3-05",
+      "section": "概率",
+      "stage": 13,
       "question": "一盒子內有五張分別記有數字 $1$、$2$、$3$、$4$ 及 $5$ 的紙卡，而另一盒子內有四張分別記有數字 $6$、$7$、$8$ 及 $9$ 的紙卡。若從每一盒子中各隨機抽出一個數字，求抽出的兩個數字之積可被 $4$ 整除的概率。",
       "options": {
         "A": "$\\dfrac{1}{5}$",
@@ -4755,8 +5845,9 @@
     },
     {
       "id": 344,
-      "section": "統計與概率",
-      "stage": 12,
+      "gym": "f5-11",
+      "section": "離差的度量",
+      "stage": 44,
       "question": "下面的框線圖顯示在某年一些工程師的培訓時數的分佈。求該分佈的上四分位數。",
       "options": {
         "A": "$20$",
@@ -4770,8 +5861,9 @@
     },
     {
       "id": 345,
-      "section": "統計與概率",
-      "stage": 12,
+      "gym": "f3-06",
+      "section": "集中趨勢的度量",
+      "stage": 14,
       "question": "某公司有 $14$ 名全職僱員及 $56$ 名兼職僱員。該些全職僱員的平均薪金為 $\\$31\\,530$，而該些兼職僱員的平均薪金為 $\\$21\\,525$。求該公司這些僱員的平均薪金。",
       "options": {
         "A": "$\\$23\\,526$",
@@ -4784,8 +5876,9 @@
     },
     {
       "id": 346,
-      "section": "指數與根式",
-      "stage": 1,
+      "gym": "f3-02",
+      "section": "整數指數律",
+      "stage": 10,
       "question": "$1011001011001011_{2}=$",
       "options": {
         "A": "$11\\times 2^{11}+11\\times 2^{5}+11$。",
@@ -4798,8 +5891,9 @@
     },
     {
       "id": 347,
-      "section": "公式與因式",
-      "stage": 2,
+      "gym": "f4-09",
+      "section": "有理函數",
+      "stage": 30,
       "question": "$a^{4}b^{2}c$、$a^{3}b^{8}c$ 及 $a^{2}b^{5}c^{2}$ 的 L.C.M. 為",
       "options": {
         "A": "$a^{2}b^{2}c$。",
@@ -4812,8 +5906,9 @@
     },
     {
       "id": 348,
-      "section": "指數與根式",
-      "stage": 1,
+      "gym": "f4-08",
+      "section": "對數函數",
+      "stage": 29,
       "question": "已知 $\\log_{8}y$ 為 $\\log_{4}x$ 的線性函數。該線性函數的圖像在垂直軸上的截距及在水平軸上的截距分別為 $5$ 及 $3$。下列何者必為正確？",
       "options": {
         "A": "$x^{5}y^{2}=8^{10}$",
@@ -4826,8 +5921,9 @@
     },
     {
       "id": 349,
-      "section": "指數與根式",
-      "stage": 1,
+      "gym": "f4-01",
+      "section": "數系",
+      "stage": 22,
       "question": "若 $k$ 為一實數，則 $\\dfrac{i}{k-i}+\\dfrac{2}{k+i}$ 的實部為",
       "options": {
         "A": "$\\dfrac{2k+1}{k^{2}-1}$。",
@@ -4840,8 +5936,9 @@
     },
     {
       "id": 351,
-      "section": "數列",
-      "stage": 7,
+      "gym": "f6-01",
+      "section": "等差數列",
+      "stage": 45,
       "question": "設 $T(n)$ 為一等差數列的第 $n$ 項。若 $T(11)=83$ 及 $T(25)+T(30)=463$，求 $k$ 的最小值使得 $T(1)+T(2)+T(3)+\\cdots+T(k)>4\\times 10^{5}$。",
       "options": {
         "A": "$299$",
@@ -4854,8 +5951,9 @@
     },
     {
       "id": 352,
-      "section": "方程與不等式",
-      "stage": 5,
+      "gym": "f6-03",
+      "section": "二元一次不等式及線性規畫",
+      "stage": 47,
       "question": "考慮以下的不等式組：\n$$\\begin{cases}\nx+3\\ge 0\\\\\n2x+3y-12\\le 0\\\\\n5x-3y+12\\le 0\n\\end{cases}$$\n設 $D$ 為表示以上的不等式組的解之區域。求 $\\beta$ 值的範圍使得 $\\beta x+6y$ 的最大值為 $24$，其中 $(x,y)$ 為 $D$ 中的一點。",
       "options": {
         "A": "$\\beta\\le -10$",
@@ -4868,8 +5966,9 @@
     },
     {
       "id": 353,
-      "section": "平面幾何",
-      "stage": 9,
+      "gym": "f4-12",
+      "section": "續圓的基本性質",
+      "stage": 33,
       "question": "圖中，$P$、$Q$ 及 $R$ 均為圓上的點。$ST$、$TU$ 及 $SU$ 分別為該圓在 $P$、$Q$ 及 $R$ 的切線。$RQ$ 的延線與 $ST$ 的延線相交於點 $V$。若 $\\angle PSR=34^{\\circ}$ 及 $\\angle QPT=46^{\\circ}$，則 $\\angle PVQ=$",
       "options": {
         "A": "$17^{\\circ}$。",
@@ -4883,8 +5982,9 @@
     },
     {
       "id": 354,
-      "section": "坐標幾何",
-      "stage": 8,
+      "gym": "f5-08",
+      "section": "圓的方程",
+      "stage": 41,
       "question": "直線 $hx+ky=6$ 與圓 $x^{2}+y^{2}-8x-4y-18=0$ 相交於點 $M$ 及點 $N$，其中 $h$ 及 $k$ 均為常數。若 $MN$ 的中點的坐標為 $(1,0)$，求 $k$。",
       "options": {
         "A": "$4$",
@@ -4897,8 +5997,9 @@
     },
     {
       "id": 355,
-      "section": "三角與方位",
-      "stage": 10,
+      "gym": "f5-10",
+      "section": "三角學的應用：三維空間",
+      "stage": 43,
       "question": "直立角錐體 $VABCD$ 的底為正方形 $ABCD$。設 $\\theta$ 為 $\\triangle ABV$ 與 $\\triangle BCV$ 間的交角。若 $AB:AV=5:4$，則 $\\cos\\theta=$",
       "options": {
         "A": "$-\\dfrac{25}{39}$。",
@@ -4911,8 +6012,9 @@
     },
     {
       "id": 356,
-      "section": "坐標幾何",
-      "stage": 8,
+      "gym": "f3-07",
+      "section": "續三角形",
+      "stage": 15,
       "question": "直線 $L_{1}$ 及直線 $L_{2}$ 的方程分別為 $3x-4y+k=0$ 及 $4x+3y-k=0$，其中 $k$ 為一正常數。已知 $L_{1}$ 與 $x$ 軸相交於點 $P$。將 $L_{1}$ 與 $L_{2}$ 的交點記為 $Q$。若 $R$ 為 $L_{2}$ 上的一點使得 $\\triangle PQR$ 的內心在 $x$ 軸上，則 $R$ 的 $x$ 坐標為",
       "options": {
         "A": "$-7k$。",
@@ -4925,8 +6027,9 @@
     },
     {
       "id": 357,
-      "section": "統計與概率",
-      "stage": 12,
+      "gym": "f5-05",
+      "section": "排列與組合",
+      "stage": 38,
       "question": "某群有 $15$ 名教師。若從該群中選出 $5$ 名教師組成一個有 $1$ 名主席及 $4$ 名委員的委員會，則可組成多少個不同的委員會？",
       "options": {
         "A": "$3\\,003$",
@@ -4939,8 +6042,9 @@
     },
     {
       "id": 358,
-      "section": "統計與概率",
-      "stage": 12,
+      "gym": "f5-06",
+      "section": "續概率",
+      "stage": 39,
       "question": "當某男生擲一飛鏢時，他擲中目標的概率為 $0.6$。若這男生擲該飛鏢 $4$ 次，求他擲中目標至少 $2$ 次的概率。",
       "options": {
         "A": "$0.5248$",
@@ -4953,8 +6057,9 @@
     },
     {
       "id": 359,
-      "section": "統計與概率",
-      "stage": 12,
+      "gym": "f5-11",
+      "section": "離差的度量",
+      "stage": 44,
       "question": "下表顯示三名學生在某考試的得分（以分為單位）及其對應的標準分。\n得分（分） | $46$ | $x$ | $86$\n標準分 | $-3$ | $1$ | $2$\n求 $x$。",
       "options": {
         "A": "$64$",
@@ -4967,8 +6072,9 @@
     },
     {
       "id": 361,
-      "section": "指數與根式",
-      "stage": 1,
+      "gym": "f3-02",
+      "section": "整數指數律",
+      "stage": 10,
       "question": "$\\dfrac{(2^{n})(8^{3n})}{64^{n}}=$",
       "options": {
         "A": "$4^{n}$ 。",
@@ -4981,8 +6087,9 @@
     },
     {
       "id": 362,
-      "section": "公式與因式",
-      "stage": 2,
+      "gym": "j-03",
+      "section": "公式與恆等式",
+      "stage": 3,
       "question": "若 $m(m-a)=a(1-m)$ ，則 $a=$",
       "options": {
         "A": "$m$ 。",
@@ -4995,8 +6102,9 @@
     },
     {
       "id": 363,
-      "section": "公式與因式",
-      "stage": 2,
+      "gym": "j-03",
+      "section": "公式與恆等式",
+      "stage": 3,
       "question": "$(u+v)(u-v)(u-1)=$",
       "options": {
         "A": "$u^{3}+u^{2}+uv^{2}+v^{2}$ 。",
@@ -5009,8 +6117,9 @@
     },
     {
       "id": 364,
-      "section": "公式與因式",
-      "stage": 2,
+      "gym": "f4-09",
+      "section": "有理函數",
+      "stage": 30,
       "question": "$\\dfrac{6}{n-6}-\\dfrac{7}{n-7}=$",
       "options": {
         "A": "$\\dfrac{n}{(n-6)(n-7)}$ 。",
@@ -5023,8 +6132,9 @@
     },
     {
       "id": 365,
-      "section": "百分與比率",
-      "stage": 3,
+      "gym": "j-01",
+      "section": "近似值與誤差",
+      "stage": 1,
       "question": "若 $x=6.24$（準確至二位小數），求 $x$ 值的範圍。",
       "options": {
         "A": "$6.23<x\\leq 6.25$",
@@ -5037,8 +6147,9 @@
     },
     {
       "id": 366,
-      "section": "公式與因式",
-      "stage": 2,
+      "gym": "j-03",
+      "section": "公式與恆等式",
+      "stage": 3,
       "question": "若 $a$、$b$ 及 $c$ 均為非零的常數使得 $a(x+3)+b(3x+1)\\equiv c(x+2)$ ，則 $a:b=$",
       "options": {
         "A": "$1:3$ 。",
@@ -5051,8 +6162,9 @@
     },
     {
       "id": 367,
-      "section": "函數與圖像",
-      "stage": 6,
+      "gym": "f4-04",
+      "section": "函數的基本認識",
+      "stage": 25,
       "question": "設 $f(x)=(x+h)(x-3)+k$ ，其中 $h$ 及 $k$ 均為常數。若 $f(0)=f(8)=1$ ，求 $k$ 。",
       "options": {
         "A": "$-14$",
@@ -5065,8 +6177,9 @@
     },
     {
       "id": 368,
-      "section": "公式與因式",
-      "stage": 2,
+      "gym": "f4-06",
+      "section": "續多項式",
+      "stage": 27,
       "question": "設 $p(x)$ 為一多項式。當 $p(x)$ 除以 $x+1$ 時，餘數為 $-2$ 。若 $p(x)$ 可被 $x-1$ 整除，求當 $p(x)$ 除以 $x^{2}-1$ 時的餘式。",
       "options": {
         "A": "$x+1$",
@@ -5079,8 +6192,9 @@
     },
     {
       "id": 369,
-      "section": "百分與比率",
-      "stage": 3,
+      "gym": "f3-03",
+      "section": "百分法（二）",
+      "stage": 11,
       "question": "在某校，$33\\%$ 學生超重。已知該校中 $60\\%$ 學生為女生且 $45\\%$ 女生超重。若該校中 $x\\%$ 男生超重，則 $x=$",
       "options": {
         "A": "$15$ 。",
@@ -5093,8 +6207,9 @@
     },
     {
       "id": 370,
-      "section": "方程與不等式",
-      "stage": 5,
+      "gym": "f5-02",
+      "section": "一元不等式",
+      "stage": 35,
       "question": "$9x+8\\leq 4(x-3)$ 或 $6-7x>20$ 的解為",
       "options": {
         "A": "$x\\leq -4$ 。",
@@ -5107,8 +6222,9 @@
     },
     {
       "id": 371,
-      "section": "百分與比率",
-      "stage": 3,
+      "gym": "j-02",
+      "section": "比、率與比例",
+      "stage": 2,
       "question": "若 $\\alpha$ 及 $\\beta$ 均為非零的數使得 $\\dfrac{2\\alpha+3\\beta}{3\\alpha+2\\beta}=\\dfrac{7}{10}$ ，則 $\\dfrac{2\\alpha+\\beta}{\\alpha+2\\beta}=$",
       "options": {
         "A": "$1$ 。",
@@ -5121,8 +6237,9 @@
     },
     {
       "id": 372,
+      "gym": "f5-04",
       "section": "變分",
-      "stage": 4,
+      "stage": 37,
       "question": "若 $w$ 隨 $x$ 的平方正變且隨 $y$ 的立方反變，則下列何者必為常數？",
       "options": {
         "A": "$\\dfrac{x}{w^{2}y^{6}}$",
@@ -5135,8 +6252,9 @@
     },
     {
       "id": 373,
-      "section": "數列",
-      "stage": 7,
+      "gym": "j-05",
+      "section": "數型與數列",
+      "stage": 5,
       "question": "圖中，第 $1$ 個圖案包含 $3$ 粒點子。對任意正整數 $n$ ，第 $(n+1)$ 個圖案是由第 $n$ 個圖案加上 $(2n+3)$ 粒點子所組成。求第 $8$ 個圖案的點子數目。",
       "options": {
         "A": "$63$",
@@ -5150,8 +6268,9 @@
     },
     {
       "id": 375,
-      "section": "立體與求積",
-      "stage": 11,
+      "gym": "j-08",
+      "section": "弧、扇形與柱體",
+      "stage": 8,
       "question": "某實心直立角柱體的底為一正 $6$ 邊形，其邊長為 $8$ cm 。若該角柱體的體積為 $288$ $\\mathrm{cm}^{3}$ ，求該角柱體的總表面面積準確至最接近的 $\\mathrm{cm}^{2}$ 。",
       "options": {
         "A": "$166$ $\\mathrm{cm}^{2}$",
@@ -5164,8 +6283,9 @@
     },
     {
       "id": 376,
-      "section": "立體與求積",
-      "stage": 11,
+      "gym": "f3-10",
+      "section": "求積法（三）",
+      "stage": 18,
       "question": "某兩實心半球體的總表面面積之和為 $351\\pi$ $\\mathrm{cm}^{2}$ 。若較小的半球體的半徑與較大的半球體的半徑之比為 $2:3$ ，則該兩半球體的體積之差為",
       "options": {
         "A": "$342\\pi$ $\\mathrm{cm}^{3}$ 。",
@@ -5178,8 +6298,9 @@
     },
     {
       "id": 378,
-      "section": "平面幾何",
-      "stage": 9,
+      "gym": "j-06",
+      "section": "角、多邊形與畢氏定理",
+      "stage": 6,
       "question": "圖中，$AB=BC$ 及 $AB\\parallel CD$ 。設 $E$ 為 $AD$ 與 $BC$ 的交點。若 $\\angle ADC=28^{\\circ}$ 及 $\\angle AEB=94^{\\circ}$ ，則 $\\angle CAD=$",
       "options": {
         "A": "$30^{\\circ}$ 。",
@@ -5193,8 +6314,9 @@
     },
     {
       "id": 380,
-      "section": "平面幾何",
-      "stage": 9,
+      "gym": "f3-08",
+      "section": "四邊形",
+      "stage": 16,
       "question": "圖中，$ABCD$ 為一正方形。設 $E$ 及 $F$ 分別為 $AB$ 及 $BC$ 上的點使得 $AE=3BE$ 且 $\\angle DEF=90^{\\circ}$ 。若 $\\triangle DEF$ 的面積為 $25$ $\\mathrm{cm}^{2}$ ，則 $\\triangle CDF$ 的面積為",
       "options": {
         "A": "$48$ $\\mathrm{cm}^{2}$ 。",
@@ -5208,8 +6330,9 @@
     },
     {
       "id": 382,
-      "section": "平面幾何",
-      "stage": 9,
+      "gym": "f4-11",
+      "section": "圓的基本性質",
+      "stage": 32,
       "question": "圖中，$ABCDE$ 為一圓。若 $AC=BD$ 、$\\angle AED=96^{\\circ}$ 及 $\\angle BDC=14^{\\circ}$ ，則 $\\angle CAD=$",
       "options": {
         "A": "$41^{\\circ}$ 。",
@@ -5223,8 +6346,9 @@
     },
     {
       "id": 383,
-      "section": "坐標幾何",
-      "stage": 8,
+      "gym": "j-07",
+      "section": "坐標與變換",
+      "stage": 7,
       "question": "點 $P$ 的坐標為 $(7,-5)$ 。$P$ 對 $y$ 軸作反射至點 $Q$ ，然後 $Q$ 繞原點順時針方向旋轉 $90^{\\circ}$ 至點 $R$ 。求 $R$ 的 $x$ 坐標。",
       "options": {
         "A": "$-7$",
@@ -5237,8 +6361,9 @@
     },
     {
       "id": 384,
-      "section": "三角與方位",
-      "stage": 10,
+      "gym": "f3-12",
+      "section": "三角學的應用",
+      "stage": 20,
       "question": "圖中，$\\dfrac{AB}{CD}=$",
       "options": {
         "A": "$\\cos\\theta\\sin\\phi$ 。",
@@ -5252,8 +6377,9 @@
     },
     {
       "id": 385,
-      "section": "坐標幾何",
-      "stage": 8,
+      "gym": "f5-07",
+      "section": "軌跡",
+      "stage": 40,
       "question": "點 $M$ 及點 $N$ 的坐標分別為 $(5,7)$ 及 $(6,8)$ 。設 $P$ 為直角坐標平面上的一動點使得 $PM=MN$ 。求 $P$ 的軌跡的方程。",
       "options": {
         "A": "$x-y+2=0$",
@@ -5266,8 +6392,9 @@
     },
     {
       "id": 386,
-      "section": "坐標幾何",
-      "stage": 8,
+      "gym": "f4-02",
+      "section": "直線的方程",
+      "stage": 23,
       "question": "點 $A$ 、點 $B$ 及點 $C$ 的坐標分別為 $(3,3)$ 、$(5,8)$ 及 $(9,2)$ 。設 $P$ 為一點使得 $AP$ 為 $\\triangle ABC$ 的中線。求通過 $A$ 及 $P$ 的直線的方程。",
       "options": {
         "A": "$x-2y+3=0$",
@@ -5280,8 +6407,9 @@
     },
     {
       "id": 387,
-      "section": "坐標幾何",
-      "stage": 8,
+      "gym": "f5-08",
+      "section": "圓的方程",
+      "stage": 41,
       "question": "直線 $L$ 的斜率為 $4$ 。已知 $L$ 與圓 $x^{2}+y^{2}-18x-20y+96=0$ 相交於點 $P$ 及點 $Q$ 。若 $PQ$ 的中點的坐標為 $(s,t)$ ，則下列何者必為正確？",
       "options": {
         "A": "$s-4t-49=0$",
@@ -5294,8 +6422,9 @@
     },
     {
       "id": 388,
-      "section": "統計與概率",
-      "stage": 12,
+      "gym": "f5-11",
+      "section": "離差的度量",
+      "stage": 44,
       "question": "下面的幹葉圖顯示一群工人的體重（以 kg 為單位）的分佈。\n幹（十位） | 葉（個位）\n5 | 3 6 7\n6 | 1 2 2 2 6 8\n7 | 2 3 4 5 7 7 9 9\n8 | 3 4 5 6 6 7 8\n若從該群中隨機選出一名工人，求所選出的工人的體重不少於該分佈的下四分位數的概率。",
       "options": {
         "A": "$\\dfrac{1}{4}$",
@@ -5308,8 +6437,9 @@
     },
     {
       "id": 389,
-      "section": "統計與概率",
-      "stage": 12,
+      "gym": "f5-11",
+      "section": "離差的度量",
+      "stage": 44,
       "question": "下面的框線圖顯示一群研究員的年歲的分佈。求該分佈的四分位數間距。",
       "options": {
         "A": "$5$",
@@ -5323,8 +6453,9 @@
     },
     {
       "id": 390,
-      "section": "統計與概率",
-      "stage": 12,
+      "gym": "f3-06",
+      "section": "集中趨勢的度量",
+      "stage": 14,
       "question": "某 $70$ 個整數的平均值為 $32$ 。若這 $70$ 個整數其中 $30$ 個的平均值為 $24$ ，則餘下 $40$ 個整數的平均值為",
       "options": {
         "A": "$38$ 。",
@@ -5337,8 +6468,9 @@
     },
     {
       "id": 391,
-      "section": "公式與因式",
-      "stage": 2,
+      "gym": "f4-09",
+      "section": "有理函數",
+      "stage": 30,
       "question": "三個數式的 H.C.F. 及 L.C.M. 分別為 $x^{2}y^{2}z$ 及 $x^{3}y^{4}z^{5}$ 。若第一個數式及第二個數式分別為 $x^{3}y^{2}z^{2}$ 及 $x^{3}y^{3}z^{5}$ ，則第三個數式為",
       "options": {
         "A": "$x^{2}y^{4}z$ 。",
@@ -5351,8 +6483,9 @@
     },
     {
       "id": 392,
-      "section": "指數與根式",
-      "stage": 1,
+      "gym": "f3-02",
+      "section": "整數指數律",
+      "stage": 10,
       "question": "$14\\times16^{15}+17\\times16^{14}+16^{2}+17=$",
       "options": {
         "A": "$\\mathrm{E101000000000021}_{16}$ 。",
@@ -5365,8 +6498,9 @@
     },
     {
       "id": 393,
-      "section": "指數與根式",
-      "stage": 1,
+      "gym": "f4-08",
+      "section": "對數函數",
+      "stage": 29,
       "question": "設 $a$、$b$ 及 $c$ 均為正常數。在同一直角坐標系上，$y=a+\\log_{b}x$ 的圖像及 $y=\\log_{c}x$ 的圖像分別與 $x$ 軸相交於點 $S$ 及點 $T$ 。將原點記為 $O$ 。求 $OT:OS$ 。",
       "options": {
         "A": "$1:b^{a}$",
@@ -5379,8 +6513,9 @@
     },
     {
       "id": 394,
-      "section": "指數與根式",
-      "stage": 1,
+      "gym": "f4-08",
+      "section": "對數函數",
+      "stage": 29,
       "question": "圖中的圖像顯示 $\\log_{5}x$ 與 $\\log_{5}y$ 之間的線性關係。下列何者必為正確？",
       "options": {
         "A": "$xy^{2}=625$",
@@ -5394,8 +6529,9 @@
     },
     {
       "id": 397,
-      "section": "方程與不等式",
-      "stage": 5,
+      "gym": "f5-02",
+      "section": "一元不等式",
+      "stage": 35,
       "question": "設 $k$ 為一常數。求 $k$ 值的範圍使得對任意實數 $x$ ，$x^{2}+kx+k+8\\geq 0$ 。",
       "options": {
         "A": "$-8\\leq k\\leq 4$",
@@ -5408,8 +6544,9 @@
     },
     {
       "id": 398,
-      "section": "平面幾何",
-      "stage": 9,
+      "gym": "f5-09",
+      "section": "三角學的應用：二維空間",
+      "stage": 42,
       "question": "圖中所示為長方形 $ABCD$ ，其中 $AB=960$ cm 及 $BC=597$ cm 。設 $E$、$F$ 及 $G$ 分別為 $AB$、$BC$ 及 $CD$ 上的點使得 $AE=638$ cm 、$BF=280$ cm 及 $CG=480$ cm 。將 $AF$ 與 $EG$ 的交點記為 $H$ 。求 $DH$ 準確至最接近的 cm 。",
       "options": {
         "A": "$728$ cm",
@@ -5423,8 +6560,9 @@
     },
     {
       "id": 399,
-      "section": "平面幾何",
-      "stage": 9,
+      "gym": "f4-12",
+      "section": "續圓的基本性質",
+      "stage": 33,
       "question": "圖中，$AC$ 為圓 $ABCD$ 的一直徑。$EF$ 為該圓在 $D$ 的切線使得 $AB\\parallel EC$ 。若 $\\angle CDF=49^{\\circ}$ 及 $\\angle CED=31^{\\circ}$ ，則 $\\angle ACB=$",
       "options": {
         "A": "$49^{\\circ}$ 。",
@@ -5438,8 +6576,9 @@
     },
     {
       "id": 400,
-      "section": "坐標幾何",
-      "stage": 8,
+      "gym": "f5-08",
+      "section": "圓的方程",
+      "stage": 41,
       "question": "若直線 $4x=3y$ 與圓 $x^{2}+y^{2}-4x-22y+75=0$ 相交於點 $M$ 及點 $N$ ，則以 $MN$ 為一直徑的圓的方程是",
       "options": {
         "A": "$(x-6)^{2}+(y-8)^{2}=25$ 。",
@@ -5452,8 +6591,9 @@
     },
     {
       "id": 401,
-      "section": "坐標幾何",
-      "stage": 8,
+      "gym": "f3-07",
+      "section": "續三角形",
+      "stage": 15,
       "question": "設 $O$ 為原點。點 $P$ 的坐標為 $(26,-18)$ 。若 $\\triangle OPQ$ 的垂心的坐標為 $(21,-3)$ ，則 $Q$ 的 $y$ 坐標為",
       "options": {
         "A": "$-30$ 。",
@@ -5466,8 +6606,9 @@
     },
     {
       "id": 402,
-      "section": "統計與概率",
-      "stage": 12,
+      "gym": "f5-05",
+      "section": "排列與組合",
+      "stage": 38,
       "question": "某委員會由 $20$ 名學生及 $10$ 名教師組成。若從該委員會中選出 $7$ 名委員組成一個有至少 $4$ 名學生的合唱團，則可組成多少個不同的合唱團？",
       "options": {
         "A": "$581\\,400$",
@@ -5480,8 +6621,9 @@
     },
     {
       "id": 403,
-      "section": "統計與概率",
-      "stage": 12,
+      "gym": "f5-06",
+      "section": "續概率",
+      "stage": 39,
       "question": "一袋子內有 $7$ 個紅球、$3$ 個黃球及 $5$ 個黑球。某小童從該袋子中隨機重複取球，每次只取出一個且不放回該袋子中，直至取出黑球為止。求該小童需要取球至多三次的概率。",
       "options": {
         "A": "$\\dfrac{4}{7}$",
@@ -5494,8 +6636,9 @@
     },
     {
       "id": 404,
-      "section": "統計與概率",
-      "stage": 12,
+      "gym": "f5-11",
+      "section": "離差的度量",
+      "stage": 44,
       "question": "在一考試，考試得分的平均值為 $45$ 分。某男生在該考試得 $25$ 分且他的標準分為 $-5$ 。若某女生在該考試的標準分為 $7$ ，則她的考試得分為",
       "options": {
         "A": "$4$ 分 。",

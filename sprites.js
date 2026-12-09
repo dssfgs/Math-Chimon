@@ -435,10 +435,58 @@ export function getPlayerSprite() {
   return renderPixelGrid(PLAYER_BACK_GRID, PLAYER_PALETTE, '身穿香港中學校服背影的數學訓練家', 'sprite-player');
 }
 
-export function getEnemySprite(spriteId) {
-  const spec = ENEMIES[spriteId] || ENEMIES.gym1;
-  const extra = spriteId === 'gym12' || spriteId === 'stage3' ? 'sprite-enemy sprite-boss' : 'sprite-enemy';
-  return renderPixelGrid(spec.grid, spec.palette, spec.label, extra);
+// 把調色盤按色相旋轉，讓同一隻算靈可以有不同顏色的課題分身。
+// 接近黑、白、灰的顏色（輪廓、眼白）不動，免得輪廓走色。
+function rotateHex(hex, degrees) {
+  const m = /^#([0-9a-f]{6})$/i.exec(hex);
+  if (!m) return hex;
+  const n = parseInt(m[1], 16);
+  const r = (n >> 16) / 255;
+  const g = ((n >> 8) & 255) / 255;
+  const b = (n & 255) / 255;
+  const max = Math.max(r, g, b);
+  const min = Math.min(r, g, b);
+  const l = (max + min) / 2;
+  const d = max - min;
+  if (d < 0.08 || l < 0.16) return hex;
+  const sat = d / (1 - Math.abs(2 * l - 1));
+  let h;
+  if (max === r) h = ((g - b) / d) % 6;
+  else if (max === g) h = (b - r) / d + 2;
+  else h = (r - g) / d + 4;
+  h = (h * 60 + degrees + 720) % 360;
+  const c = (1 - Math.abs(2 * l - 1)) * sat;
+  const x = c * (1 - Math.abs(((h / 60) % 2) - 1));
+  const base = l - c / 2;
+  const seg = Math.floor(h / 60);
+  const rgb = [[c, x, 0], [x, c, 0], [0, c, x], [0, x, c], [x, 0, c], [c, 0, x]][seg] || [c, x, 0];
+  return '#' + rgb
+    .map((v) => Math.round((v + base) * 255).toString(16).padStart(2, '0'))
+    .join('');
+}
+
+const paletteCache = new Map();
+
+function rotatedPalette(baseId, palette, degrees) {
+  const key = `${baseId}@${degrees}`;
+  if (!paletteCache.has(key)) {
+    const next = {};
+    Object.entries(palette).forEach(([ch, color]) => {
+      next[ch] = rotateHex(color, degrees);
+    });
+    paletteCache.set(key, next);
+  }
+  return paletteCache.get(key);
+}
+
+// spriteId 可寫成「gym3」或「gym3@120」。@ 後面是色相旋轉角度。
+export function getEnemySprite(spriteId, label) {
+  const [baseId, hueText] = String(spriteId || 'gym1').split('@');
+  const spec = ENEMIES[baseId] || ENEMIES.gym1;
+  const hue = Number(hueText) || 0;
+  const palette = hue ? rotatedPalette(baseId, spec.palette, hue) : spec.palette;
+  const extra = baseId === 'gym12' || baseId === 'stage3' ? 'sprite-enemy sprite-boss' : 'sprite-enemy';
+  return renderPixelGrid(spec.grid, palette, label || spec.label, extra);
 }
 
 export function getSpiritBallSprite() {

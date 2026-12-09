@@ -8,8 +8,8 @@
   <meta name="mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="數學道館" />
-  <title>數學小精寶｜DSE 數學寶可夢：十二道館</title>
-  <meta name="description" content="將香港中學文憑試（DSE）數學科核心概念轉化為復古像素風回合制對戰遊戲，從第 1 道館「指數與代數」開始收服算靈！" />
+  <title>數學小精寶｜DSE 數學寶可夢：課題道館</title>
+  <meta name="description" content="將香港中學文憑試（DSE）數學科核心概念轉化為復古像素風回合制對戰遊戲，按中三至中六各級課題分館，可選 Level 1 至 Level 3 收服算靈！" />
   <link rel="manifest" href="./manifest.json" />
   <link rel="icon" href="./icons/favicon-32.png" sizes="32x32" />
   <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
@@ -20,7 +20,7 @@
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
   <link rel="stylesheet" href="./vendor/cm/fonts.css" />
-  <link rel="stylesheet" href="./style.css?v=14" />
+  <link rel="stylesheet" href="./style.css?v=15" />
 </head>
 <body>
   <div class="console-shell">
@@ -43,12 +43,12 @@
       <section id="screen-home" class="screen screen-home active" aria-labelledby="game-title">
         <div class="title-hero pixel-box">
           <div class="hero-kicker">香港 DSE 數學核心 RPG</div>
-          <h1 id="game-title" class="game-title">數學寶可夢：<br />DSE 十二道館</h1>
+          <h1 id="game-title" class="game-title">數學寶可夢：<br />DSE 課題道館</h1>
           <div class="hero-showcase">
             <div class="hero-sprite-wrap" id="home-player-sprite"></div>
-            <div class="hero-roster" id="home-roster" aria-label="十二隻算靈"></div>
+            <div class="hero-roster" id="home-roster" aria-label="本級別的算靈"></div>
           </div>
-          <p class="hero-subtitle">十二道館，每館一個課題。學生可自由選擇要挑戰的道館。</p>
+          <p class="hero-subtitle">每館一個課題，按各級課題表編排。先選級別，再選要挑戰的道館。</p>
         </div>
 
         <div class="stats-strip">
@@ -63,6 +63,11 @@
             <span class="stat-label">歷史最高答對率</span>
             <strong id="home-best-accuracy" class="pixel-num">--%</strong>
           </div>
+        </div>
+
+        <div class="mode-selector level-selector pixel-box-sm" role="radiogroup" aria-label="選擇級別">
+          <span class="mode-label">選擇級別</span>
+          <div id="level-options" class="level-options"></div>
         </div>
 
         <div class="mode-selector pixel-box-sm" role="radiogroup" aria-label="選擇挑戰模式">
@@ -93,7 +98,7 @@
         </nav>
 
         <footer class="home-footer">
-          <span id="home-bank-info">MVP 篇章：DSE 數學核心（精選題庫）</span>
+          <span id="home-bank-info">DSE 數學必修部分（歷屆卷二題庫）</span>
           <span>・</span>
           <span>每間道館獨立挑戰，不用順序過關</span>
         </footer>
@@ -251,7 +256,7 @@
       <section id="screen-pokedex" class="screen screen-pokedex" aria-label="課題筆記與錯題訂正">
         <div class="pokedex-header pixel-box-sm">
           <div>
-            <span id="dex-stage-no" class="pokedex-id pixel-num">No.01</span>
+            <span id="dex-stage-no" class="pokedex-id">中三 第1章</span>
             <h2 class="pokedex-title">課題筆記</h2>
           </div>
           <span id="pokedex-status-pill" class="type-badge">未收服</span>
@@ -259,8 +264,8 @@
 
         <div id="pokedex-unlocked" class="pokedex-unlocked">
           <div class="pokedex-profile pixel-box">
-            <p class="evo-note">點一隻算靈，看該館筆記、歷屆題解和錯題。</p>
-            <div id="dex-lineup" class="dex-roster" aria-label="選擇課題"></div>
+            <p class="evo-note">點一隻算靈，看該館筆記、歷屆題解和錯題。課題範圍跟主頁所選的級別。</p>
+            <div id="dex-lineup" class="dex-groups" aria-label="選擇課題"></div>
           </div>
 
           <article class="dex-section pixel-box">
@@ -354,7 +359,7 @@
     </div>
   </div>
 
-  <script type="module" src="./app.js?v=15"></script>
+  <script type="module" src="./app.js?v=16"></script>
   <script>
     if ('serviceWorker' in navigator) {
       window.addEventListener('load', () => {
