@@ -22,57 +22,144 @@ const STAGE_VISUAL_META = {
 };
 
 const SECTION_NOTES = {
-  'j-01': [
+  'f1-01': [
+    String.raw`運算次序：先括號，再乘除，後加減；同級由左至右。`,
+    String.raw`H.C.F. 取共有質因數的最低冪，L.C.M. 取所有質因數的最高冪。`,
+    String.raw`兩數之積 $=$ H.C.F. $\times$ L.C.M.。`
+  ],
+  'f1-02': [
+    String.raw`數線上右邊的數較大；負數的絕對值越大，數值越小。`,
+    String.raw`減去一個數等於加上它的相反數：$a - (-b) = a + b$。`,
+    String.raw`乘除：同號得正，異號得負。`
+  ],
+  'f1-03': [
+    String.raw`點子圖案：逐個圖案寫出數目，找出每次增加多少。`,
+    String.raw`遞推數列（例如 $a_{n+2} = a_{n+1} + a_n$）：由已知項順推，或設未知項列方程反推。`,
+    String.raw`已知相隔的兩項時，設中間一項為 $x$，按遞推式寫出其他項再解 $x$。`,
+    String.raw`代入公式時，負數要加括號才計算。`
+  ],
+  'f1-04': [
+    String.raw`解一元一次方程：去分母、去括號、移項、合併同類項，最後除以係數。`,
+    String.raw`移項要變號；兩邊同乘或同除以同一個非零數，等式不變。`,
+    String.raw`應用題先設未知數，按題意列方程，解後檢查答案是否合理。`
+  ],
+  'f1-05': [
+    String.raw`百分變化 $= \dfrac{\text{新值} - \text{舊值}}{\text{舊值}} \times 100\%$。「較乙少 $20\%$」即是乙的 $80\%$。`,
+    String.raw`盈利或虧蝕百分率以成本做分母：售價 $=$ 成本 $\times (1 \pm$ 百分率$)$。`,
+    String.raw`售價 $=$ 標價 $\times (1 -$ 折扣率$)$；七五折即售價是標價的 $75\%$。`,
+    String.raw`兩組人合計的百分數：分別求出各組的人數再相加，不可把兩個百分數直接相加。`
+  ],
+  'f1-12': [
+    String.raw`圓形圖中各項的角度之和是 $360^\circ$，數量與角度成正比。`,
+    String.raw`圓形圖只顯示比例；已知其中一項的數量，可按角度比求其他項。`,
+    String.raw`散點圖顯示兩個變數的趨勢：點子向右上升，即一個增加時另一個也增加。`,
+    String.raw`幹葉圖保留了每個數據，可直接讀出最大值、最小值和中位數。`
+  ],
+  'f1-06': [
+    String.raw`反射對稱：沿對稱軸對摺後兩邊重合。旋轉對稱的折式數目：旋轉一周內與原圖重合的次數。`,
+    String.raw`正 $n$ 邊形有 $n$ 條反射對稱軸，旋轉對稱的折式數目為 $n$。`,
+    String.raw`塗色或加上圖案後，對稱軸的數目可能減少，要連顏色一併考慮。`
+  ],
+  'f1-07': [
+    String.raw`三角形面積 $= \dfrac{1}{2} \times$ 底 $\times$ 高；梯形面積 $= \dfrac{1}{2} \times$（上底 $+$ 下底）$\times$ 高。`,
+    String.raw`角柱體積 $=$ 底面積 $\times$ 高。`,
+    String.raw`角柱總表面面積 $=$ 兩個底 $+$ 各側面 $= 2 \times$ 底面積 $+$ 底周界 $\times$ 高。`
+  ],
+  'f1-08': [
+    String.raw`極坐標 $(r,\theta)$ 對應直角坐標 $(r\cos\theta, r\sin\theta)$；$r = \sqrt{x^2+y^2}$，$\theta$ 由象限決定。`,
+    String.raw`繞原點逆時針旋轉 $90^\circ$：$(x,y) \to (-y,x)$。順時針旋轉 $90^\circ$：$(x,y) \to (y,-x)$。旋轉 $180^\circ$：$(-x,-y)$。`,
+    String.raw`對 $x$ 軸反射：$(x,-y)$。對 $y$ 軸反射：$(-x,y)$。對直線 $x = a$ 反射：$(2a-x, y)$。`,
+    String.raw`極坐標中旋轉只改 $\theta$；兩點的 $\theta$ 相差 $90^\circ$ 時可用畢氏定理求距離。`
+  ],
+  'f1-09': [
+    String.raw`直線上的鄰角和是 $180^\circ$，同頂角和是 $360^\circ$，對頂角相等。`,
+    String.raw`平行線：同位角相等、內錯角相等、同旁內角互補。`,
+    String.raw`遇到「之」字形的折線，在轉折點加一條平行線，把角拆成兩個內錯角。`
+  ],
+  'f1-10': [
+    String.raw`全等三角形的條件：SSS、SAS、ASA、AAS、RHS。`,
+    String.raw`相似三角形的條件：AAA、三邊成比例、兩邊成比例且夾角相等。`,
+    String.raw`相似三角形對應邊成比例。同高的三角形，面積比等於底邊比。`
+  ],
+  'f1-11': [
+    String.raw`四捨五入、上捨入和下捨入：按情境選擇，例如要足夠才用上捨入。`,
+    String.raw`估算時先把各數捨入至方便計算的數，再判斷答案的大小是否合理。`
+  ],
+  'f2-01': [
     String.raw`有效數字由左起第一個非零數字開始數；捨入只看下一位，$5$ 或以上進一。`,
     String.raw`最大絕對誤差 $=$ 準確度單位的一半。量得 $25\text{ m}$（準確至最接近的 m）即 $24.5 \le x < 25.5$。`,
     String.raw`求積或求商的範圍：最大值用各上限，最小值用各下限；除法求最大值用「上限 $\div$ 下限」。`,
     String.raw`相對誤差 $= \dfrac{\text{最大絕對誤差}}{\text{量度值}}$，百分誤差再乘 $100\%$。`
   ],
-  'j-02': [
+  'f2-02': [
+    String.raw`多項式相乘：每一項逐一相乘，再合併同類項。`,
+    String.raw`因式分解先提公因式：$ab + ac = a(b + c)$。`,
+    String.raw`分組分解：分組後要出現相同的括號，才能再提公因式。`
+  ],
+  'f2-03': [
+    String.raw`恆等式（$\equiv$）對所有 $x$ 成立：兩邊展開後比較同類項的係數。`,
+    String.raw`亦可代入方便的數（例如 $0$、$1$、$-1$）直接求未知常數。`,
+    String.raw`$(a \pm b)^2 = a^2 \pm 2ab + b^2$，$(a+b)(a-b) = a^2 - b^2$。`,
+    String.raw`$(a+b)^2 - (a-b)^2 = 4ab$，$(a+b)^2 + (a-b)^2 = 2a^2 + 2b^2$。`
+  ],
+  'f2-04': [
+    String.raw`主項變換：先去分母、展開，把含主項的項移到同一邊，抽出主項後再除。`,
+    String.raw`分式相加減：先通分，分子相加減後再約簡。`,
+    String.raw`留意 $a - b = -(b - a)$，通分時可統一符號。`,
+    String.raw`分母是 $(a+b)$ 和 $(a-b)$ 時，公分母是 $a^2 - b^2$。`
+  ],
+  'f2-05': [
+    String.raw`代入法：由一式寫出一個未知數，代入另一式。`,
+    String.raw`消元法：把兩式乘成某未知數的係數相同，再相加或相減。`,
+    String.raw`連等式 $A = B = C$ 可拆成 $A = C$ 和 $B = C$ 兩條方程。`,
+    String.raw`應用題先設未知數、列兩條方程，解後記得回答題目所問的量。`
+  ],
+  'f2-06': [
+    String.raw`三角形內角和 $180^\circ$；外角等於兩個內對角之和。`,
+    String.raw`等腰三角形兩底角相等；反過來，兩角相等則對邊相等。`,
+    String.raw`與平行線一起出現時，先用內錯角或同位角把已知角搬到同一個三角形內。`
+  ],
+  'f2-07': [
+    String.raw`直方圖的橫軸用組界，頻數多邊形的橫軸用組中點。`,
+    String.raw`累積頻數多邊形：橫軸用上組界，可讀出中位數、四分位數和百分位數。`,
+    String.raw`組中點 $= \dfrac{\text{下組限} + \text{上組限}}{2}$。`
+  ],
+  'f2-08': [
     String.raw`由方程求 $x:y$：把 $x$ 項和 $y$ 項分到兩邊，再寫成比。`,
     String.raw`連比要先通一公共項，例如 $a:b = 4:3$、$a:c = 2:5$ 化成 $a:b:c = 4:3:10$。`,
     String.raw`平均速率 $=$ 總路程 $\div$ 總時間，不是兩個速率的平均。留意分鐘和小時的換算。`,
     String.raw`比例尺 $1:n$ 是長度比。面積比是 $1:n^2$，先把單位化成一致再計。`,
     String.raw`混合題：總成本 $\div$ 總重量 $=$ 混合後的單位成本。`
   ],
-  'j-03': [
-    String.raw`主項變換：先去分母、展開，把含主項的項移到同一邊，抽出主項後再除。`,
-    String.raw`$(a \pm b)^2 = a^2 \pm 2ab + b^2$，$(a+b)(a-b) = a^2 - b^2$。`,
-    String.raw`恆等式（$\equiv$）對所有 $x$ 成立：兩邊展開後比較同類項的係數。`,
-    String.raw`亦可代入方便的數（例如 $0$、$1$、$-1$）直接求未知常數。`
+  'f2-09': [
+    String.raw`先找出兩對相等的角（AAA）或成比例的兩邊連夾角，確定哪兩個三角形相似。`,
+    String.raw`按對應頂點的次序寫出相似三角形，再列對應邊的比例。`,
+    String.raw`邊長像 $9, 40, 41$ 或 $25, 60, 65$ 時，先用畢氏定理的逆定理認出直角。`
   ],
-  'j-04': [
-    String.raw`代入法：由一式寫出一個未知數，代入另一式。`,
-    String.raw`消元法：把兩式乘成某未知數的係數相同，再相加或相減。`,
-    String.raw`連等式 $A = B = C$ 可拆成 $A = C$ 和 $B = C$ 兩條方程。`,
-    String.raw`應用題先設未知數、列兩條方程，解後記得回答題目所問的量。`
-  ],
-  'j-05': [
-    String.raw`點子圖案：逐個圖案寫出數目，找出每次增加多少。`,
-    String.raw`遞推數列（例如 $a_{n+2} = a_{n+1} + a_n$）：由已知項順推，或設未知項列方程反推。`,
-    String.raw`已知相隔的兩項時，設中間一項為 $x$，按遞推式寫出其他項再解 $x$。`
-  ],
-  'j-06': [
-    String.raw`三角形內角和 $180^\circ$；外角等於兩個內對角之和。平行線：同位角、內錯角相等，同旁內角互補。`,
-    String.raw`$n$ 邊形內角和 $(n-2)\times 180^\circ$，外角和 $360^\circ$。正 $n$ 邊形每個外角 $\dfrac{360^\circ}{n}$。`,
+  'f2-10': [
+    String.raw`$n$ 邊形內角和 $(n-2)\times 180^\circ$，外角和 $360^\circ$。`,
+    String.raw`正 $n$ 邊形每個外角 $\dfrac{360^\circ}{n}$，每個內角 $180^\circ - \dfrac{360^\circ}{n}$。`,
     String.raw`正 $n$ 邊形有 $n$ 條反射對稱軸，旋轉對稱的折式數目為 $n$；對角線數目 $\dfrac{n(n-3)}{2}$。`,
-    String.raw`畢氏定理 $a^2 + b^2 = c^2$。常見組合：$3,4,5$；$5,12,13$；$8,15,17$；$7,24,25$；$9,40,41$。`,
-    String.raw`相似三角形對應邊成比例；面積比是邊長比的平方。同高的三角形，面積比等於底邊比。`
+    String.raw`正多邊形各邊相等，圖中常藏有等腰三角形，可用底角相等求角。`
   ],
-  'j-07': [
-    String.raw`極坐標 $(r,\theta)$ 對應直角坐標 $(r\cos\theta, r\sin\theta)$；$r = \sqrt{x^2+y^2}$，$\theta$ 由象限決定。`,
-    String.raw`繞原點逆時針旋轉 $90^\circ$：$(x,y) \to (-y,x)$。順時針旋轉 $90^\circ$：$(x,y) \to (y,-x)$。旋轉 $180^\circ$：$(-x,-y)$。`,
-    String.raw`對 $x$ 軸反射：$(x,-y)$。對 $y$ 軸反射：$(-x,y)$。對直線 $x = a$ 反射：$(2a-x, y)$。`,
-    String.raw`極坐標中旋轉只改 $\theta$；兩點的 $\theta$ 相差 $90^\circ$ 時可用畢氏定理求距離。`
+  'f2-11': [
+    String.raw`畢氏定理：直角三角形中 $a^2 + b^2 = c^2$，$c$ 是斜邊。`,
+    String.raw`逆定理：若 $a^2 + b^2 = c^2$，則 $c$ 所對的角是直角。`,
+    String.raw`常見組合：$3,4,5$；$5,12,13$；$8,15,17$；$7,24,25$；$9,40,41$。`,
+    String.raw`求多邊形面積時，先用畢氏定理求出未知邊，再分成直角三角形和長方形計算。`
   ],
-  'j-08': [
+  'f2-12': [
+    String.raw`$\sin\theta = \dfrac{\text{對邊}}{\text{斜邊}}$，$\cos\theta = \dfrac{\text{鄰邊}}{\text{斜邊}}$，$\tan\theta = \dfrac{\text{對邊}}{\text{鄰邊}}$。`,
+    String.raw`對邊 $=$ 斜邊 $\times \sin\theta$，鄰邊 $=$ 斜邊 $\times \cos\theta$。`,
+    String.raw`已知三邊之比的直角三角形，先認出直角所在，再寫各角的三角比。`
+  ],
+  'f2-13': [
     String.raw`弧長 $= 2\pi r \times \dfrac{\theta}{360^\circ}$，扇形面積 $= \pi r^2 \times \dfrac{\theta}{360^\circ} = \dfrac{1}{2} \times$ 弧長 $\times r$。`,
     String.raw`扇形周界 $=$ 弧長 $+ 2r$。弓形面積 $=$ 扇形面積 $-$ 三角形面積。`,
-    String.raw`角柱體積 $=$ 底面積 $\times$ 高；總表面面積 $=$ 兩個底 $+$ 各側面。`,
     String.raw`圓柱體積 $\pi r^2 h$，曲面面積 $2\pi r h$，總表面面積 $2\pi r h + 2\pi r^2$。`
   ],
   'f3-01': [
-    String.raw`先提公因式，再看項數：兩項試平方差，三項試完全平方或十字相乘，四項以上試分組。`,
+    String.raw`先提公因式，再看項數：兩項試平方差，三項試完全平方或十字相乘，四項以上先分組。`,
     String.raw`$a^2 - b^2 = (a-b)(a+b)$；$a^2 \pm 2ab + b^2 = (a \pm b)^2$。`,
     String.raw`分組後要出現相同的括號，才能再提公因式。`,
     String.raw`立方和差：$a^3 \pm b^3 = (a \pm b)(a^2 \mp ab + b^2)$。`
@@ -84,8 +171,8 @@ const SECTION_NOTES = {
     String.raw`二進制和十六進制按位值展開成 $2^n$ 或 $16^n$ 之和（$\mathrm{A}=10,\dots,\mathrm{F}=15$）。`
   ],
   'f3-03': [
-    String.raw`百分變化 $= \dfrac{\text{新值} - \text{舊值}}{\text{舊值}} \times 100\%$。`,
-    String.raw`盈利或虧蝕百分率以成本做分母；售價 $=$ 標價 $\times (1 -$ 折扣率$)$。`,
+    String.raw`單利息 $I = P \times r \times t$；複利息的利息會滾入本金再生息。`,
+    String.raw`利息 $=$ 本利和 $-$ 本金。已知本利和求本金：$P = \dfrac{A}{(1+r)^n}$。`,
     String.raw`複利息 $A = P(1 + r)^n$：$r$ 是每一期的利率，$n$ 是期數。每月一結即 $r = \dfrac{\text{年利率}}{12}$。`,
     String.raw`連續變化要相乘：先升 $20\%$ 再降 $20\%$ 是 $1.2 \times 0.8 = 0.96$，不是不變。`
   ],
@@ -136,7 +223,7 @@ const SECTION_NOTES = {
     String.raw`$\tan\theta = \dfrac{\sin\theta}{\cos\theta}$，$\sin^2\theta + \cos^2\theta = 1$。`,
     String.raw`餘角關係：$\sin(90^\circ - \theta) = \cos\theta$，$\cos(90^\circ - \theta) = \sin\theta$，$\tan(90^\circ - \theta) = \dfrac{1}{\tan\theta}$。`,
     String.raw`特殊角：$\sin 30^\circ = \dfrac{1}{2}$，$\sin 45^\circ = \dfrac{\sqrt{2}}{2}$，$\sin 60^\circ = \dfrac{\sqrt{3}}{2}$，$\tan 45^\circ = 1$。`,
-    String.raw`已知三邊之比的直角三角形，先認出直角所在，再寫各角的三角比。`
+    String.raw`$0^\circ < x < 90^\circ$ 時，$\sin x$ 隨 $x$ 增加而增加，$\cos x$ 隨 $x$ 增加而減少。`
   ],
   'f3-12': [
     String.raw`直角三角形：對邊 $=$ 斜邊 $\times \sin\theta$，鄰邊 $=$ 斜邊 $\times \cos\theta$，對邊 $=$ 鄰邊 $\times \tan\theta$。`,
@@ -205,8 +292,8 @@ const SECTION_NOTES = {
   'f4-09': [
     String.raw`H.C.F. 取各式共有的因式，冪次取最低；L.C.M. 取所有出現過的因式，冪次取最高。`,
     String.raw`多項式要先因式分解，才找 H.C.F. 和 L.C.M.。`,
-    String.raw`分式相加減：先通分成 L.C.M. 作分母，分子相加減後再約簡。`,
-    String.raw`留意 $a - b = -(b - a)$，通分時可統一符號。`
+    String.raw`已知三式的 H.C.F. 和 L.C.M. 求第三式：逐個字母比較冪次，H.C.F. 是最低冪，L.C.M. 是最高冪。`,
+    String.raw`有理函數相加減：先把分母因式分解，以 L.C.M. 作公分母。`
   ],
   'f4-10': [
     String.raw`各象限的正負：第一象限全正，第二象限只有 $\sin$ 為正，第三象限只有 $\tan$，第四象限只有 $\cos$。`,
@@ -318,8 +405,8 @@ const SECTION_NOTES = {
   ],
   'f6-04': [
     String.raw`圓形圖只顯示各項所佔的比例；兩個圓形圖的總數不同時，不能直接比較實際數量。`,
-    String.raw`圓形圖中各項的角度之和是 $360^\circ$，數量與角度成正比。`,
-    String.raw`散點圖顯示兩個變數的趨勢：點子向右上升是正相關，向右下降是負相關。`,
+    String.raw`比較兩組數據前，先看清楚圖表顯示的是百分數還是實際數量。`,
+    String.raw`抽樣要有代表性：簡單隨機抽樣、系統抽樣和分層抽樣各有適用情況。`,
     String.raw`留意誤導的做法：縱軸不由零開始、刻度不均、樣本偏頗或以圖像大小誇大差異。`
   ]
 };
@@ -826,7 +913,7 @@ function gymCardHtml(st) {
     </button>`;
 }
 
-// 道館按年級分組：初中基礎、中三、中四、中五、中六。
+// 道館按年級分組：中一至中六。
 function renderGymList() {
   const list = document.getElementById('gym-list');
   if (!list || !gymData) return;
@@ -1760,7 +1847,7 @@ async function init() {
   bindEvents();
 
   try {
-    const res = await fetch('./data/math.json?v=15');
+    const res = await fetch('./data/math.json?v=16');
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     const raw = await res.json();
     gymData = normalizeGymData(raw);
