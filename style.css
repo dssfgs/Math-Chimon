@@ -1304,6 +1304,53 @@ a.dex-sol span {
   margin-top: 8px;
 }
 
+.dex-me {
+  margin-top: 14px;
+  padding: 10px 12px 12px;
+  background: #fff8e6;
+  border: 2px solid var(--ink);
+}
+
+.dex-me-title {
+  margin: 0 0 4px;
+  font-size: 0.9rem;
+  color: var(--primary);
+}
+
+.dex-me-src,
+.dex-me-sub {
+  margin: 0 0 8px;
+  font-family: var(--font-readable-zh);
+  font-size: 0.8rem;
+  line-height: 1.5;
+  color: var(--ink-soft);
+}
+
+.dex-me-sub {
+  margin: 12px 0 6px;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.dex-me-links {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+a.dex-me-link {
+  display: block;
+  padding: 6px 9px;
+  background: #fff;
+  border: 2px solid var(--ink);
+  color: var(--primary);
+  font-family: var(--font-readable-zh);
+  font-size: 0.84rem;
+  line-height: 1.4;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
 /* ==================== 畫面 E：眼前一黑與錯題回顧 ==================== */
 .defeat-card {
   display: flex;
@@ -1692,6 +1739,15 @@ a.dex-sol span {
   max-width: 100%;
   height: auto;
   max-height: 170px;
+}
+
+/* 選項本身是圖像的題目：預覽要夠大，四個選項才看得清 */
+.question-figure.is-choice {
+  max-height: none;
+}
+
+.question-figure.is-choice .question-figure-preview svg {
+  max-height: 440px;
 }
 
 body.figure-open {

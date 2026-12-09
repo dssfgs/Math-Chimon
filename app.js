@@ -415,6 +415,578 @@ let notesStage = 1;
 let notesFlash = '';
 
 // 全域狀態
+// 以下重點按 Mathseasy「學校沒有教的數學」(https://mathseasy.hk/) 的文章內容整理改寫，links 為原文。
+const MATHSEASY_BASE = 'https://mathseasy.hk/articles/';
+const MATHSEASY_NOTES = {
+  'f1-01': {
+    tips: [
+      String.raw`已知 H.C.F.、L.C.M. 和其中一個數，另一個數 $=$ H.C.F. $\times$ L.C.M. $\div$ 已知的數。`
+    ],
+    links: [['HCF×LCM 原來等於…', 'product-of-hcf-and-lcm']]
+  },
+  'f1-02': {
+    tips: [
+      String.raw`絕對值不理正負，只取大小：$|-3| = 3$，$|+4| = 4$。`
+    ],
+    links: [['絕對誤差：何謂「絕對」？', 'absolute_error']]
+  },
+  'f1-03': {
+    tips: [
+      String.raw`數列公式裏的 $n$ 是「項數」；題目自己定義的 $n$ 未必等於項數，代入前先數清楚是第幾項。`
+    ],
+    links: [
+      ['數列通項的公式明明是 n−1，為何有時會變成 n？', 'sequence-formula'],
+      ['「植樹問題」與數列', 'tree-and-sequence']
+    ]
+  },
+  'f1-04': {
+    tips: [
+      String.raw`方程可以兩邊同時除以同一個數來約簡係數（$2x - 14 = 0 \Rightarrow x - 7 = 0$）；展開或化簡數式時沒有「兩邊」，不可以這樣約。`,
+      String.raw`行程題設未知數時寫清楚量的是甚麼，例如「在距離 P 城 $x$ km 處相遇」或「7:30 後 $t$ 分鐘相遇」。`
+    ],
+    links: [
+      ['不要胡亂把代數式的係數約簡', 'reducing-coefficient'],
+      ['文憑試實戰篇 #15 行程圖', 'hkdse-practical-015']
+    ]
+  },
+  'f1-06': {
+    tips: [
+      String.raw`正 $n$ 邊形有 $n$ 條反射對稱軸，旋轉對稱的折數也是 $n$。`
+    ],
+    links: [['文憑試實戰篇 #7 多邊形性質', 'hkdse-practical-007']]
+  },
+  'f1-07': {
+    tips: [
+      String.raw`柱體總表面面積 $=$ 底的周界 $\times$ 高 $+$ 底面積 $\times 2$。`
+    ],
+    links: [['計算柱體總表面面積的小技巧', 'total-surface-area-of-prism']]
+  },
+  'f1-08': {
+    tips: [
+      String.raw`極坐標以「東面」為 $0^{\circ}$，逆時針量度；方位角以北為 $0^{\circ}$，順時針量度，兩者不要混淆。`,
+      String.raw`極坐標題先畫圖，再找兩條極徑的夾角：它等於兩個極角之差，例如 $(26, 10^{\circ})$ 與 $(26, 130^{\circ})$ 的夾角是 $120^{\circ}$。`,
+      String.raw`計數機的 Pol 和 Rec 功能可以把直角坐標與極坐標互相轉換；角度顯示為負數時加 $360^{\circ}$。`,
+      String.raw`坐標旋轉題可以把擦膠當成圖形，實際轉一轉來確認方向。`
+    ],
+    links: [
+      ['文憑試實戰篇 #2 極坐標', 'hkdse-practical-002'],
+      ['在極坐標系求兩點之距離', 'polar-distance'],
+      ['文憑試實戰篇 #5 坐標旋轉', 'hkdse-practical-005']
+    ]
+  },
+  'f1-09': {
+    tips: [
+      String.raw`用平行線求角時，理由要連平行線一起寫，例如「同位角，$AB \parallel CD$」；單寫「同位角」不足夠，因為不平行的兩條線也有同位角。`,
+      String.raw`反過來證明兩線平行時，理由寫「同位角相等」、「內錯角相等」或「同旁內角互補」。`
+    ],
+    links: [['角與平行線：為何不可只寫「同位角」？', 'angles-parallel']]
+  },
+  'f1-10': {
+    tips: [
+      String.raw`見到複雜的圖形，先找當中有沒有相似三角形；找到後用對應邊成比例，往往很快求出答案。`
+    ],
+    links: [
+      ['文憑試實戰篇 #9 這兩個圖形有甚麼性質須要留意？', 'hkdse-practical-009'],
+      ['HKDSE 2016 卷二第 20 題題解', 'hkdse-2016-p2-q20']
+    ]
+  },
+  'f1-12': {
+    tips: [],
+    links: [['文憑試實戰篇 #4 統計學的圖像', 'hkdse-practical-004']]
+  },
+  'f2-01': {
+    tips: [
+      String.raw`絕對誤差 $= |$量度值 $-$ 真值$|$；「絕對」指絕對值，即不理正負。`,
+      String.raw`小數最左邊的零（例如 $0.0052$ 的三個零）不是有效數字。`,
+      String.raw`量度值的上限本身取不到，但計算「最多可以有多少」時仍然用上限代入：長度小於 $205$ cm、每段 $4.5$ cm，就用 $205 \div 4.5$ 來判斷。`
+    ],
+    links: [
+      ['為甚麼小數最左手面的零並不是有效數字？', 'significant-figures'],
+      ['絕對誤差：何謂「絕對」？', 'absolute_error'],
+      ['重溫量度誤差', 'measurement-error'],
+      ['量度結果的最大值是甚麼？', 'upper-limit-of-measured-value']
+    ]
+  },
+  'f2-02': {
+    tips: [
+      String.raw`四項式常用三種分組：2–2 分組；先對調中間兩項再 2–2 分組；1–3 或 3–1 分組（配合完全平方和平方差）。`,
+      String.raw`展開數式時每一步的值必須相同，不可以像解方程那樣把係數約去。`
+    ],
+    links: [
+      ['文憑試實戰篇 #8 四項式因式分解', 'hkdse-practical-008'],
+      ['不要胡亂把代數式的係數約簡', 'reducing-coefficient']
+    ]
+  },
+  'f2-03': {
+    tips: [
+      String.raw`恆等式對任何數值都成立，所以選擇題可以代入一個方便的數值，比較題目與各選項的值來核對。`
+    ],
+    links: [['文憑試實戰篇 #1 選擇題：化簡涉及 sin/cos 的代數式', 'hkdse-practical-001']]
+  },
+  'f2-04': {
+    tips: [
+      String.raw`分式以負號開始時，負號只屬於第一個分子：$-\dfrac{2y}{x} + \dfrac{3y}{x} = \dfrac{-2y + 3y}{x} = \dfrac{y}{x}$。`,
+      String.raw`分子和分母各有一對隱形括號，相減時先補上括號：$1 - \dfrac{a-2}{5a} = \dfrac{5a - (a-2)}{5a} = \dfrac{4a+2}{5a}$。`,
+      String.raw`通分母就是擴分：分子和分母同乘一個數式，分數的值不變。`,
+      String.raw`繁分數用「中間沉底」：$\dfrac{\;\frac{a}{b}\;}{\frac{c}{d}} = \dfrac{ad}{bc}$。`,
+      String.raw`交叉相乘：若 $\dfrac{a}{b} = \dfrac{c}{d}$，則 $ad = bc$。`
+    ],
+    links: [
+      ['代數分式的陷阱', 'algebraic-fraction'],
+      ['四字真言：中間沉底', 'complex-fractions'],
+      ['「交叉相乘」：你學了嗎？', 'cross-multiplication']
+    ]
+  },
+  'f2-05': {
+    tips: [],
+    links: [['聯立方程（代入法）的運用技巧', 'substitution']]
+  },
+  'f2-06': {
+    tips: [
+      String.raw`用平行線求角時，理由要連平行線一起寫，例如「內錯角，$AB \parallel CD$」；證明平行則寫「內錯角相等」等。`
+    ],
+    links: [['角與平行線：為何不可只寫「同位角」？', 'angles-parallel']]
+  },
+  'f2-07': {
+    tips: [],
+    links: [['文憑試實戰篇 #4 統計學的圖像', 'hkdse-practical-004']]
+  },
+  'f2-08': {
+    tips: [
+      String.raw`已知 $a : b = 3 : 5$，可設 $a = 3k$、$b = 5k$，再按題目資料列方程求 $k$（k-method）。`
+    ],
+    links: [
+      ['被遺棄的 k-method', 'k-method'],
+      ['求 a:b:c 之方法', 'ratio-abc'],
+      ['文字題求 a:b：應如何入手？', 'find-ratio-ab'],
+      ['歸一法：工作日數計算', 'working-days'],
+      ['文憑試實戰篇 #15 行程圖', 'hkdse-practical-015']
+    ]
+  },
+  'f2-09': {
+    tips: [
+      String.raw`見到複雜的圖形，先找當中有沒有相似三角形；找到後用對應邊成比例求邊長或面積比。`,
+      String.raw`凸四邊形被兩條對角線分成四個三角形，面積依次為 $A$、$B$、$C$、$D$ 時，相對兩個面積之積相等：$A \times C = B \times D$。`
+    ],
+    links: [
+      ['文憑試實戰篇 #9 這兩個圖形有甚麼性質須要留意？', 'hkdse-practical-009'],
+      ['HKDSE 2016 卷二第 20 題題解', 'hkdse-2016-p2-q20'],
+      ['文憑試實戰篇 #6 破解在梯形內求面積的問題', 'hkdse-practical-006'],
+      ['文憑試實戰篇 #22 再談面積問題', 'hkdse-practical-022']
+    ]
+  },
+  'f2-10': {
+    tips: [
+      String.raw`$n$ 邊形內角和 $= (n-2) \times 180^{\circ}$，外角和 $= 360^{\circ}$。`,
+      String.raw`正 $n$ 邊形的反射對稱軸數目和旋轉對稱折數都等於 $n$；對角線數目 $= C^n_2 - n$。`
+    ],
+    links: [['文憑試實戰篇 #7 多邊形性質', 'hkdse-practical-007']]
+  },
+  'f2-11': {
+    tips: [
+      String.raw`化簡根式先做質因數分解，成對的因數就可以抽出根號外。`,
+      String.raw`長方體對角線 $= \sqrt{a^2 + b^2 + c^2}$（$a$、$b$、$c$ 為長、闊、高）。`
+    ],
+    links: [
+      ['根式化簡', 'simplify-surd'],
+      ['長方體對角線長度', 'cuboid-diagonal-length']
+    ]
+  },
+  'f2-12': {
+    tips: [
+      String.raw`特殊角的三角比可以用計數機找回：先計小數值，平方後轉成分數，再自行開方。例如 $\sin^2 60^{\circ} = \dfrac{3}{4}$，所以 $\sin 60^{\circ} = \dfrac{\sqrt{3}}{2}$。`
+    ],
+    links: [['運用計數機求特殊角的三角比', 'common-trigo-ratios']]
+  },
+  'f2-13': {
+    tips: [
+      String.raw`弓形面積的口訣是「扇形減三角形」：弓形面積 $=$ 扇形 $OAB$ 面積 $-$ $\triangle OAB$ 面積。`
+    ],
+    links: [['弓形面積計算', 'area-of-circular-segments']]
+  },
+  'f3-01': {
+    tips: [
+      String.raw`十字相乘法先由常數項和中間項的正負號判斷兩個數的正負，可以少試很多組合。`,
+      String.raw`四項式常用三種分組：2–2 分組；先對調中間兩項再 2–2 分組；1–3 或 3–1 分組。`
+    ],
+    links: [
+      ['十字相乘法小貼士', 'cross-method'],
+      ['文憑試實戰篇 #8 四項式因式分解', 'hkdse-practical-008']
+    ]
+  },
+  'f3-02': {
+    tips: [
+      String.raw`指數題兩個基本方向：把底數化成相同（$3^2 \cdot 9^3 = 3^2 \cdot 3^6 = 3^8$），或把指數化成相同（$2^4 \cdot 9^2 = 2^4 \cdot 3^4 = 6^4$）。`,
+      String.raw`$a^0 = 1$（$a \neq 0$）可由指數律推出：$a^{k-k} = \dfrac{a^k}{a^k} = 1$。`
+    ],
+    links: [
+      ['HKDSE 2016 卷二第 1 題題解', 'hkdse-2016-p2-q01'],
+      ['零次方為甚麼等於 1？', 'zero-power'],
+      ['二進制和十六進制數字（基礎篇）', 'binary-and-hexadecimal-numbers'],
+      ['文憑試實戰篇 #12 二進制和十六進制數字', 'hkdse-practical-012'],
+      ['文憑試實戰篇 #18 再談二進制和十六進制數字', 'hkdse-practical-018']
+    ]
+  },
+  'f3-05': {
+    tips: [
+      String.raw`期望值是同一隨機事件重複很多次後，預期平均每次得到的結果；期望值是負數，代表長遠平均會輸。`
+    ],
+    links: [['期望值的含義', 'expected-value']]
+  },
+  'f3-06': {
+    tips: [
+      String.raw`頻數改變後，中位數的位置會跟着移動；先算出新的總頻數，再找中間位置落在哪個數據。`
+    ],
+    links: [['如何把中位數移動至指定數值', 'moving-median']]
+  },
+  'f3-07': {
+    tips: [
+      String.raw`形心把每條中線分成 $2 : 1$（由頂點起計），坐標是三個頂點坐標的平均：$G = \left(\dfrac{x_A + x_B + x_C}{3}, \dfrac{y_A + y_B + y_C}{3}\right)$。`,
+      String.raw`外心是垂直平分線的交點，與三個頂點等距；若有一條邊是水平線或鉛垂線，它的垂直平分線可以直接寫出。`,
+      String.raw`垂心是三條高線的交點：設垂心為 $(h, k)$，用「斜率之積 $= -1$」列兩條方程求解。鈍角三角形的垂心在三角形外。`,
+      String.raw`內心坐標 $= \left(\dfrac{a x_A + b x_B + c x_C}{a+b+c}, \dfrac{a y_A + b y_B + c y_C}{a+b+c}\right)$，$a$、$b$、$c$ 是頂點 $A$、$B$、$C$ 的對邊長度。`,
+      String.raw`角平分線把對邊按兩條鄰邊的比分開：$CD$ 平分 $\angle C$ 時，$AD : DB = AC : CB$。`,
+      String.raw`內切圓半徑 $r$ 滿足 $r \times \dfrac{a+b+c}{2} =$ 三角形面積。`,
+      String.raw`直角三角形的內切圓：同一頂點到兩個切點的距離相等，直角頂點、兩個切點和內心組成正方形。`
+    ],
+    links: [
+      ['三角形四心筆記', 'triangle_centres_notes'],
+      ['求外心坐標的方法', 'finding-circumcentre'],
+      ['求形心坐標的方法', 'finding-centroid'],
+      ['求內心坐標的方法', 'finding-incentre'],
+      ['求垂心坐標的方法', 'finding-orthocentre'],
+      ['角平分線的秘密', 'secret-of-angle-bisector'],
+      ['三角形內切圓的半徑', 'inscribed-circle-radius'],
+      ['文憑試實戰篇 #20 直角三角形的內心', 'hkdse-practical-020']
+    ]
+  },
+  'f3-08': {
+    tips: [
+      String.raw`等腰梯形左右對稱：底角相等、對角線相等，而且對角互補，所以是圓內接四邊形。`,
+      String.raw`三角形內已有平行線時用截線定理（得出中點）；已有兩個中點時用中點定理（得出平行和一半長度）。`,
+      String.raw`凸四邊形被兩條對角線分成四個三角形，相對兩個面積之積相等：$A \times C = B \times D$。`
+    ],
+    links: [
+      ['等腰梯形性質', 'isosceles-trapezium'],
+      ['中點定理和截線定理', 'intercept-midpoint-theorem'],
+      ['文憑試實戰篇 #6 破解在梯形內求面積的問題', 'hkdse-practical-006'],
+      ['文憑試實戰篇 #22 再談面積問題', 'hkdse-practical-022'],
+      ['DSE 數學科歷屆答對率最低的選擇題（2017 卷二第 20 題）', 'hkdse-2017-p2-q20']
+    ]
+  },
+  'f3-09': {
+    tips: [
+      String.raw`正方體有 9 個反射對稱平面和 13 條旋轉對稱軸；正四面體有 6 個反射對稱平面和 7 條旋轉對稱軸。`
+    ],
+    links: [['文憑試實戰篇 #7 多邊形性質', 'hkdse-practical-007']]
+  },
+  'f3-10': {
+    tips: [
+      String.raw`正四面體每條邊等長、每個面都是等邊三角形；畫在平面上會扭曲，計算時以性質為準，不要被圖像誤導。`
+    ],
+    links: [['正四面體的高和邊長的關係', 'tetrahedron']]
+  },
+  'f3-11': {
+    tips: [
+      String.raw`化簡三角式的選擇題可代入一個角（例如 $10^{\circ}$），計算題目和各選項的值，數值相同的就是答案。`,
+      String.raw`特殊角的三角比可以用計數機找回：先計小數值，平方後轉成分數，再自行開方。`
+    ],
+    links: [
+      ['文憑試實戰篇 #1 選擇題：化簡涉及 sin/cos 的代數式', 'hkdse-practical-001'],
+      ['借助計數機而不用死背三角比恆等式', 'trigo-identities'],
+      ['運用計數機求特殊角的三角比', 'common-trigo-ratios']
+    ]
+  },
+  'f3-12': {
+    tips: [
+      String.raw`比較斜面上幾條直線的傾角：升高的高度相同時，水平底邊越長，傾角越小。`
+    ],
+    links: [['文憑試實戰篇 #19 斜面上的直線的斜率', 'hkdse-practical-019']]
+  },
+  'f3-13': {
+    tips: [
+      String.raw`兩直線 $Ax + By = C$ 與 $Dx + Ey = F$ 互相垂直時 $AD = -BE$（只宜用於選擇題）。`
+    ],
+    links: [
+      ['兩直線互相垂直小貼士', 'perpendicular-lines'],
+      ['求形心坐標的方法', 'finding-centroid']
+    ]
+  },
+  'f4-01': {
+    tips: [
+      String.raw`複數相乘照常展開，再用 $i^2 = -1$：$(3+4i)(2-5i) = 6 - 7i + 20 = 26 - 7i$。`,
+      String.raw`複數相除時，分子和分母同乘分母的共軛：$\dfrac{3+4i}{2-5i} = \dfrac{(3+4i)(2+5i)}{2^2 + 5^2} = \dfrac{-14 + 23i}{29}$。`,
+      String.raw`複數方程把 $z$ 當成平常的 $x$，含 $i$ 的數都是常數，照樣移項求解。`
+    ],
+    links: [
+      ['複數的四則運算', 'complex-numbers'],
+      ['複數方程', 'complex-number-equations'],
+      ['文憑試實戰篇 #21 複數', 'hkdse-practical-021']
+    ]
+  },
+  'f4-02': {
+    tips: [
+      String.raw`由直線圖像可判斷 $x$ 截距、$y$ 截距和斜率的正負；圖中有兩條直線時，比較它們的截距和斜率來建立不等式。`,
+      String.raw`係數是未知數時要先看它的正負，才決定乘除後不等號的方向（2018 卷二第 6 題只有 22% 考生答對）。`,
+      String.raw`兩直線 $Ax + By = C$ 與 $Dx + Ey = F$ 互相垂直時 $AD = -BE$（只宜用於選擇題）。`,
+      String.raw`某點在已知直線上時，可用一個未知數表示它的坐標，例如 $2x - y - 3 = 0$ 上的點可寫成 $(h, 2h - 3)$。`
+    ],
+    links: [
+      ['直線方程小秘技', 'eq-straight-line-tips'],
+      ['文憑試實戰篇 #3 圖像和係數的關係', 'hkdse-practical-003'],
+      ['兩直線互相垂直小貼士', 'perpendicular-lines'],
+      ['當某點在一直線上', 'a-point-on-a-straight-line'],
+      ['HKDSE 2018 卷二第 6 題題解', 'hkdse-2018-p2-q06']
+    ]
+  },
+  'f4-03': {
+    tips: [
+      String.raw`設兩根為 $\alpha$、$\beta$，拋物線頂點的 $x$ 坐標在兩根正中間：$\dfrac{\alpha + \beta}{2} = -\dfrac{b}{2a}$。`,
+      String.raw`方程可以兩邊同除一個數來約簡係數；展開或化簡數式時不可以。`
+    ],
+    links: [
+      ['二次函數的圖像及係數之關係', 'quadratic-graph'],
+      ['不要胡亂把代數式的係數約簡', 'reducing-coefficient']
+    ]
+  },
+  'f4-05': {
+    tips: [
+      String.raw`由拋物線圖像判斷係數看四樣：開口方向（$a$）、$y$ 截距（$c$）、頂點的 $x$ 坐標 $-\dfrac{b}{2a}$（配合 $a$ 判斷 $b$）、判別式 $\Delta$（與 $x$ 軸的交點數目）。`,
+      String.raw`$y = a(x-h)^2 + k$ 的頂點是 $(h, k)$：因為 $(x-h)^2 \ge 0$，只有 $x = h$ 時這一項才是 $0$。`,
+      String.raw`配方法例子：$-2x^2 - 6x + 9 = -2\left(x + \dfrac{3}{2}\right)^2 + \dfrac{27}{2}$。`,
+      String.raw`$y = (ax+1)^2 + a$ 這類式子驟眼似頂點式，其實不是：括號內 $x$ 的係數不是 1，要先處理才能讀出頂點。`
+    ],
+    links: [
+      ['二次函數的圖像及係數之關係', 'quadratic-graph'],
+      ['文憑試實戰篇 #3 圖像和係數的關係', 'hkdse-practical-003'],
+      ['二次函數的極值', 'optimum-value'],
+      ['被忽視的配方法', 'completing-square'],
+      ['HKDSE 2016 卷二第 9 題題解', 'hkdse-2016-p2-q9']
+    ]
+  },
+  'f4-06': {
+    tips: [
+      String.raw`餘式定理來自恆等式「被除式 $\equiv$ 除式 $\times$ 商式 $+$ 餘式」：$f(x)$ 除以 $ax + b$ 的餘數是 $f\!\left(-\dfrac{b}{a}\right)$。`,
+      String.raw`較難的題目要回到這條恆等式：若 $f(x) = (x+2)Q(x)$，則 $f(3x+1) = 3(x+1)Q(3x+1)$，所以 $x + 1$ 是 $f(3x+1)$ 的因式。`
+    ],
+    links: [
+      ['揭開餘式定理的真面目', 'remainder-theorem'],
+      ['餘式定理的爭辯', 'more-about-remainder-theorem']
+    ]
+  },
+  'f4-07': {
+    tips: [
+      String.raw`處理指數先試把底數化成相同，再用指數律合併；做不到就試把指數化成相同。`
+    ],
+    links: [
+      ['HKDSE 2016 卷二第 1 題題解', 'hkdse-2016-p2-q01'],
+      ['零次方為甚麼等於 1？', 'zero-power']
+    ]
+  },
+  'f4-08': {
+    tips: [
+      String.raw`解對數方程：$\log_a x = b \Rightarrow x = a^b$。`,
+      String.raw`以 $a = \log 2$、$b = \log 3$ 表示其他對數時，用短除法分解數字：$432 = 2^4 \times 3^3$，所以 $\log 432 = 4a + 3b$。`,
+      String.raw`$\log_a a = 1$，底數本身也可以用來湊數，例如 $\log 5 = \log \dfrac{10}{2} = 1 - \log 2$。`,
+      String.raw`軸是 $\log x$、$\log y$ 的直線圖：先求斜率和截距，按 $Y = mX + c$ 寫出關係，再化成 $x$、$y$ 的式子。例如 $\log_3 y = -\dfrac{2}{3}\log_3 x + 2$ 可化成 $x^2 y^3 = 729$。`
+    ],
+    links: [
+      ['解對數方程', 'log-equations'],
+      ['進階對數', 'advanced-logarithm'],
+      ['文憑試實戰篇 #16 對數與直線圖像', 'hkdse-practical-016'],
+      ['HKDSE 2015 卷二第 32 題題解', 'hkdse-2015-p2-q32']
+    ]
+  },
+  'f4-09': {
+    tips: [
+      String.raw`兩個數式之積 $=$ 它們的 H.C.F. $\times$ L.C.M.；已知其中三個就可求第四個。`,
+      String.raw`分式相減時先替分子補上括號；繁分數用「中間沉底」：$\dfrac{\;\frac{a}{b}\;}{\frac{c}{d}} = \dfrac{ad}{bc}$。`
+    ],
+    links: [
+      ['HCF×LCM 原來等於…', 'product-of-hcf-and-lcm'],
+      ['文憑試實戰篇 #17 代數式的 HCF 及 LCM', 'hkdse-practical-017'],
+      ['代數分式的陷阱', 'algebraic-fraction'],
+      ['四字真言：中間沉底', 'complex-fractions']
+    ]
+  },
+  'f4-10': {
+    tips: [
+      String.raw`化簡三角式的選擇題可代入一個角（例如 $10^{\circ}$），計算題目和各選項的值，數值相同的就是答案。`,
+      String.raw`含 $\sin$、$\cos$ 的數式求最大或最小值，選擇題可先代入 $0^{\circ}$、$90^{\circ}$、$180^{\circ}$、$270^{\circ}$ 比較數值；這方法並非每種數式都適用。`,
+      String.raw`三角函數圖像變換題，除了代入已知點，也可用 $y$ 截距的正負來排除選項。`,
+      String.raw`$\sin(180^{\circ} + \theta)$ 這類式子可借助計數機代入數值核對，不必死記所有恆等式。`
+    ],
+    links: [
+      ['文憑試實戰篇 #1 選擇題：化簡涉及 sin/cos 的代數式', 'hkdse-practical-001'],
+      ['借助計數機而不用死背三角比恆等式', 'trigo-identities'],
+      ['文憑試實戰篇 #13 三角代數式的最大/最小值', 'hkdse-practical-013'],
+      ['深入探討三角代數式的最大/最小值', 'trigo-expression-optimum-value'],
+      ['文憑試實戰篇 #14 sin/cos 圖像變換', 'hkdse-practical-014'],
+      ['運用計數機求特殊角的三角比', 'common-trigo-ratios']
+    ]
+  },
+  'f4-11': {
+    tips: [
+      String.raw`圓心與弦的中點的連線垂直於該弦；圓心角是同弧所對圓周角的兩倍。`,
+      String.raw`等腰梯形的對角互補，所以四個頂點共圓。`
+    ],
+    links: [
+      ['圓形幾何（一）：圓形基本性質 (I)', 'circle-geometry-1'],
+      ['圓形幾何（二）：圓形基本性質 (II)', 'circle-geometry-2'],
+      ['圓形幾何（四）：答題技巧', 'circle-geometry-4'],
+      ['圓形幾何（五）：歷屆試題', 'circle-geometry-5'],
+      ['圓形幾何（六）：歷屆試題', 'circle-geometry-6'],
+      ['等腰梯形性質', 'isosceles-trapezium']
+    ]
+  },
+  'f4-12': {
+    tips: [
+      String.raw`由圓外一點 $P$ 引兩條切線 $PA$、$PB$：$PA = PB$，$\triangle PAB$ 是等腰三角形，並有一條通過 $P$ 的對稱軸。`,
+      String.raw`三角形的三邊都是內切圓的切線，同一頂點到兩個切點的距離相等。`
+    ],
+    links: [
+      ['圓形幾何（三）：切線性質', 'circle-geometry-3'],
+      ['圓形幾何（四）：答題技巧', 'circle-geometry-4'],
+      ['文憑試實戰篇 #20 直角三角形的內心', 'hkdse-practical-020'],
+      ['三角形內切圓的半徑', 'inscribed-circle-radius']
+    ]
+  },
+  'f5-01': {
+    tips: [
+      String.raw`對數方程先化成 $\log_a x = b$ 的形式，再寫成 $x = a^b$。`
+    ],
+    links: [['解對數方程', 'log-equations']]
+  },
+  'f5-03': {
+    tips: [
+      String.raw`圖像變換題可代入已知點測試各選項，$y$ 截距的正負也是好用的測試條件。`
+    ],
+    links: [['文憑試實戰篇 #14 sin/cos 圖像變換', 'hkdse-practical-014']]
+  },
+  'f5-04': {
+    tips: [
+      String.raw`變分常數 $k$ 不等於零，但可以是負數；所以「$y$ 隨 $x$ 正變」不代表 $y$ 一定隨 $x$ 增加。`,
+      String.raw`變分配百分變化的選擇題，初值和 $k$ 不影響答案，可全部設為 1：$y \propto x^2$、$x$ 減少 $10\%$ 時，$y = 0.9^2 = 0.81$，即減少 $19\%$。`
+    ],
+    links: [
+      ['變分常數可以是負數嗎？', 'variation-constant'],
+      ['變分與百分數變化', 'variation-percentage-change']
+    ]
+  },
+  'f5-05': {
+    tips: [
+      String.raw`把人平均分成 $n$ 組、每組 $m$ 人（組別不分先後），方法數目是 $\dfrac{(mn)!}{(m!)^n\, n!}$。10 人分成兩組各 5 人不是 $C^{10}_5 \times C^5_5$。`
+    ],
+    links: [
+      ['分組方法數目', 'number-of-ways-of-grouping'],
+      ['可否只用 nPr 來計算概率問題？', 'using-only-npr']
+    ]
+  },
+  'f5-06': {
+    tips: [
+      String.raw`條件概率 $P(E \mid F) = \dfrac{P(E \cap F)}{P(F)}$：寫出公式後，分子和分母都當作沒有已知條件來計算。例如擲骰已知是偶數，得 2 的概率 $= \dfrac{1}{6} \div \dfrac{1}{2} = \dfrac{1}{3}$。`,
+      String.raw`輪流進行直至有人成功的概率題，除了用等比數列求和，也可設所求概率為 $P$，利用「兩人都失敗後回到原狀」列方程，例如 $P = \dfrac{6}{49} + \dfrac{9}{49}P$。`
+    ],
+    links: [
+      ['一舉攻破條件概率', 'conditional-probabilities'],
+      ['HKDSE 2022 卷二第 43 題題解', 'hkdse-2022-p2-q43'],
+      ['可否只用 nPr 來計算概率問題？', 'using-only-npr']
+    ]
+  },
+  'f5-07': {
+    tips: [],
+    links: [['常見軌跡（六種圖像及筆記）', 'common-loci']]
+  },
+  'f5-08': {
+    tips: [
+      String.raw`兩圓的交點數目（$d$ 為圓心距，$r_1 > r_2$）：$r_1 - r_2 < d < r_1 + r_2$ 有兩個；$d = r_1 - r_2$ 或 $d = r_1 + r_2$ 有一個；$d < r_1 - r_2$ 或 $d > r_1 + r_2$ 沒有。只看「圓心距小於半徑之和」並不足夠。`,
+      String.raw`弦的中點與圓心的連線垂直於該弦，可用「斜率之積 $= -1$」列方程。`,
+      String.raw`圓心在已知直線上時，用一個未知數表示圓心，例如在 $2x - y - 3 = 0$ 上的圓心設為 $(h, 2h-3)$，再用半徑相等列方程。`
+    ],
+    links: [
+      ['圓形方程基本知識', 'equations-of-circles-revision'],
+      ['文憑試實戰篇 #10 圓形方程基本答題技巧', 'hkdse-practical-010'],
+      ['文憑試實戰篇 #11 圓形方程進階答題技巧', 'hkdse-practical-011'],
+      ['兩圓形的交點數目', 'intersection-of-two-circles'],
+      ['HKDSE 2019 卷二第 37 題題解', 'hkdse-2019-p2-q37'],
+      ['當某點在一直線上', 'a-point-on-a-straight-line']
+    ]
+  },
+  'f5-09': {
+    tips: [
+      String.raw`弓形面積 $=$ 扇形面積 $-$ 三角形面積 $= \pi r^2 \times \dfrac{\theta}{360^{\circ}} - \dfrac{1}{2} r^2 \sin\theta$。`,
+      String.raw`極坐標上兩點的距離可直接用餘弦公式：$PQ^2 = OP^2 + OQ^2 - 2 \cdot OP \cdot OQ \cos\theta$，$\theta$ 是兩個極角之差。`,
+      String.raw`內切圓半徑 $r = \sqrt{\dfrac{(s-a)(s-b)(s-c)}{s}}$，其中 $s = \dfrac{a+b+c}{2}$（由 $rs =$ 面積配合希羅公式得出）。`,
+      String.raw`角平分線把對邊按兩條鄰邊的比分開：$AD : DB = AC : CB$。`
+    ],
+    links: [
+      ['弓形面積計算', 'area-of-circular-segments'],
+      ['在極坐標系求兩點之距離', 'polar-distance'],
+      ['三角形內切圓的半徑', 'inscribed-circle-radius'],
+      ['角平分線的秘密', 'secret-of-angle-bisector']
+    ]
+  },
+  'f5-10': {
+    tips: [
+      String.raw`長方體對角線 $= \sqrt{a^2 + b^2 + c^2}$（$a$、$b$、$c$ 為長、闊、高）。`,
+      String.raw`比較斜面上幾條直線的傾角：升高的高度相同時，水平底邊越長，傾角越小。`,
+      String.raw`正四面體每條邊等長、每個面都是等邊三角形；畫在平面上會扭曲，計算時以性質為準。`
+    ],
+    links: [
+      ['長方體對角線長度', 'cuboid-diagonal-length'],
+      ['直線和平面之交角', 'angle-between-line-and-plane'],
+      ['兩個平面之交角（基礎篇）', 'angle-between-two-planes'],
+      ['可計算兩平面之交角的神秘公式', 'dihedral-angle'],
+      ['正四面體的高和邊長的關係', 'tetrahedron'],
+      ['文憑試實戰篇 #19 斜面上的直線的斜率', 'hkdse-practical-019']
+    ]
+  },
+  'f5-11': {
+    tips: [
+      String.raw`四分位數：把已排序的數據分成上下兩半，各自找中位數；數據數目是單數時，課本的做法是不把中位數計入兩半。例如 $\{3, 7, 11, 18, 23, 27, 30\}$ 的 $Q_1 = 7$、$Q_3 = 27$。`,
+      String.raw`加入一個等於原本平均值的數據，標準差必定減少；移除一個等於平均值的數據，標準差必定增加。`,
+      String.raw`幹葉圖、框線圖和頻數曲線都可以用來讀出中位數，三種圖的讀法都要熟習。`
+    ],
+    links: [
+      ['計算四分位數', 'quartile'],
+      ['標準差公式的含義', 'standard-deviation'],
+      ['增減數據對標準差的影響', 'change-of-standard-deviation'],
+      ['文憑試實戰篇 #4 統計學的圖像', 'hkdse-practical-004']
+    ]
+  },
+  'f6-01': {
+    tips: [
+      String.raw`通項公式 $T(n) = a + (n-1)d$ 的 $n$ 是項數；題目的 $n$ 若不是項數，先換算成第幾項才代入。`
+    ],
+    links: [
+      ['數列通項的公式明明是 n−1，為何有時會變成 n？', 'sequence-formula'],
+      ['「植樹問題」與數列', 'tree-and-sequence']
+    ]
+  },
+  'f6-02': {
+    tips: [
+      String.raw`由 $r^2$ 求公比時有正負兩個可能（例如 $r^2 = \dfrac{4}{9} \Rightarrow r = \pm\dfrac{2}{3}$）；判斷「必為正確」時，兩種情況都要檢查。`,
+      String.raw`通項公式 $T(n) = ar^{n-1}$ 的 $n$ 是項數；題目的 $n$ 若不是項數，先換算才代入。`
+    ],
+    links: [
+      ['HKDSE 2015 卷二第 37 題題解', 'hkdse-2015-p2-q37'],
+      ['數列通項的公式明明是 n−1，為何有時會變成 n？', 'sequence-formula'],
+      ['HKDSE 2022 卷二第 43 題題解', 'hkdse-2022-p2-q43'],
+      ['分期付款利息計算', 'loan-instalment']
+    ]
+  },
+  'f6-03': {
+    tips: [
+      String.raw`線性規劃的極值出現在可行區域的頂點，可以用「推線」或把各頂點代入目標函數來找。`
+    ],
+    links: [
+      ['輕鬆快捷辨別二元一次不等式的解', 'solving-linear-inequalities'],
+      ['線性規劃：「推線」的基本原理', 'linear-programming-basic-principle'],
+      ['運用 Geogebra 軟件於線性規劃', 'linear-programming-with-geogebra']
+    ]
+  }
+};
+
 let gymData = null;
 let selectedMode = 'quick'; // 'quick'（精選 5 題）| 'all'（本館全部題目）
 let selectedLevel = loadLevel();
@@ -537,6 +1109,9 @@ const el = {
   dexNoteLead: document.getElementById('dex-note-lead'),
   dexNoteList: document.getElementById('dex-note-list'),
   dexSolutionLinks: document.getElementById('dex-solution-links'),
+  dexMeBlock: document.getElementById('dex-me-block'),
+  dexMeList: document.getElementById('dex-me-list'),
+  dexMeLinks: document.getElementById('dex-me-links'),
   dexNoteFlash: document.getElementById('dex-note-flash'),
   dexErrorLead: document.getElementById('dex-error-lead'),
   dexErrorList: document.getElementById('dex-error-list'),
@@ -1208,6 +1783,7 @@ async function showQuestionFigure(q) {
     const svg = await res.text();
     if (!svg.includes('<svg')) throw new Error('not svg');
     el.questionFigure.innerHTML = svg;
+    el.questionFigureWrap.classList.toggle('is-choice', /^圖\s*A$/.test(String((Array.isArray(q.options) ? q.options[0] : (q.options || {}).A) || '')));
     el.questionFigureWrap.classList.remove('hidden');
     if (el.btnReadFigure) el.btnReadFigure.classList.remove('hidden');
   } catch (err) {
@@ -1460,6 +2036,18 @@ function renderSectionNotes(st) {
   el.dexNoteTitle.textContent = `◆ ${st.label}　${st.topic}`;
   el.dexNoteLead.textContent = `${st.enemy.name}・${st.description || ''}`;
   el.dexNoteList.innerHTML = notes.map((item) => `<li>${formatRichText(item)}</li>`).join('');
+
+  const extra = MATHSEASY_NOTES[st.id];
+  if (el.dexMeBlock) {
+    const tips = (extra && extra.tips) || [];
+    const links = (extra && extra.links) || [];
+    el.dexMeBlock.classList.toggle('hidden', !tips.length && !links.length);
+    el.dexMeList.classList.toggle('hidden', !tips.length);
+    el.dexMeList.innerHTML = tips.map((item) => `<li>${formatRichText(item)}</li>`).join('');
+    el.dexMeLinks.innerHTML = links.map(([title, slug]) =>
+      `<a class="dex-me-link" href="${MATHSEASY_BASE}${slug}/" target="_blank" rel="noopener noreferrer">${escapeHtml(title)}</a>`
+    ).join('');
+  }
 
   const groups = new Map();
   st.questions.forEach((q) => {
@@ -1847,7 +2435,7 @@ async function init() {
   bindEvents();
 
   try {
-    const res = await fetch('./data/math.json?v=16');
+    const res = await fetch('./data/math.json?v=18');
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     const raw = await res.json();
     gymData = normalizeGymData(raw);

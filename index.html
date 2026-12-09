@@ -20,7 +20,7 @@
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
   <link rel="stylesheet" href="./vendor/cm/fonts.css" />
-  <link rel="stylesheet" href="./style.css?v=16" />
+  <link rel="stylesheet" href="./style.css?v=18" />
 </head>
 <body>
   <div class="console-shell">
@@ -272,6 +272,13 @@
             <h3 id="dex-note-title" class="dex-section-title">◆ 本館筆記</h3>
             <p id="dex-note-lead" class="dex-paragraph"></p>
             <ul id="dex-note-list" class="dex-list"></ul>
+            <div id="dex-me-block" class="dex-me hidden">
+              <h4 class="dex-me-title">Mathseasy 重點補充</h4>
+              <p class="dex-me-src">按 <a href="https://mathseasy.hk/" target="_blank" rel="noopener noreferrer">Mathseasy（學校沒有教的數學）</a> 的文章整理，詳細講解和影片請看原文。</p>
+              <ul id="dex-me-list" class="dex-list"></ul>
+              <p class="dex-me-sub">延伸閱讀</p>
+              <div id="dex-me-links" class="dex-me-links"></div>
+            </div>
             <a class="dex-jump" href="#dex-error-card">去錯題訂正，重做本館錯題 ↓</a>
           </article>
 
@@ -359,7 +366,7 @@
     </div>
   </div>
 
-  <script type="module" src="./app.js?v=17"></script>
+  <script type="module" src="./app.js?v=18"></script>
   <script>
     if ('serviceWorker' in navigator) {
       window.addEventListener('load', () => {
