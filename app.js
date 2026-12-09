@@ -19,6 +19,91 @@ const STAGE_VISUAL_META = {
   3: { spriteId: 'stage3', attackName: '數據洪流', isBoss: true }
 };
 
+const SECTION_NOTES = {
+  1: [
+    String.raw`指數定律：$a^m \cdot a^n = a^{m+n}$，$\dfrac{a^m}{a^n} = a^{m-n}$，$(a^m)^n = a^{mn}$。`,
+    String.raw`$a^0 = 1$（$a \ne 0$），$a^{-n} = \dfrac{1}{a^n}$，$a^{m/n} = \sqrt[n]{a^m}$。`,
+    String.raw`對數：$\log_a (xy) = \log_a x + \log_a y$，$\log_a \dfrac{x}{y} = \log_a x - \log_a y$，$\log_a (x^n) = n\log_a x$。`,
+    String.raw`換底：$\log_a b = \dfrac{1}{\log_b a} = \dfrac{\log_c b}{\log_c a}$。真數必須為正，底數為正且不等於 $1$。`,
+    String.raw`根式：$\sqrt{a}\sqrt{b} = \sqrt{ab}$。分母有根號時先有理化。`
+  ],
+  2: [
+    String.raw`換主項：先處理分母和根號，兩邊做同一運算，最後只留主項在一邊。`,
+    String.raw`恆等式用比較係數，或代入方便的數（例如 $0$、$1$、$-1$）求未知係數。`,
+    String.raw`因式分解先提公因式，再試平方差 $a^2 - b^2 = (a-b)(a+b)$、完全平方和十字相乘。`,
+    String.raw`立方和差：$a^3 \pm b^3 = (a \pm b)(a^2 \mp ab + b^2)$。`,
+    String.raw`分組時先觀察哪兩項有公因式，抽出後再看括號是否相同。`
+  ],
+  3: [
+    String.raw`百分變化 $= \dfrac{\text{新值} - \text{舊值}}{\text{舊值}} \times 100\%$。減去的是舊值，不是新值。`,
+    String.raw`盈虧百分率以成本做分母。先分清成本、標價、售價。`,
+    String.raw`售價 $=$ 標價 $\times$（$1 -$ 折扣率）。八折是標價的 $80\%$。`,
+    String.raw`單利 $I = PRT$。複利 $A = P(1+r)^n$，$r$ 是每一期的利率，$n$ 是期數。`,
+    String.raw`比例尺是圖上距離 : 實際距離，先把單位化成一樣。`
+  ],
+  4: [
+    String.raw`正變 $y = kx$，反變 $y = \dfrac{k}{x}$，聯變 $y = kxz$。`,
+    String.raw`部分變：$y = kx + c$，或 $y = \dfrac{k}{x} + c$。常數部分不隨變數改變。`,
+    String.raw`先用一組已知值求 $k$（和 $c$），再代入要求的一組。`,
+    String.raw`正變的圖像是過原點的直線；反變的圖像是雙曲線，不過原點。`
+  ],
+  5: [
+    String.raw`二次方程 $ax^2 + bx + c = 0$：$x = \dfrac{-b \pm \sqrt{b^2 - 4ac}}{2a}$。`,
+    String.raw`判別式 $\Delta = b^2 - 4ac$。$\Delta > 0$ 兩個相異實根，$\Delta = 0$ 兩個相等實根，$\Delta < 0$ 沒有實根。`,
+    String.raw`兩根之和 $= -\dfrac{b}{a}$，兩根之積 $= \dfrac{c}{a}$。`,
+    String.raw`不等式兩邊乘或除以負數，不等號要轉向。先畫數線，再取區間。`,
+    String.raw`分式不等式先移項通分，考慮分母不可為零，再在數線上標臨界點。`
+  ],
+  6: [
+    String.raw`$y = a(x-h)^2 + k$ 的頂點是 $(h,k)$，對稱軸是 $x = h$。`,
+    String.raw`$y = ax^2 + bx + c$ 的對稱軸是 $x = -\dfrac{b}{2a}$。$a > 0$ 開口向上，$a < 0$ 開口向下。`,
+    String.raw`$y$ 截距：令 $x = 0$。$x$ 截距：令 $y = 0$ 再解方程。`,
+    String.raw`看圖像先找開口、頂點或對稱軸、截距，再判斷所求的值落在哪一段。`
+  ],
+  7: [
+    String.raw`等差通項 $T_n = a + (n-1)d$。和 $S_n = \dfrac{n}{2}\big(2a + (n-1)d\big) = \dfrac{n}{2}(a+l)$。`,
+    String.raw`等比通項 $T_n = ar^{n-1}$。$r \ne 1$ 時，$S_n = \dfrac{a(r^n - 1)}{r-1}$。`,
+    String.raw`先判斷是等差還是等比，再找首項和公差或公比。`,
+    String.raw`由 $S_n$ 求 $T_n$：$T_1 = S_1$，$n \ge 2$ 時 $T_n = S_n - S_{n-1}$。`
+  ],
+  8: [
+    String.raw`斜率 $m = \dfrac{y_2 - y_1}{x_2 - x_1}$。平行則斜率相等；垂直則 $m_1 m_2 = -1$。`,
+    String.raw`中點 $\left(\dfrac{x_1+x_2}{2}, \dfrac{y_1+y_2}{2}\right)$。距離 $\sqrt{(x_2-x_1)^2 + (y_2-y_1)^2}$。`,
+    String.raw`圓：$(x-h)^2 + (y-k)^2 = r^2$。一般式 $x^2 + y^2 + Dx + Ey + F = 0$，圓心 $\left(-\dfrac{D}{2}, -\dfrac{E}{2}\right)$。`,
+    String.raw`到兩點等距的軌跡是垂直平分線；到一定點距離不變的軌跡是圓。`
+  ],
+  9: [
+    String.raw`三角形內角和是 $180^\circ$。外角等於兩個內對角之和。`,
+    String.raw`全等：SSS、SAS、ASA、RHS。相似：AAA、兩邊成比例且夾角相等、三邊成比例。`,
+    String.raw`同弧上的圓周角相等，圓心角是圓周角的兩倍。直徑所對的圓周角是直角。`,
+    String.raw`切線垂直於過切點的半徑。由圓外一點所引兩切線等長。`,
+    String.raw`交錯弓形：切線與弦的夾角，等於弦所對的圓周角。多邊形內角和是 $(n-2)\times 180^\circ$。`
+  ],
+  10: [
+    String.raw`$\sin$、$\cos$、$\tan$ 先對好斜邊、對邊、鄰邊。$\tan \theta = \dfrac{\sin \theta}{\cos \theta}$。`,
+    String.raw`正弦公式 $\dfrac{a}{\sin A} = \dfrac{b}{\sin B} = 2R$。已知兩角一邊，或兩邊和其中一邊的對角時常用。`,
+    String.raw`餘弦公式 $c^2 = a^2 + b^2 - 2ab\cos C$。已知三邊，或兩邊及其夾角時常用。`,
+    String.raw`三角形面積 $= \dfrac{1}{2}ab\sin C$。`,
+    String.raw`方位角從正北順時針量。先畫草圖，標北，再找要求的角。`
+  ],
+  11: [
+    String.raw`棱柱體積 $=$ 底面積 $\times$ 高。圓柱 $\pi r^2 h$。錐和棱錐是同底同高棱柱的 $\dfrac{1}{3}$。`,
+    String.raw`球體積 $\dfrac{4}{3}\pi r^3$，球表面積 $4\pi r^2$。`,
+    String.raw`相似圖形：長度比 $k$，面積比 $k^2$，體積比 $k^3$。`,
+    String.raw`求積先確認底和對應的高，單位先化成一致。`
+  ],
+  12: [
+    String.raw`平均、中位數、眾數量度集中趨勢。分組數據用組中點估計平均。`,
+    String.raw`分佈域 $=$ 最大 $-$ 最小。四分位數間距 $= Q_3 - Q_1$。`,
+    String.raw`每個數據加同一個常數，標準差不變；每個數據乘 $k$，標準差乘 $|k|$。`,
+    String.raw`概率在 $0$ 與 $1$ 之間。互斥事件概率相加，獨立事件概率相乘。$P(A') = 1 - P(A)$。`,
+    String.raw`幹葉圖、累積頻數曲線先讀中位數和四分位數，再判斷分佈域或四分位數間距。`
+  ]
+};
+
+let notesStage = 1;
+let notesFlash = '';
+
 // 全域狀態
 let gymData = null;
 let selectedMode = 'quick'; // 'quick' (9 題隨機) | 'all' (58 題順序)
@@ -135,30 +220,27 @@ const el = {
 
   // 圖鑑畫面
   pokedexStatusPill: document.getElementById('pokedex-status-pill'),
-  pokedexLocked: document.getElementById('pokedex-locked'),
-  pokedexSilhouette: document.getElementById('pokedex-silhouette'),
-  btnPokedexGoGym: document.getElementById('btn-pokedex-go-gym'),
   pokedexUnlocked: document.getElementById('pokedex-unlocked'),
-  dexSprite1: document.getElementById('dex-sprite-1'),
-  dexSprite2: document.getElementById('dex-sprite-2'),
-  dexSprite3: document.getElementById('dex-sprite-3'),
-  dexTitle: document.getElementById('dex-title'),
-  dexAuthor: document.getElementById('dex-author'),
-  dexSource: document.getElementById('dex-source'),
-  dexElement: document.getElementById('dex-element'),
-  dexThesis: document.getElementById('dex-thesis'),
-  dexStructureCard: document.getElementById('dex-structure-card'),
-  dexStructure: document.getElementById('dex-structure'),
-  dexRhetoricList: document.getElementById('dex-rhetoric-list'),
-  dexQuotesList: document.getElementById('dex-quotes-list'),
+  dexStageNo: document.getElementById('dex-stage-no'),
+  dexNoteTitle: document.getElementById('dex-note-title'),
+  dexNoteLead: document.getElementById('dex-note-lead'),
+  dexNoteList: document.getElementById('dex-note-list'),
+  dexSolutionLinks: document.getElementById('dex-solution-links'),
+  dexNoteFlash: document.getElementById('dex-note-flash'),
+  dexErrorLead: document.getElementById('dex-error-lead'),
+  dexErrorList: document.getElementById('dex-error-list'),
+  btnRedoWrongs: document.getElementById('btn-redo-wrongs'),
 
   // 敗北畫面
   mistakeList: document.getElementById('mistake-list'),
+  defeatSub: document.getElementById('defeat-sub'),
   btnRetryGym: document.getElementById('btn-retry-gym'),
+  btnDefeatNotes: document.getElementById('btn-defeat-notes'),
   btnDefeatHome: document.getElementById('btn-defeat-home'),
 
   // 答錯解析彈窗
   modalExplanation: document.getElementById('modal-explanation'),
+  modalHpLoss: document.getElementById('modal-hp-loss'),
   modalCounterText: document.getElementById('modal-counter-text'),
   modalUserAnswer: document.getElementById('modal-user-answer'),
   modalCorrectAnswer: document.getElementById('modal-correct-answer'),
@@ -315,7 +397,8 @@ function defaultProgress() {
   return {
     badges: [],
     bestAccuracy: null,
-    unlockedDex: []
+    unlockedDex: [],
+    wrongs: []
   };
 }
 
@@ -327,7 +410,8 @@ function loadProgress() {
     return {
       badges: Array.isArray(parsed.badges) ? parsed.badges : [],
       bestAccuracy: typeof parsed.bestAccuracy === 'number' ? parsed.bestAccuracy : null,
-      unlockedDex: Array.isArray(parsed.unlockedDex) ? parsed.unlockedDex : []
+      unlockedDex: Array.isArray(parsed.unlockedDex) ? parsed.unlockedDex : [],
+      wrongs: Array.isArray(parsed.wrongs) ? parsed.wrongs.map(Number).filter(Number.isFinite) : []
     };
   } catch {
     return defaultProgress();
@@ -347,7 +431,7 @@ const SCREEN_LABELS = {
   home: '道館主頁',
   battle: '《數學核心》道館對戰',
   capture: '收服算靈',
-  pokedex: '算靈圖鑑',
+  pokedex: '課題筆記',
   defeat: '挑戰結果'
 };
 
@@ -436,19 +520,54 @@ function renderGymList() {
   }).join('');
 }
 
-function startGymBattle(stageNum) {
+function wrongIdSet() {
+  return new Set((progress.wrongs || []).map(Number));
+}
+
+function rememberWrong(id) {
+  const n = Number(id);
+  if (!Number.isFinite(n)) return;
+  if (!Array.isArray(progress.wrongs)) progress.wrongs = [];
+  if (progress.wrongs.some((item) => Number(item) === n)) return;
+  progress.wrongs.push(n);
+  saveProgress();
+}
+
+function forgetWrong(id) {
+  const n = Number(id);
+  if (!Array.isArray(progress.wrongs)) return;
+  const next = progress.wrongs.filter((item) => Number(item) !== n);
+  if (next.length === progress.wrongs.length) return;
+  progress.wrongs = next;
+  saveProgress();
+}
+
+function stageWrongQuestions(stageNum) {
+  const st = gymData && gymData.stages.find((item) => item.stage === Number(stageNum));
+  if (!st) return [];
+  const ids = wrongIdSet();
+  return st.questions.filter((q) => ids.has(Number(q.id)));
+}
+
+function paperRef(q) {
+  const match = String(q.explanation || '').match(/(20\d\d).*?第\s*(\d+)\s*題/);
+  if (!match) return null;
+  return { year: match[1], num: Number(match[2]) };
+}
+
+function beginBattle(stageNum, questions, mode) {
   const stage = Number(stageNum);
-  if (!stage || !gymData) return;
+  const st = gymData && gymData.stages.find((item) => item.stage === stage);
+  if (!st || !questions.length) return;
   audio.playClick();
   battle.gymStage = stage;
-  battle.mode = selectedMode;
-  battle.potions = selectedMode === 'all' ? 3 : 0;
-  battle.runStages = buildBattleStages(selectedMode, stage);
-  if (!battle.runStages.length || !battle.runStages[0].questions.length) return;
+  battle.mode = mode;
+  battle.potions = mode === 'all' ? 3 : 0;
+  battle.runStages = [{ ...st, questions }];
   battle.stageIndex = 0;
   battle.questionIndexInStage = 0;
   battle.globalQuestionIndex = 0;
-  battle.totalQuestions = battle.runStages.reduce((sum, s) => sum + s.questions.length, 0);
+  battle.totalQuestions = questions.length;
   battle.playerHp = 100;
   battle.maxPlayerHp = 100;
   battle.enemyHp = 100;
@@ -464,6 +583,16 @@ function startGymBattle(stageNum) {
   showScreen('battle');
   loadStageEnemy();
   renderCurrentQuestion();
+}
+
+function startGymBattle(stageNum) {
+  const built = buildBattleStages(selectedMode, stageNum);
+  if (!built.length) return;
+  beginBattle(stageNum, built[0].questions, selectedMode);
+}
+
+function startWrongRedo(stageNum) {
+  beginBattle(stageNum, stageWrongQuestions(stageNum), 'redo');
 }
 
 function getCurrentStage() {
@@ -484,7 +613,9 @@ function loadStageEnemy() {
   el.enemyName.textContent = enemy.name;
   el.enemyLevel.textContent = `LV.${enemy.level}`;
   el.enemyElement.textContent = enemy.element;
-  el.stageIndicator.textContent = `第 ${stage.stage} 道館・${stage.topic || ''}`;
+  el.stageIndicator.textContent = battle.mode === 'redo'
+    ? `錯題訂正・第 ${stage.stage} 館`
+    : `第 ${stage.stage} 道館・${stage.topic || ''}`;
 
   el.enemySpriteBox.innerHTML = getEnemySprite(enemy.spriteId);
   el.enemySpriteBox.classList.toggle('boss-size', Boolean(stage.isBoss));
@@ -712,6 +843,7 @@ function handleOptionSelect(selectedIndex) {
     battle.correctCount++;
     battle.stageCorrectCount++;
     battle.combo++;
+    forgetWrong(q.id);
     el.optionBtns[selectedIndex].classList.add('is-correct');
 
     const totalStageQs = stage.questions.length;
@@ -743,7 +875,8 @@ function handleOptionSelect(selectedIndex) {
     el.correctFeedbackPanel.classList.remove('hidden');
   } else {
     battle.combo = 0;
-    battle.playerHp = Math.max(0, battle.playerHp - 25);
+    const redo = battle.mode === 'redo';
+    if (!redo) battle.playerHp = Math.max(0, battle.playerHp - 25);
     el.optionBtns[selectedIndex].classList.add('is-wrong');
     el.optionBtns[q.answerIndex].classList.add('is-correct');
 
@@ -754,16 +887,19 @@ function handleOptionSelect(selectedIndex) {
       correctAnswer: `${OPTION_LABELS[q.answerIndex]}. ${q.options[q.answerIndex]}`,
       explanation: q.explanation
     });
+    rememberWrong(q.id);
 
     audio.playWrong();
-    if (battle.playerHp > 0 && battle.playerHp <= 25) {
+    if (!redo && battle.playerHp > 0 && battle.playerHp <= 25) {
       audio.playLowHpAlert();
     }
     triggerTempClass(el.battleArena, 'anim-screen-shake', 420);
     updatePlayerStatusUI();
 
-    // 強制彈出「數學解析卡」
-    el.modalCounterText.textContent = `${stage.enemy.name}使出「${stage.enemy.attackName}」反擊！訓練家失去 25 HP。`;
+    el.modalCounterText.textContent = redo
+      ? '這題還未訂正，會留在錯題本。看完解析再做下一題。'
+      : `${stage.enemy.name}使出「${stage.enemy.attackName}」反擊！訓練家失去 25 HP。`;
+    if (el.modalHpLoss) el.modalHpLoss.textContent = redo ? '仍在錯題本' : '-25 HP';
     el.modalUserAnswer.innerHTML = formatRichText(
       `${OPTION_LABELS[selectedIndex]}. ${q.options[selectedIndex]}`
     );
@@ -802,9 +938,20 @@ function advanceBattle() {
     }
     loadStageEnemy();
     renderCurrentQuestion();
+  } else if (battle.mode === 'redo') {
+    finishRedo();
   } else {
     enterCaptureScreen();
   }
+}
+
+function finishRedo() {
+  const left = stageWrongQuestions(battle.gymStage).length;
+  notesStage = battle.gymStage || notesStage;
+  notesFlash = left
+    ? `這一輪訂正完。本館還有 ${left} 題未做對，可以再重做。`
+    : '本館錯題已全部訂正。';
+  showScreen('pokedex');
 }
 
 // ==================== 畫面 C：收服算靈與頒發徽章 ====================
@@ -871,70 +1018,81 @@ function handleThrowSpiritBall() {
   }, 1700);
 }
 
-// ==================== 畫面 D：算靈圖鑑 ====================
+// ==================== 畫面 D：課題筆記 ====================
 function renderDexRoster() {
-  const boxes = [document.getElementById('dex-roster'), document.getElementById('dex-lineup')];
-  if (!gymData) return;
-  const html = gymData.stages.map((st) => {
+  const lineup = document.getElementById('dex-lineup');
+  if (!gymData || !lineup) return;
+  lineup.innerHTML = gymData.stages.map((st) => {
     const owned = progress.badges.includes(`gym-${st.stage}`);
-    return `<div class="dex-mon${owned ? '' : ' is-locked'}">
+    const selected = st.stage === notesStage;
+    const wrongCount = stageWrongQuestions(st.stage).length;
+    return `<button class="dex-mon${owned ? '' : ' is-locked'}${selected ? ' is-selected' : ''}" type="button" data-stage="${st.stage}" aria-pressed="${selected}">
       ${getEnemySprite(st.enemy.spriteId)}
       <span>第 ${st.stage} 館</span>
       <strong>${escapeHtml(st.enemy.name)}</strong>
-    </div>`;
+      ${wrongCount ? `<em class="dex-wrong-count">${wrongCount} 錯</em>` : ''}
+    </button>`;
   }).join('');
-  boxes.forEach((node) => {
-    if (node) node.innerHTML = html;
+}
+
+function renderSectionNotes(st) {
+  const notes = SECTION_NOTES[st.stage] || [];
+  if (el.dexStageNo) el.dexStageNo.textContent = `No.${String(st.stage).padStart(2, '0')}`;
+  el.dexNoteTitle.textContent = `◆ 第 ${st.stage} 館　${st.topic}`;
+  el.dexNoteLead.textContent = `${st.enemy.name}・${st.description || ''}`;
+  el.dexNoteList.innerHTML = notes.map((item) => `<li>${formatRichText(item)}</li>`).join('');
+
+  const groups = new Map();
+  st.questions.forEach((q) => {
+    const ref = paperRef(q);
+    if (!ref) return;
+    if (!groups.has(ref.year)) groups.set(ref.year, []);
+    groups.get(ref.year).push(ref.num);
   });
+  const cards = [...groups.entries()]
+    .sort((a, b) => a[0].localeCompare(b[0]))
+    .map(([year, nums]) => {
+      const unique = [...new Set(nums)].sort((a, b) => a - b);
+      const href = `https://mathseasy.hk/articles/hkdse-${year}-p2-ans/`;
+      const label = unique.map((n) => n).join('、');
+      return `<a class="dex-sol" href="${href}" target="_blank" rel="noopener noreferrer">
+        <strong>${year} 試卷二題解</strong>
+        <span>本館：第 ${escapeHtml(label)} 題</span>
+      </a>`;
+    });
+  el.dexSolutionLinks.innerHTML = cards.join('') || '<p class="dex-paragraph">這館暫時沒有可對上年份的題目。</p>';
+
+  const wrongs = stageWrongQuestions(st.stage);
+  el.dexErrorLead.textContent = wrongs.length
+    ? `本館有 ${wrongs.length} 題曾經答錯。做對之後會自動從錯題本剔除。`
+    : '這館還沒有錯題。挑戰時答錯的題會留在這裡，可以整館重做。';
+  el.dexErrorList.innerHTML = wrongs.map((q) => {
+    const ref = paperRef(q);
+    const label = ref ? `${ref.year} 年第 ${ref.num} 題` : `題目 ${q.id}`;
+    return `<li>${escapeHtml(label)}</li>`;
+  }).join('');
+  el.btnRedoWrongs.disabled = wrongs.length === 0;
+  el.btnRedoWrongs.textContent = wrongs.length ? `重做本館錯題（${wrongs.length}）` : '本館未有錯題';
+
+  if (notesFlash) {
+    el.dexNoteFlash.textContent = notesFlash;
+    el.dexNoteFlash.classList.remove('hidden');
+  } else {
+    el.dexNoteFlash.textContent = '';
+    el.dexNoteFlash.classList.add('hidden');
+  }
 }
 
 function renderPokedex() {
-  const unlocked = progress.badges.some((id) => String(id).startsWith('gym-'));
+  if (!gymData) return;
+  if (!gymData.stages.some((st) => st.stage === notesStage)) notesStage = gymData.stages[0].stage;
+  const st = gymData.stages.find((item) => item.stage === notesStage);
+  const owned = progress.badges.includes(`gym-${st.stage}`);
   renderDexRoster();
 
-  el.pokedexStatusPill.textContent = unlocked ? '已收服' : '未收服';
-  el.pokedexStatusPill.style.background = unlocked ? '#2e7d5b' : '#64748b';
-
-  el.pokedexLocked.classList.toggle('hidden', unlocked);
-  el.pokedexUnlocked.classList.toggle('hidden', !unlocked);
-
-  if (!unlocked) {
-    if (el.pokedexSilhouette) el.pokedexSilhouette.innerHTML = getEnemySprite('gym12');
-    return;
-  }
-
-  el.dexTitle.textContent = gymData.title;
-  el.dexAuthor.textContent = gymData.author;
-  el.dexSource.textContent = gymData.source;
-  el.dexElement.textContent = gymData.element;
-
-  const dex = gymData.pokedex;
-  el.dexThesis.textContent = dex.coreThesis || dex.centralThesis || '';
-
-  if (dex.structure) {
-    el.dexStructureCard.classList.remove('hidden');
-    el.dexStructure.textContent = dex.structure;
-  } else {
-    el.dexStructureCard.classList.add('hidden');
-  }
-
-  const techniques = dex.keyTechniques || dex.rhetoricAndArguments || [];
-  el.dexRhetoricList.innerHTML = techniques
-    .map((item) =>
-      typeof item === 'string'
-        ? `<li>${escapeHtml(item)}</li>`
-        : `<li><strong>${escapeHtml(item.name)}：</strong>${escapeHtml(item.detail)}</li>`
-    )
-    .join('');
-
-  const quotes = dex.keyQuotes || [];
-  el.dexQuotesList.innerHTML = quotes
-    .map((q) =>
-      typeof q === 'string'
-        ? `<li><span class="dex-quote-text">「${escapeHtml(q)}」</span></li>`
-        : `<li><span class="dex-quote-text">「${escapeHtml(q.quote)}」</span><span class="dex-quote-note">${escapeHtml(q.note)}</span></li>`
-    )
-    .join('');
+  el.pokedexStatusPill.textContent = owned ? '本館已收服' : '本館未收服';
+  el.pokedexStatusPill.style.background = owned ? '#2e7d5b' : '#64748b';
+  renderSectionNotes(st);
 }
 
 // ==================== 畫面 E：眼前一黑與錯題回顧 ====================
@@ -960,6 +1118,16 @@ function enterDefeatScreen() {
     `
     )
     .join('');
+
+  const redo = battle.mode === 'redo';
+  if (el.defeatSub) {
+    el.defeatSub.textContent = redo
+      ? '做對的題已從錯題本剔除。剩下的可以再訂正。'
+      : '先溫習以下錯題，熟讀數學概念與運算技巧後再戰道館！';
+  }
+  if (el.btnRetryGym) {
+    el.btnRetryGym.textContent = redo ? '↺ 再做剩下的錯題' : '↺ 重新挑戰道館';
+  }
 
   showScreen('defeat');
 }
@@ -1002,25 +1170,46 @@ function bindEvents() {
   };
   if (gymList) gymList.addEventListener('click', startFromCard);
   if (homeRoster) homeRoster.addEventListener('click', startFromCard);
-  listen(el.btnPokedexGoGym, 'click', () => {
-    audio.playClick();
-    showScreen('home');
+  const lineup = document.getElementById('dex-lineup');
+  if (lineup) {
+    lineup.addEventListener('click', (event) => {
+      const card = event.target.closest('[data-stage]');
+      if (!card) return;
+      audio.playClick();
+      notesStage = Number(card.dataset.stage);
+      notesFlash = '';
+      renderPokedex();
+    });
+  }
+  listen(el.btnRedoWrongs, 'click', () => startWrongRedo(notesStage));
+  listen(el.btnRetryGym, 'click', () => {
+    if (battle.mode === 'redo') startWrongRedo(battle.gymStage);
+    else startGymBattle(battle.gymStage);
   });
-  listen(el.btnRetryGym, 'click', () => startGymBattle(battle.gymStage));
 
   listen(el.btnOpenPokedex, 'click', () => {
     audio.playClick();
+    notesFlash = '';
     showScreen('pokedex');
   });
 
   listen(el.btnCapturePokedex, 'click', () => {
     audio.playClick();
+    if (battle.gymStage) notesStage = battle.gymStage;
+    notesFlash = '';
     showScreen('pokedex');
   });
 
   listen(el.btnCaptureHome, 'click', () => {
     audio.playClick();
     showScreen('home');
+  });
+
+  listen(el.btnDefeatNotes, 'click', () => {
+    audio.playClick();
+    if (battle.gymStage) notesStage = battle.gymStage;
+    notesFlash = '';
+    showScreen('pokedex');
   });
 
   listen(el.btnDefeatHome, 'click', () => {

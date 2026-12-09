@@ -1,9 +1,9 @@
-const CACHE = 'math-chimon-v13';
+const CACHE = 'math-chimon-v14';
 const PRECACHE = [
   './',
   './index.html',
-  './app.js?v=13',
-  './style.css?v=12',
+  './app.js?v=14',
+  './style.css?v=14',
   './audio.js',
   './sprites.js',
   './data/math.json?v=13',

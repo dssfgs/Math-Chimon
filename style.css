@@ -487,6 +487,15 @@ body {
   padding: 4px;
   text-align: center;
   font-size: 0.72rem;
+  font-family: inherit;
+  color: inherit;
+  width: 100%;
+  cursor: pointer;
+}
+
+.dex-mon.is-selected {
+  background: #fff4cc;
+  box-shadow: inset 0 0 0 2px var(--primary);
 }
 
 .dex-mon svg {
@@ -504,9 +513,18 @@ body {
   font-size: 0.78rem;
 }
 
-.dex-mon.is-locked {
+.dex-wrong-count {
+  display: block;
+  margin-top: 2px;
+  color: var(--danger);
+  font-style: normal;
+  font-size: 0.68rem;
+  font-weight: 700;
+}
+
+.dex-mon.is-locked:not(.is-selected) {
   filter: grayscale(1);
-  opacity: 0.45;
+  opacity: 0.55;
 }
 .gym-no {
   font-size: 0.72rem;
@@ -1225,6 +1243,65 @@ body {
 .dex-quote-note {
   color: var(--ink-soft);
   font-size: 0.85rem;
+}
+
+.dex-jump {
+  display: inline-block;
+  margin-top: 12px;
+  color: var(--primary);
+  font-family: var(--font-readable-zh);
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+.dex-sol-links {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+a.dex-sol {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  text-decoration: none;
+  color: inherit;
+  background: #f4f7fb;
+  border: 2px solid var(--ink);
+  padding: 8px 10px;
+}
+
+a.dex-sol strong {
+  color: var(--primary);
+  font-size: 0.92rem;
+}
+
+a.dex-sol span {
+  font-family: var(--font-readable-zh);
+  font-size: 0.82rem;
+  line-height: 1.45;
+  color: var(--ink-soft);
+}
+
+.dex-error-actions {
+  margin-top: 12px;
+}
+
+.dex-flash {
+  background: #e7f6df;
+  border: 2px solid var(--secondary);
+  padding: 8px 10px;
+  margin-bottom: 8px;
+}
+
+#btn-redo-wrongs:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+#dex-note-list {
+  margin-top: 8px;
 }
 
 /* ==================== 畫面 E：眼前一黑與錯題回顧 ==================== */
